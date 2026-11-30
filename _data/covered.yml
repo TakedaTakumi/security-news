@@ -1395,10 +1395,10 @@
 - id: us-air-force-cloud-one-2026-11
   title: 米空軍 Cloud One 侵害の報道（Reuters、未確認）
   first_reported: 2026-11-28
-  last_updated: 2026-11-28
+  last_updated: 2026-11-30
   keywords: [Air Force, 米空軍, Cloud One, Reuters]
   cves: []
-  posts: [2026-11-28]
+  posts: [2026-11-28, 2026-11-30]
 - id: boston-scientific-vishing-2026-11
   title: Boston Scientific ビッシングによるデータ流出（約11.8万人）
   first_reported: 2026-11-28
@@ -1448,3 +1448,52 @@
   keywords: [Vinci RAT, Microsoft Store, Setup Assistant, ETPS, eSentire]
   cves: []
   posts: [2026-11-29]
+- id: jagex-runescape-breach-2026-11
+  title: Jagex（RuneScape）への不正アクセス
+  first_reported: 2026-11-30
+  last_updated: 2026-11-30
+  keywords: [Jagex, RuneScape, Old School RuneScape, OSRS]
+  cves: []
+  posts: [2026-11-30]
+- id: goqsystem-breach-2026-11
+  title: GoQSystem（EC事業者向け受注管理システム）への不正アクセス（約437万人分）
+  first_reported: 2026-11-30
+  last_updated: 2026-11-30
+  keywords: [GoQSystem, 受注管理, 連名報告]
+  cves: []
+  posts: [2026-11-30]
+- id: jaxa-earth-observation-system-2026-11
+  title: JAXA 地球観測データ公開系システムへの不正アクセス
+  first_reported: 2026-11-30
+  last_updated: 2026-11-30
+  keywords: [JAXA, 宇宙航空研究開発機構, 地球観測データ]
+  cves: []
+  posts: [2026-11-30]
+- id: legoland-japan-accesso-2026-11
+  title: レゴランド・ジャパン 年間パスポート購入者情報の漏えいの可能性（委託先 accesso）
+  first_reported: 2026-11-30
+  last_updated: 2026-11-30
+  keywords: [レゴランド・ジャパン, LEGOLAND, accesso, 年間パスポート]
+  cves: []
+  posts: [2026-11-30]
+- id: euglena-akyrise-ec-2026-11
+  title: ユーグレナ akyrise ECサイトへの不正アクセス（件数の再集計）
+  first_reported: 2026-11-30
+  last_updated: 2026-11-30
+  keywords: [ユーグレナ, akyrise, repica]
+  cves: []
+  posts: [2026-11-30]
+- id: pwc-japan-vendor-2026-11
+  title: PwC Japan グループ 研修運営委託先ベンダーへの侵入
+  first_reported: 2026-11-30
+  last_updated: 2026-11-30
+  keywords: [PwC Japan, PwC]
+  cves: []
+  posts: [2026-11-30]
+- id: ishikawa-no-wa-nec-2026-11
+  title: 「いしかわのWa!」NEC基盤への不正アクセス
+  first_reported: 2026-11-30
+  last_updated: 2026-11-30
+  keywords: [いしかわのWa!, 石川県, NEC, 応援経済圏]
+  cves: []
+  posts: [2026-11-30]
