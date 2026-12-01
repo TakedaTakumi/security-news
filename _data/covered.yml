@@ -1346,10 +1346,10 @@
 - id: cacti-guest-rce-zeroday-2026-11
   title: Cacti 1.2.31 のゲストアカウント経由 RCE（未修正・PoC 公開）
   first_reported: 2026-11-28
-  last_updated: 2026-11-28
+  last_updated: 2026-12-01
   keywords: [Cacti, watchTowr]
   cves: []
-  posts: [2026-11-28]
+  posts: [2026-11-28, 2026-12-01]
 - id: nfs2root-linux-2026-11
   title: Linux カーネル NFS サーバの遠隔 root 欠陥「NFS2ROOT」
   first_reported: 2026-11-28
@@ -1497,3 +1497,45 @@
   keywords: [いしかわのWa!, 石川県, NEC, 応援経済圏]
   cves: []
   posts: [2026-11-30]
+- id: easydns-breach-2026-11
+  title: easyDNS への不正アクセスと顧客 AWS キーの悪用
+  first_reported: 2026-12-01
+  last_updated: 2026-12-01
+  keywords: [easyDNS, easyMail, AWS]
+  cves: []
+  posts: [2026-12-01]
+- id: daimaru-matsuzakaya-address-book-2026-11
+  title: 大丸松坂屋 通販サイトのアドレス帳情報流出（約88万件）
+  first_reported: 2026-12-01
+  last_updated: 2026-12-01
+  keywords: [大丸松坂屋, スマショピ, アドレス帳]
+  cves: []
+  posts: [2026-12-01]
+- id: cao-okinawa-m365-2026-11
+  title: 内閣府沖縄総合事務局 Microsoft 365 アカウントへの不正アクセス
+  first_reported: 2026-12-01
+  last_updated: 2026-12-01
+  keywords: [内閣府, 沖縄総合事務局, Microsoft 365]
+  cves: []
+  posts: [2026-12-01]
+- id: realvnc-udp-rce-2026-11
+  title: RealVNC UDP接続処理の重大な脆弱性
+  first_reported: 2026-12-01
+  last_updated: 2026-12-01
+  keywords: [RealVNC]
+  cves: [CVE-2026-137738]
+  posts: [2026-12-01]
+- id: rabbitmq-oauth2-2026-11
+  title: RabbitMQ 管理プラグイン OAuth2 の認証回避
+  first_reported: 2026-12-01
+  last_updated: 2026-12-01
+  keywords: [RabbitMQ, OAuth2, GHSA-cfvg-5q96-8mhm]
+  cves: []
+  posts: [2026-12-01]
+- id: cisa-kev-rejetto-typo3-2026-11
+  title: CISA KEV 追加：Rejetto HFS と TYPO3 CMS
+  first_reported: 2026-12-01
+  last_updated: 2026-12-01
+  keywords: [Rejetto HFS, TYPO3, CISA KEV]
+  cves: [CVE-2026-61500, CVE-2026-125160]
+  posts: [2026-12-01]
