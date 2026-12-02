@@ -1535,7 +1535,49 @@
 - id: cisa-kev-rejetto-typo3-2026-11
   title: CISA KEV 追加：Rejetto HFS と TYPO3 CMS
   first_reported: 2026-12-01
-  last_updated: 2026-12-01
+  last_updated: 2026-12-02
   keywords: [Rejetto HFS, TYPO3, CISA KEV]
   cves: [CVE-2026-61500, CVE-2026-125160]
-  posts: [2026-12-01]
+  posts: [2026-12-01, 2026-12-02]
+- id: nhk-culture-center-2026-11
+  title: NHK文化センター 受講者ら約121万人分の個人情報流出
+  first_reported: 2026-12-02
+  last_updated: 2026-12-02
+  keywords: [NHK文化センター]
+  cves: []
+  posts: [2026-12-02]
+- id: movabletype-wizard-rce-2026-12
+  title: Movable Type インストールウィザードの OS コマンドインジェクション
+  first_reported: 2026-12-02
+  last_updated: 2026-12-02
+  keywords: [Movable Type, Six Apart, mt-wizard.cgi]
+  cves: [CVE-2026-125615]
+  posts: [2026-12-02]
+- id: wp-rocket-rce-2026-11
+  title: WordPress「WP Rocket」の認証不要 RCE
+  first_reported: 2026-12-02
+  last_updated: 2026-12-02
+  keywords: [WP Rocket, WordPress]
+  cves: [CVE-2026-125812]
+  posts: [2026-12-02]
+- id: jera-unauthorized-access-2026-11
+  title: JERA への不正アクセス
+  first_reported: 2026-12-02
+  last_updated: 2026-12-02
+  keywords: [JERA]
+  cves: []
+  posts: [2026-12-02]
+- id: mizkan-community-2026-11
+  title: ミツカン365 コミュニティサイトの改ざん・情報流出
+  first_reported: 2026-12-02
+  last_updated: 2026-12-02
+  keywords: [ミツカン, ミツカン365]
+  cves: []
+  posts: [2026-12-02]
+- id: canada-nexcol-2026-11
+  title: カナダ外務省 輸出管理システム NEXCOL への侵入
+  first_reported: 2026-12-02
+  last_updated: 2026-12-02
+  keywords: [カナダ, Global Affairs Canada, NEXCOL]
+  cves: []
+  posts: [2026-12-02]
