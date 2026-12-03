@@ -1213,10 +1213,10 @@
 - id: plaid-karte-2026-11
   title: プレイド「KARTE」不正アクセスと利用企業への波及（パルシステム・東宝ほか）
   first_reported: 2026-11-26
-  last_updated: 2026-11-26
-  keywords: [プレイド, PLAID, KARTE, パルシステム, 東宝, TOHO-ONE, JINS, しまむら, 三菱UFJ銀行, ZOZO]
+  last_updated: 2026-12-03
+  keywords: [プレイド, PLAID, KARTE, パルシステム, 東宝, TOHO-ONE, JINS, しまむら, 三菱UFJ銀行, ZOZO, 丸井グループ, エポスカード, みずほ銀行]
   cves: []
-  posts: [2026-11-26]
+  posts: [2026-11-26, 2026-12-03]
 - id: keio-ransomware-2026-11
   title: 京王電鉄 ランサムウェア被害の調査結果（延べ最大約1,108万人）
   first_reported: 2026-11-26
@@ -1577,7 +1577,77 @@
 - id: canada-nexcol-2026-11
   title: カナダ外務省 輸出管理システム NEXCOL への侵入
   first_reported: 2026-12-02
-  last_updated: 2026-12-02
+  last_updated: 2026-12-03
   keywords: [カナダ, Global Affairs Canada, NEXCOL]
   cves: []
-  posts: [2026-12-02]
+  posts: [2026-12-02, 2026-12-03]
+- id: kanken-web-services-2026-12
+  title: 日本漢字能力検定協会 ウェブサービスへの不正アクセス
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [漢検, 日本漢字能力検定協会, TEAChannel]
+  cves: []
+  posts: [2026-12-03]
+- id: whatsapp-old-ios-exploit-kits-2026-12
+  title: WhatsApp が旧 iOS 利用者に更新を強制（Coruna / DarkSword 攻撃キット）
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [WhatsApp, Telegram, iOS, Coruna, DarkSword]
+  cves: []
+  posts: [2026-12-03]
+- id: react2keys-campaign-2026-11
+  title: React2Keys キャンペーン（React2Shell 悪用による認証情報窃取）
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [React2Keys, React2Shell, Next.js, CloudSEK]
+  cves: [CVE-2025-55182]
+  posts: [2026-12-03]
+- id: hpe-central-on-prem-2026-12
+  title: HPE Networking Central On-Premises の重大な脆弱性13件
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [HPE, Networking Central On-Premises, COP]
+  cves: [CVE-2026-137285, CVE-2026-137286, CVE-2026-137287, CVE-2026-137288, CVE-2026-137289]
+  posts: [2026-12-03]
+- id: django-security-release-2026-12
+  title: Django セキュリティリリース（GeoDjango RasterField ほか7件）
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [Django, GeoDjango, Django4Shell]
+  cves: [CVE-2026-124827, CVE-2026-132092, CVE-2026-115868, CVE-2026-125673, CVE-2026-119642, CVE-2026-127929, CVE-2026-132809]
+  posts: [2026-12-03]
+- id: chrome158-android-2026-12
+  title: Chrome 158（229件修正）と Android 2026年12月セキュリティ更新
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [Chrome 158, Google Chrome, Android]
+  cves: [CVE-2026-59024, CVE-2026-59039, CVE-2026-49928]
+  posts: [2026-12-03]
+- id: mbs-mbsflight-2026-12
+  title: 毎日放送 映像素材受渡システム MBSFLight への不正アクセス
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [毎日放送, MBS, MBSFLight]
+  cves: []
+  posts: [2026-12-03]
+- id: ragtag-online-2026-11
+  title: RAGTAG Online 不正アクセス（延べ約120万件）
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [RAGTAG, ラグタグ]
+  cves: []
+  posts: [2026-12-03]
+- id: dynabook-hoshu-pack-web-2026-11
+  title: Dynabook「保守パック Web」への不正アクセス
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [Dynabook, 保守パック Web]
+  cves: []
+  posts: [2026-12-03]
+- id: mos-net-order-2026-11
+  title: モスフードサービス「モスのネット注文」管理システムへの不正アクセス
+  first_reported: 2026-12-03
+  last_updated: 2026-12-03
+  keywords: [モスフードサービス, モスバーガー, モスのネット注文]
+  cves: []
+  posts: [2026-12-03]
