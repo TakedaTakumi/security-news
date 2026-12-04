@@ -1651,3 +1651,94 @@
   keywords: [モスフードサービス, モスバーガー, モスのネット注文]
   cves: []
   posts: [2026-12-03]
+- id: tokyu-rec-109cinemas-2026-12
+  title: 109シネマズ公式サイトへの不正アクセス（最大91,364件）
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [109シネマズ, 東急レクリエーション]
+  cves: []
+  posts: [2026-12-04]
+- id: acronis-backup-plugin-kev-2026-12
+  title: Acronis Backup プラグイン（cPanel/Plesk）認可不備の悪用
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [Acronis, cPanel, WHM, Plesk, CISA KEV]
+  cves: [CVE-2026-87887]
+  posts: [2026-12-04]
+- id: teamcity-agent-spoofing-2026-12
+  title: JetBrains TeamCity On-Premises ビルドエージェントなりすまし脆弱性
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [JetBrains, TeamCity]
+  cves: [CVE-2026-136858]
+  posts: [2026-12-04]
+- id: iid-marble-asp-2026-12
+  title: イード EC システム marble ASP への不正アクセス
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [イード, marble ASP]
+  cves: []
+  posts: [2026-12-04]
+- id: linux-ipv6-conntrack-2026-12
+  title: Linux カーネル IPv6 断片処理（conntrack）の欠陥
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [Linux, Netfilter, IPv6, conntrack]
+  cves: [CVE-2026-139281]
+  posts: [2026-12-04]
+- id: vbulletin2shell-2026-12
+  title: vBulletin 認証不要の遠隔コード実行と PoC 公開
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [vBulletin, vBulletin2Shell]
+  cves: [CVE-2026-137330, CVE-2026-137328, CVE-2026-137329]
+  posts: [2026-12-04]
+- id: foxconn-accenture-2026-12
+  title: Foxconn と Accenture がサイバー攻撃を認める
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [Foxconn, 鴻海, Accenture, WhiteArmor, INC ransomware]
+  cves: []
+  posts: [2026-12-04]
+- id: bred-banque-populaire-2026-12
+  title: BRED Banque Populaire へのサイバー攻撃
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [BRED, Banque Populaire, BPCE]
+  cves: []
+  posts: [2026-12-04]
+- id: anrakutei-2026-11
+  title: 安楽亭 サーバ侵害（約56万件）
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [安楽亭, アークミール]
+  cves: []
+  posts: [2026-12-04]
+- id: codesys-plc2shell-2026-12
+  title: CODESYS ランタイムの認証不要遠隔コード実行
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [CODESYS, PLC2SHELL]
+  cves: [CVE-2026-127148]
+  posts: [2026-12-04]
+- id: perplexity-ai-attacker-2026-12
+  title: Perplexity 自律型AI攻撃エージェントによる侵入試行の公表
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [Perplexity, Cairn, 自律型AI攻撃]
+  cves: []
+  posts: [2026-12-04]
+- id: watchguard-endpoint-2026-12
+  title: WatchGuard Endpoint Security の脆弱性29件
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [WatchGuard, Endpoint Security]
+  cves: [CVE-2026-138715, CVE-2026-138716]
+  posts: [2026-12-04]
+- id: port-of-rotterdam-2026-12
+  title: ロッテルダム港 従業員情報の窃取
+  first_reported: 2026-12-04
+  last_updated: 2026-12-04
+  keywords: [Port of Rotterdam, ロッテルダム港]
+  cves: []
+  posts: [2026-12-04]
