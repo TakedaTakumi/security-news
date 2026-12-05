@@ -1150,10 +1150,10 @@
 - id: azure-apim-classic-norway-2026-11
   title: Azure API Management（旧来型）の欠陥とノルウェーのエネルギー企業への攻撃
   first_reported: 2026-11-24
-  last_updated: 2026-11-24
+  last_updated: 2026-12-05
   keywords: [Azure, API Management, APIM, Equinor, Skagerak Energi, NSM]
-  cves: []
-  posts: [2026-11-24]
+  cves: [CVE-2026-139934]
+  posts: [2026-11-24, 2026-12-05]
 - id: glinet-goodcloud-compromise-2026-11
   title: GL.iNet GoodCloud 経由のルーター・KVMへのマルウェア感染
   first_reported: 2026-11-24
@@ -1668,10 +1668,10 @@
 - id: teamcity-agent-spoofing-2026-12
   title: JetBrains TeamCity On-Premises ビルドエージェントなりすまし脆弱性
   first_reported: 2026-12-04
-  last_updated: 2026-12-04
+  last_updated: 2026-12-05
   keywords: [JetBrains, TeamCity]
   cves: [CVE-2026-136858]
-  posts: [2026-12-04]
+  posts: [2026-12-04, 2026-12-05]
 - id: iid-marble-asp-2026-12
   title: イード EC システム marble ASP への不正アクセス
   first_reported: 2026-12-04
@@ -1742,3 +1742,73 @@
   keywords: [Port of Rotterdam, ロッテルダム港]
   cves: []
   posts: [2026-12-04]
+- id: pingidm-kev-2026-12
+  title: Ping Identity PingIDM の2件の脆弱性が CISA KEV に追加
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [Ping Identity, PingIDM, CISA KEV]
+  cves: [CVE-2026-80325, CVE-2026-80326]
+  posts: [2026-12-05]
+- id: doordash-ai-breach-2026-12
+  title: DoorDash 顧客・配達員情報の流出（AIツールを使った侵入との説明）
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [DoorDash, Dasher, AI]
+  cves: []
+  posts: [2026-12-05]
+- id: acquia-breach-2026-11
+  title: Acquia 侵害と顧客環境の認証情報流出の可能性
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [Acquia, Drupal, Code Studio]
+  cves: []
+  posts: [2026-12-05]
+- id: hokkoku-bank-reservation-2026-12
+  title: 北國銀行 来店予約システムへの不正アクセス（延べ10,368名）
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [北國銀行, 来店予約]
+  cves: []
+  posts: [2026-12-05]
+- id: akuru-asuka-chant-2026-12
+  title: アクル 不正ログイン対策サービスへの不正アクセスと導入企業への波及
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [アクル, ASUKA, Chant, AOKI, ORIHICA, フジドリームエアラインズ, FDA, ダイアモンドヘッド]
+  cves: []
+  posts: [2026-12-05]
+- id: zimbra-rapid7-loginas-2026-12
+  title: Zimbra の未修正脆弱性（loginAs 権限の残存）
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [Zimbra, Rapid7, loginAs]
+  cves: [CVE-2026-137843, CVE-2026-93648, CVE-2026-93627, CVE-2026-93628, CVE-2026-93629]
+  posts: [2026-12-05]
+- id: mizuno-biz-manager-2026-11
+  title: ミズノ 施設運営管理システム BIZ MANAGER への不正アクセス
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [ミズノ, BIZ MANAGER]
+  cves: []
+  posts: [2026-12-05]
+- id: mitsubishi-motors-factory-tour-2026-12
+  title: 三菱自動車 工場見学予約システムへの不正アクセス（2,062件）
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [三菱自動車, PHEV World, 三菱オートギャラリー]
+  cves: []
+  posts: [2026-12-05]
+- id: viewcard-viewsnet-2026-12
+  title: ビューカード 会員サイト VIEW's NET への不正アクセス（4,838件）
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [ビューカード, VIEW's NET, JR東日本]
+  cves: []
+  posts: [2026-12-05]
+- id: pqc-joint-statement-2026-12
+  title: NSA・CISA・ONCD ポスト量子暗号移行の共同声明と Google の P-256 方針（policy）
+  first_reported: 2026-12-05
+  last_updated: 2026-12-05
+  keywords: [ポスト量子暗号, NSA, CISA, ONCD, Google, Chrome, P-256]
+  cves: []
+  posts: [2026-12-05]
