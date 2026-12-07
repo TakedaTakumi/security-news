@@ -387,10 +387,10 @@
 - id: alara-message-breach-2026-10
   title: アララメッセージへの不正アクセス（ビックカメラG約1,490万件・アソビュー約1,582万件ほか）
   first_reported: 2026-11-05
-  last_updated: 2026-11-05
-  keywords: [アララ, アララメッセージ, ビックカメラ, コジマ, ソフマップ, アソビュー]
+  last_updated: 2026-12-07
+  keywords: [アララ, アララメッセージ, ビックカメラ, コジマ, ソフマップ, アソビュー, ペイクラウドホールディングス]
   cves: []
-  posts: [2026-11-05]
+  posts: [2026-11-05, 2026-12-07]
 - id: club-tourism-breach-2026-10
   title: クラブツーリズム 会員約432万件の個人情報流出の可能性
   first_reported: 2026-11-05
@@ -1652,12 +1652,12 @@
   cves: []
   posts: [2026-12-03]
 - id: tokyu-rec-109cinemas-2026-12
-  title: 109シネマズ公式サイトへの不正アクセス（最大91,364件）
+  title: 109シネマズ公式サイトへの不正アクセス（会員約170万件に拡大）
   first_reported: 2026-12-04
-  last_updated: 2026-12-04
-  keywords: [109シネマズ, 東急レクリエーション]
+  last_updated: 2026-12-07
+  keywords: [109シネマズ, 東急レクリエーション, シネマポイントカード]
   cves: []
-  posts: [2026-12-04]
+  posts: [2026-12-04, 2026-12-07]
 - id: acronis-backup-plugin-kev-2026-12
   title: Acronis Backup プラグイン（cPanel/Plesk）認可不備の悪用
   first_reported: 2026-12-04
@@ -1868,3 +1868,24 @@
   keywords: [Alibaba Cloud, CLI, プロンプトインジェクション, PortSwigger]
   cves: []
   posts: [2026-12-06]
+- id: greece-gsigd-taxisnet-2026-12
+  title: ギリシャ政府デジタル基盤への攻撃と税務ポータル一時停止、my1521 開発元へのランサムウェア攻撃
+  first_reported: 2026-12-07
+  last_updated: 2026-12-07
+  keywords: [ギリシャ, GSIGD, Taxisnet, AADE, my1521, Choose]
+  cves: []
+  posts: [2026-12-07]
+- id: bears-core-system-2026-12
+  title: 家事代行ベアーズ 基幹システムへの不正アクセス（183,886人分）
+  first_reported: 2026-12-07
+  last_updated: 2026-12-07
+  keywords: [ベアーズ, 家事代行]
+  cves: []
+  posts: [2026-12-07]
+- id: minkabu-asset-planner-2026-11
+  title: みんかぶ アセットプランナー（アセプラ）不正アクセス（152,924人分）
+  first_reported: 2026-12-07
+  last_updated: 2026-12-07
+  keywords: [ミンカブ・ジ・インフォノイド, みんかぶ, アセットプランナー, アセプラ]
+  cves: []
+  posts: [2026-12-07]
