@@ -1213,10 +1213,10 @@
 - id: plaid-karte-2026-11
   title: プレイド「KARTE」不正アクセスと利用企業への波及（パルシステム・東宝ほか）
   first_reported: 2026-11-26
-  last_updated: 2026-12-03
-  keywords: [プレイド, PLAID, KARTE, パルシステム, 東宝, TOHO-ONE, JINS, しまむら, 三菱UFJ銀行, ZOZO, 丸井グループ, エポスカード, みずほ銀行]
+  last_updated: 2026-12-08
+  keywords: [プレイド, PLAID, KARTE, パルシステム, 東宝, TOHO-ONE, JINS, しまむら, 三菱UFJ銀行, ZOZO, 丸井グループ, エポスカード, みずほ銀行, ニューバランス]
   cves: []
-  posts: [2026-11-26, 2026-12-03]
+  posts: [2026-11-26, 2026-12-03, 2026-12-08]
 - id: keio-ransomware-2026-11
   title: 京王電鉄 ランサムウェア被害の調査結果（延べ最大約1,108万人）
   first_reported: 2026-11-26
@@ -1752,10 +1752,10 @@
 - id: doordash-ai-breach-2026-12
   title: DoorDash 顧客・配達員情報の流出（AIツールを使った侵入との説明）
   first_reported: 2026-12-05
-  last_updated: 2026-12-05
-  keywords: [DoorDash, Dasher, AI]
+  last_updated: 2026-12-08
+  keywords: [DoorDash, Dasher, AI, Have I Been Pwned, The Cabal]
   cves: []
-  posts: [2026-12-05]
+  posts: [2026-12-05, 2026-12-08]
 - id: acquia-breach-2026-11
   title: Acquia 侵害と顧客環境の認証情報流出の可能性
   first_reported: 2026-12-05
@@ -1871,10 +1871,10 @@
 - id: greece-gsigd-taxisnet-2026-12
   title: ギリシャ政府デジタル基盤への攻撃と税務ポータル一時停止、my1521 開発元へのランサムウェア攻撃
   first_reported: 2026-12-07
-  last_updated: 2026-12-07
+  last_updated: 2026-12-08
   keywords: [ギリシャ, GSIGD, Taxisnet, AADE, my1521, Choose]
   cves: []
-  posts: [2026-12-07]
+  posts: [2026-12-07, 2026-12-08]
 - id: bears-core-system-2026-12
   title: 家事代行ベアーズ 基幹システムへの不正アクセス（183,886人分）
   first_reported: 2026-12-07
@@ -1889,3 +1889,122 @@
   keywords: [ミンカブ・ジ・インフォノイド, みんかぶ, アセットプランナー, アセプラ]
   cves: []
   posts: [2026-12-07]
+- id: exchange-owa-xss-zeroday-2026-12
+  title: Microsoft Exchange Server OWA のゼロデイ（悪用確認・CISA KEV 追加）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [Microsoft, Exchange Server, OWA, EEMS, EOMT]
+  cves: [CVE-2026-145693]
+  posts: [2026-12-08]
+- id: teamviewer-rce-chain-2026-12
+  title: TeamViewer の CVSS 10.0 リモートコード実行チェーン（TV-2026-1017）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [TeamViewer, TV-2026-1017]
+  cves: [CVE-2026-125690]
+  posts: [2026-12-08]
+- id: hashicorp-github-bot-keys-2026-12
+  title: HashiCorp の GitHub ボットアカウント悪用とリリース署名鍵流出の可能性（Aikido 報告）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [HashiCorp, Terraform, Vault, Packer, Aikido, GitHub]
+  cves: []
+  posts: [2026-12-08]
+- id: nhn-cloud-hypervisor-2026-12
+  title: NHN Cloud ハイパーバイザー侵害（GPU ドライバ脆弱性の悪用と報道）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [NHN Cloud, NVIDIA, KISA, 光州]
+  cves: []
+  posts: [2026-12-08]
+- id: lg-energy-solution-cyberattack-2026-12
+  title: LG エナジーソリューションのサイバー攻撃による生産停止（報道ベース）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [LG エナジーソリューション, LG Energy Solution, Ochang]
+  cves: []
+  posts: [2026-12-08]
+- id: fukoku-life-mypage-2026-12
+  title: フコク生命「お客さまマイページ」不正アクセス（約52万人）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [富国生命, フコク生命, お客さまマイページ]
+  cves: []
+  posts: [2026-12-08]
+- id: lolipop-pepabo-data-platform-2026-11
+  title: GMOペパボ ロリポップ！などの顧客情報流出（516,564件、一部パスワード平文保存）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [GMOペパボ, ロリポップ!, ムームードメイン, デプロイナウ]
+  cves: []
+  posts: [2026-12-08]
+- id: unhcr-irhis-breach-2026-12
+  title: UNHCR 統合難民保健情報システム（iRHIS）の侵害（約66万人）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [UNHCR, 国連難民高等弁務官事務所, iRHIS]
+  cves: []
+  posts: [2026-12-08]
+- id: liberty-mutual-redwire-2026-12
+  title: Liberty Mutual 委託先経由の住宅保険写真流出と恐喝グループ Redwire
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [Liberty Mutual, Redwire]
+  cves: []
+  posts: [2026-12-08]
+- id: principal-financial-cyberattack-2026-12
+  title: Principal Financial Group のサイバー攻撃によるシステム停止（報道ベース）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [Principal Financial Group, Principal]
+  cves: []
+  posts: [2026-12-08]
+- id: autobacs-autostyle-2026-11
+  title: オートバックス通販「オートスタイル」不正アクセス
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [オートバックス, オートバックスセブン, オートスタイル]
+  cves: []
+  posts: [2026-12-08]
+- id: iij-mailsaas-2026-11
+  title: IIJ「ISP向けMailSaaSソリューション」不正アクセス（最大309,342件）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [IIJ, MailSaaS, ISP]
+  cves: []
+  posts: [2026-12-08]
+- id: mhlw-tomoiku-project-2026-12
+  title: 厚生労働省「共育（トモイク）プロジェクト」サイト等への不正アクセス（6,508名分）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [厚生労働省, 共育プロジェクト, トモイク, 博報堂, コクーンエイト]
+  cves: []
+  posts: [2026-12-08]
+- id: afc-ec-site-2026-11
+  title: エーエフシー運営ECサイトの不正ログイン（302,580名分）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [エーエフシー, AFC]
+  cves: []
+  posts: [2026-12-08]
+- id: apache-submarine-auth-2026-12
+  title: Apache Submarine の認証不備（CVSS 9.8、修正なし）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [Apache Submarine, Apache Attic]
+  cves: [CVE-2026-129817]
+  posts: [2026-12-08]
+- id: monash-ivf-breach-2026-12
+  title: Monash IVF の患者情報流出のおそれ
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [Monash IVF]
+  cves: []
+  posts: [2026-12-08]
+- id: nrg-energy-breach-2026-12
+  title: NRG Energy の顧客情報流出（SEC 8-K 開示）
+  first_reported: 2026-12-08
+  last_updated: 2026-12-08
+  keywords: [NRG Energy, NRG]
+  cves: []
+  posts: [2026-12-08]
