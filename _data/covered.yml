@@ -1003,10 +1003,10 @@
 - id: riken-fugaku-2026-11
   title: 理化学研究所 スパコン「富岳」への不正アクセス
   first_reported: 2026-11-19
-  last_updated: 2026-11-19
+  last_updated: 2026-12-10
   keywords: [理化学研究所, 理研, 富岳, 理究, スーパーコンピュータ]
   cves: []
-  posts: [2026-11-19]
+  posts: [2026-11-19, 2026-12-10]
 - id: apache-roller-rce-2026-11
   title: Apache Roller 認証不要RCEの悪用
   first_reported: 2026-11-19
@@ -2011,10 +2011,10 @@
 - id: microsoft-patch-tuesday-2026-12
   title: Microsoft 2026年12月月例更新（1,300件超、Exchange ゼロデイは未修正）
   first_reported: 2026-12-09
-  last_updated: 2026-12-09
-  keywords: [Microsoft, Patch Tuesday, 月例更新, NemesIIS, Narrator, Entra Connect]
-  cves: [CVE-2026-135312, CVE-2026-20961, CVE-2026-142748]
-  posts: [2026-12-09]
+  last_updated: 2026-12-10
+  keywords: [Microsoft, Patch Tuesday, 月例更新, NemesIIS, Narrator, Entra Connect, IIS2Bleed, IIS, ASP.NET]
+  cves: [CVE-2026-135312, CVE-2026-20961, CVE-2026-142748, CVE-2026-145705]
+  posts: [2026-12-09, 2026-12-10]
 - id: australia-post-breach-2026-12
   title: Australia Post 顧客約500万人・従業員約33.5万人の情報流出
   first_reported: 2026-12-09
@@ -2155,3 +2155,143 @@
   keywords: [Linux, カーネル, TCP]
   cves: [CVE-2026-143532]
   posts: [2026-12-09]
+- id: palcloset-member-data-2026-12
+  title: パル「PAL CLOSET」会員情報約960万件の流出
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [パル, PAL CLOSET, 3COINS]
+  cves: []
+  posts: [2026-12-10]
+- id: cisa-kev-six-2026-12-09
+  title: CISA KEV 6件追加（WhatsApp・Linux BPF・Cisco SEG・F5）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [CISA, KEV, WhatsApp, Linux, BPF, Cisco Secure Email Gateway, F5, BIG-IP APM, AI Guardrails]
+  cves: [CVE-2026-23871, CVE-2026-52910, CVE-2026-131530, CVE-2026-144435, CVE-2026-145717]
+  posts: [2026-12-10]
+- id: ivanti-itsm-rce-2026-12
+  title: Ivanti ITSM の CVSS 10.0 脆弱性と悪用試行、Virtual Traffic Manager の認証回避
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [Ivanti, ITSM, Virtual Traffic Manager, vTM, Previdian]
+  cves: [CVE-2026-126124, CVE-2026-141275, CVE-2026-142393]
+  posts: [2026-12-10]
+- id: nikkan-sports-ransomware-2026-12
+  title: 日刊スポーツ 新聞制作システム障害（ランサムウェアの疑い）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [日刊スポーツ, 新聞制作システム]
+  cves: []
+  posts: [2026-12-10]
+- id: ibc-bank-breach-2026-12
+  title: 米 International Bank of Commerce（IBC）顧客情報窃取と恐喝
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [International Bank of Commerce, IBC, International Bancshares]
+  cves: []
+  posts: [2026-12-10]
+- id: latitude-sh-incident-2026-12
+  title: Latitude.sh のセキュリティ事案と VM 停止（Megaport 傘下）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [Latitude.sh, Megaport, Fly.io]
+  cves: []
+  posts: [2026-12-10]
+- id: daiso-betchu-system-2026-12
+  title: ダイソー 店舗別注（取り寄せ）システム不正アクセス（266,080件）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [大創産業, ダイソー, DAISO, 別注]
+  cves: []
+  posts: [2026-12-10]
+- id: medicalnote-unauthorized-access-2026-11
+  title: メディカルノート 不正アクセスと全サービス停止
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [メディカルノート, Medical Note ID, Hospital Manager]
+  cves: []
+  posts: [2026-12-10]
+- id: jp-airlines-airport-system-2026-12
+  title: 国内航空5社の空港旅客システム不具合（原因未公表）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [JAL, ANA, スターフライヤー, ソラシドエア, AIRDO, 空港システム]
+  cves: []
+  posts: [2026-12-10]
+- id: runnet-community-2026-11
+  title: RUNNET コミュニティ機能への不正アクセス（最大14,097名）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [RUNNET, アールビーズ]
+  cves: []
+  posts: [2026-12-10]
+- id: assignavi-exposure-2026-11
+  title: アサインナビ プログラム不備による情報閲覧可能状態
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [アサインナビ, エル・ティー・エス リンク]
+  cves: []
+  posts: [2026-12-10]
+- id: monogatari-inquiry-form-2026-11
+  title: 物語コーポレーション 問い合わせフォーム等の不正アクセス（約8万件）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [物語コーポレーション, 問い合わせフォーム]
+  cves: []
+  posts: [2026-12-10]
+- id: chiba-highschool-mail-2026-12
+  title: 千葉県立高校7校のメールアカウント不正利用
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [千葉県, 県立高校, 迷惑メール]
+  cves: []
+  posts: [2026-12-10]
+- id: jpcert-kimsuky-japan-2026-12
+  title: JPCERT/CC による Kimsuky の日本組織標的攻撃の解説
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [JPCERT/CC, Kimsuky, 北朝鮮, AnyDesk]
+  cves: []
+  posts: [2026-12-10]
+- id: adobe-acrobat-apsb26-204-2026-12
+  title: Adobe Acrobat/Reader の脆弱性（APSB26-204）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [Adobe, Acrobat, Reader, APSB26-204]
+  cves: []
+  posts: [2026-12-10]
+- id: watchguard-fireware-2026-12
+  title: WatchGuard Fireware / System Manager の重大な脆弱性
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [WatchGuard, Fireware, System Manager]
+  cves: [CVE-2026-93887, CVE-2026-142511, CVE-2026-129093, CVE-2026-133164, CVE-2026-129183]
+  posts: [2026-12-10]
+- id: adobe-coldfusion-apsb26-192-2026-12
+  title: Adobe 12月更新（ColdFusion CVSS 10.0 ほか）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [Adobe, ColdFusion, APSB26-192, AEM]
+  cves: [CVE-2026-130526, CVE-2026-138008, CVE-2026-136785, CVE-2026-136790]
+  posts: [2026-12-10]
+- id: chrome159-firefox162-2026-12
+  title: Chrome 159 / Firefox 162 / Thunderbird 162 の大型更新
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [Chrome 159, Firefox 162, Thunderbird, Google, Mozilla]
+  cves: []
+  posts: [2026-12-10]
+- id: glibc-output-charset-2026-12
+  title: glibc の権限昇格（OUTPUT_CHARSET、2000年から存在）
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [glibc, OUTPUT_CHARSET, Ubuntu, Debian]
+  cves: [CVE-2026-136270]
+  posts: [2026-12-10]
+- id: gvisor-escape-chain-2026-12
+  title: gVisor のコンテナ脱出4連鎖
+  first_reported: 2026-12-10
+  last_updated: 2026-12-10
+  keywords: [gVisor, Xint, Theori, コンテナ]
+  cves: []
+  posts: [2026-12-10]
