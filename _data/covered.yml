@@ -1171,10 +1171,10 @@
 - id: fbi-ncic-apparent-hack-2026-11
   title: FBI 全国犯罪情報データベース（NCIC）への不正アクセスの疑い（未確認）
   first_reported: 2026-11-24
-  last_updated: 2026-11-24
+  last_updated: 2026-12-11
   keywords: [FBI, NCIC]
   cves: []
-  posts: [2026-11-24]
+  posts: [2026-11-24, 2026-12-11]
 - id: vmware-vcenter-vmdir-auth-bypass-2026-11-24
   title: VMware vCenter の別の認証回避（CVE-2026-123903、VMSA-2026-0011）
   first_reported: 2026-11-25
@@ -1549,10 +1549,10 @@
 - id: movabletype-wizard-rce-2026-12
   title: Movable Type インストールウィザードの OS コマンドインジェクション
   first_reported: 2026-12-02
-  last_updated: 2026-12-02
-  keywords: [Movable Type, Six Apart, mt-wizard.cgi]
+  last_updated: 2026-12-11
+  keywords: [Movable Type, Six Apart, mt-wizard.cgi, PowerCMS, JVN47533099]
   cves: [CVE-2026-125615]
-  posts: [2026-12-02]
+  posts: [2026-12-02, 2026-12-11]
 - id: wp-rocket-rce-2026-11
   title: WordPress「WP Rocket」の認証不要 RCE
   first_reported: 2026-12-02
@@ -2011,10 +2011,10 @@
 - id: microsoft-patch-tuesday-2026-12
   title: Microsoft 2026年12月月例更新（1,300件超、Exchange ゼロデイは未修正）
   first_reported: 2026-12-09
-  last_updated: 2026-12-10
+  last_updated: 2026-12-11
   keywords: [Microsoft, Patch Tuesday, 月例更新, NemesIIS, Narrator, Entra Connect, IIS2Bleed, IIS, ASP.NET]
   cves: [CVE-2026-135312, CVE-2026-20961, CVE-2026-142748, CVE-2026-145705]
-  posts: [2026-12-09, 2026-12-10]
+  posts: [2026-12-09, 2026-12-10, 2026-12-11]
 - id: australia-post-breach-2026-12
   title: Australia Post 顧客約500万人・従業員約33.5万人の情報流出
   first_reported: 2026-12-09
@@ -2025,17 +2025,17 @@
 - id: woolworths-cyber-incident-2026-12
   title: 豪 Woolworths の顧客データベース侵害と2件目の攻撃によるネット通販停止
   first_reported: 2026-12-09
-  last_updated: 2026-12-09
+  last_updated: 2026-12-11
   keywords: [Woolworths, Everyday Rewards, BIG W, Milkrun, KrimCo]
   cves: []
-  posts: [2026-12-09]
+  posts: [2026-12-09, 2026-12-11]
 - id: apereo-cas-ai-attack-2026-12
   title: Apereo CAS の脆弱性悪用（AI 支援の攻撃者、MFA 秘密情報約9,000件窃取）
   first_reported: 2026-12-09
-  last_updated: 2026-12-09
+  last_updated: 2026-12-11
   keywords: [Apereo CAS, CAS, CrowdStrike]
   cves: []
-  posts: [2026-12-09]
+  posts: [2026-12-09, 2026-12-11]
 - id: extendthemes-wordpress-supply-chain-2026-12
   title: ExtendThemes 製 WordPress プラグインのサプライチェーン攻撃
   first_reported: 2026-12-09
@@ -2067,10 +2067,10 @@
 - id: nestle-extortion-claim-2026-12
   title: Nestlé へのサイバー攻撃と恐喝グループのデータ窃取主張（未確認）
   first_reported: 2026-12-09
-  last_updated: 2026-12-09
+  last_updated: 2026-12-11
   keywords: [Nestlé, Nestle, ネスレ, Emperador, The Cabal]
   cves: []
-  posts: [2026-12-09]
+  posts: [2026-12-09, 2026-12-11]
 - id: agco-ptx-cyberattack-2026-12
   title: AGCO の PTx 部門への不正アクセスと製造停止（SEC 8-K）
   first_reported: 2026-12-09
@@ -2165,10 +2165,10 @@
 - id: cisa-kev-six-2026-12-09
   title: CISA KEV 6件追加（WhatsApp・Linux BPF・Cisco SEG・F5）
   first_reported: 2026-12-10
-  last_updated: 2026-12-10
-  keywords: [CISA, KEV, WhatsApp, Linux, BPF, Cisco Secure Email Gateway, F5, BIG-IP APM, AI Guardrails]
+  last_updated: 2026-12-11
+  keywords: [CISA, KEV, WhatsApp, Linux, BPF, Cisco Secure Email Gateway, F5, BIG-IP APM, AI Guardrails, Cisco AsyncOS, Anti-Spam, K000163963, K000163962]
   cves: [CVE-2026-23871, CVE-2026-52910, CVE-2026-131530, CVE-2026-144435, CVE-2026-145717]
-  posts: [2026-12-10]
+  posts: [2026-12-10, 2026-12-11]
 - id: ivanti-itsm-rce-2026-12
   title: Ivanti ITSM の CVSS 10.0 脆弱性と悪用試行、Virtual Traffic Manager の認証回避
   first_reported: 2026-12-10
@@ -2295,3 +2295,136 @@
   keywords: [gVisor, Xint, Theori, コンテナ]
   cves: []
   posts: [2026-12-10]
+- id: fortinet-fortimanager-auth-bypass-2026-12
+  title: Fortinet FortiManager・FortiAnalyzer の認証回避（悪用確認・CISA KEV追加）
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [Fortinet, FortiManager, FortiAnalyzer, FortiWeb, FortiAuthenticator, FG-IR-26-290]
+  cves: [CVE-2026-147577, CVE-2026-149137, CVE-2026-142383, CVE-2026-149138]
+  posts: [2026-12-11]
+- id: montbell-website-breach-2026-12
+  title: モンベル ウェブサイトへの不正アクセス（のべ約439万件）
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [モンベル, モンベルクラブ, montbell]
+  cves: []
+  posts: [2026-12-11]
+- id: nhn-techorus-cygames-2026-12
+  title: NHN テコラス管理サーバーへの不正アクセスと Cygames 5タイトルへの影響
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [NHN テコラス, NHN Techorus, Cygames, ウマ娘, グランブルーファンタジー, プリンセスコネクト, 神撃のバハムート, シンデレラガールズ, MMDS]
+  cves: []
+  posts: [2026-12-11]
+- id: panos-saml-signature-kev-2026-12
+  title: PAN-OS SAML 署名検証の不備（悪用の試み・CISA KEV追加）
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [Palo Alto Networks, PAN-OS, SAML, GlobalProtect, Panorama, Prisma Access]
+  cves: [CVE-2026-0342]
+  posts: [2026-12-11]
+- id: jetbrains-teamcity-agent-auth-bypass-2026-12
+  title: JetBrains TeamCity On-Premises の認証回避（悪用・CISA KEV追加）
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [JetBrains, TeamCity, watchTowr, ビルドエージェント]
+  cves: [CVE-2026-136858]
+  posts: [2026-12-11]
+- id: gmo-globalsign-wadax-wp-2026-12
+  title: GMO グローバルサインHD「WADAX あんしんWPサーバー」への不正アクセス（契約712件）
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [GMOグローバルサインHD, WADAX, あんしんWPサーバー, WordPress]
+  cves: []
+  posts: [2026-12-11]
+- id: uk-labour-party-cyber-incident-2026-12
+  title: 英国労働党のサイバーインシデントとデジタルツール停止
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [Labour Party, 英国労働党, Contact Creator, Labour One, NCSC, ICO]
+  cves: []
+  posts: [2026-12-11]
+- id: chaos-ransomware-takedown-2026-12
+  title: ドイツ当局によるランサムウェア Chaos（BlackSuit・Royal 後継とみられる）のインフラ解体
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [Chaos, BlackSuit, Royal, ニーダーザクセン, ウクライナ, Operation Checkmate]
+  cves: []
+  posts: [2026-12-11]
+- id: fbi-hiring-portal-shinyhunters-2026-12
+  title: FBI 採用ポータル侵害（少なくとも10万人）と議員の指摘
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [FBI, ShinyHunters, 採用ポータル, Raskin]
+  cves: []
+  posts: [2026-12-11]
+- id: teraterm-multiple-vulns-2026-12
+  title: Tera Term の複数の脆弱性
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [Tera Term, TTSSH, TTProxy, JVN95360045]
+  cves: [CVE-2026-137692, CVE-2026-137693, CVE-2026-137694, CVE-2026-137695, CVE-2026-137696, CVE-2026-137697, CVE-2026-137698, CVE-2026-137699]
+  posts: [2026-12-11]
+- id: weborca-onprem-vulns-2026-12
+  title: WebORCA オンプレ版の複数の脆弱性
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [WebORCA, 日医標準レセプトソフト]
+  cves: [CVE-2026-137167, CVE-2026-140859, CVE-2026-141676]
+  posts: [2026-12-11]
+- id: mic-accounting-software-xss-2026-12
+  title: 総務省提供の会計帳簿・収支報告書等作成ソフトの XSS
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [総務省, 収支報告書, JVN63837644]
+  cves: [CVE-2026-131907]
+  posts: [2026-12-11]
+- id: jpcert-ai-resource-hijacking-2026-12
+  title: JPCERT/CC による AI リソース悪用の解説
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [JPCERT/CC, LLMjacking, Bedrock, AI]
+  cves: []
+  posts: [2026-12-11]
+- id: orjson-unpatched-vulns-2026-12
+  title: orjson の未修正の重大な脆弱性
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [orjson, Python, Trail of Bits, CERT/CC]
+  cves: [CVE-2026-111182, CVE-2026-111186, CVE-2026-111189]
+  posts: [2026-12-11]
+- id: apache-httpd-2-4-72-2026-12
+  title: Apache HTTP Server 2.4.72 の修正（mod_http2・mod_ssl）
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [Apache, httpd, mod_http2, mod_ssl]
+  cves: [CVE-2026-137827, CVE-2026-130807]
+  posts: [2026-12-11]
+- id: linux-tcpip-uaf-2026-12
+  title: Linux カーネル TCP/IP の use-after-free 2件
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [Linux, カーネル, TCP/IP, Debian, Ubuntu]
+  cves: [CVE-2026-143204, CVE-2026-143466]
+  posts: [2026-12-11]
+- id: immigration-systems-exposure-2026-12
+  title: 6か国の入国管理システムの欠陥によるパスポート・ビザ情報の露出
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [入国管理, ビザ, ナイジェリア, エチオピア, フィジー, ガーナ, スリランカ, ザンビア, Black Hat Europe]
+  cves: []
+  posts: [2026-12-11]
+- id: nvidia-cuda-quantum-quantumrift-2026-12
+  title: NVIDIA CUDA-Quantum の QuantumRift
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [NVIDIA, CUDA-Quantum, QuantumRift]
+  cves: [CVE-2026-24224]
+  posts: [2026-12-11]
+- id: cisa-kev-windows-105519-2026-12
+  title: CISA KEV 追加の Windows CVE-2026-105519（詳細未確認）
+  first_reported: 2026-12-11
+  last_updated: 2026-12-11
+  keywords: [CISA KEV, Windows, Microsoft]
+  cves: [CVE-2026-105519]
+  posts: [2026-12-11]
