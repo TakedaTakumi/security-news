@@ -1955,10 +1955,10 @@
 - id: principal-financial-cyberattack-2026-12
   title: Principal Financial Group のサイバー攻撃によるシステム停止（報道ベース）
   first_reported: 2026-12-08
-  last_updated: 2026-12-08
-  keywords: [Principal Financial Group, Principal]
+  last_updated: 2026-12-12
+  keywords: [Principal Financial Group, Principal, 集団訴訟]
   cves: []
-  posts: [2026-12-08]
+  posts: [2026-12-08, 2026-12-12]
 - id: autobacs-autostyle-2026-11
   title: オートバックス通販「オートスタイル」不正アクセス
   first_reported: 2026-12-08
@@ -2011,10 +2011,10 @@
 - id: microsoft-patch-tuesday-2026-12
   title: Microsoft 2026年12月月例更新（1,300件超、Exchange ゼロデイは未修正）
   first_reported: 2026-12-09
-  last_updated: 2026-12-11
-  keywords: [Microsoft, Patch Tuesday, 月例更新, NemesIIS, Narrator, Entra Connect, IIS2Bleed, IIS, ASP.NET]
-  cves: [CVE-2026-135312, CVE-2026-20961, CVE-2026-142748, CVE-2026-145705]
-  posts: [2026-12-09, 2026-12-10, 2026-12-11]
+  last_updated: 2026-12-12
+  keywords: [Microsoft, Patch Tuesday, 月例更新, NemesIIS, Narrator, Entra Connect, IIS2Bleed, IIS, ASP.NET, 定例外]
+  cves: [CVE-2026-135312, CVE-2026-20961, CVE-2026-142748, CVE-2026-145705, CVE-2026-105519]
+  posts: [2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12]
 - id: australia-post-breach-2026-12
   title: Australia Post 顧客約500万人・従業員約33.5万人の情報流出
   first_reported: 2026-12-09
@@ -2422,9 +2422,79 @@
   cves: [CVE-2026-24224]
   posts: [2026-12-11]
 - id: cisa-kev-windows-105519-2026-12
-  title: CISA KEV 追加の Windows CVE-2026-105519（詳細未確認）
+  title: CISA KEV 追加の Windows CVE-2026-105519（IIS 定例外パッチ）
   first_reported: 2026-12-11
-  last_updated: 2026-12-11
+  last_updated: 2026-12-12
   keywords: [CISA KEV, Windows, Microsoft]
   cves: [CVE-2026-105519]
-  posts: [2026-12-11]
+  posts: [2026-12-11, 2026-12-12]
+- id: us-state-unemployment-attacks-2026-12
+  title: 米国の州の失業保険システムへの攻撃（17州に影響と報道、AI関与は未検証）
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [失業保険, 米労働省, Department of Labor, CGI, カンザス, メリーランド, ウィスコンシン, テキサス]
+  cves: []
+  posts: [2026-12-12]
+- id: github-internal-repos-customer-data-2026-12
+  title: GitHub 5月の侵害で内部リポジトリ約4,300件に企業顧客の情報
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [GitHub, Nx Console, TeamPCP, GitHub Enterprise Server, VS Code拡張]
+  cves: [CVE-2026-48027]
+  posts: [2026-12-12]
+- id: zenginkyo-pcic-unauthorized-access-2026-12
+  title: 全国銀行個人信用情報センター 本人申告・本人開示システムへの不正アクセス（約12.4万人、報道ベース）
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [全国銀行協会, 全銀協, 全国銀行個人信用情報センター, 本人開示, 本人申告]
+  cves: []
+  posts: [2026-12-12]
+- id: avant-breach-2026-12
+  title: Avant 約1,099万人の個人情報流出
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [Avant, N0n, 委託先認証情報, 米国]
+  cves: []
+  posts: [2026-12-12]
+- id: czech-interior-ministry-cyberattack-2026-12
+  title: チェコ内務省へのサイバー攻撃と行政サービス停止
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [チェコ, 内務省, eDoklady, DIA, 市民ポータル]
+  cves: []
+  posts: [2026-12-12]
+- id: tv-asahi-business-system-2026-12
+  title: テレビ朝日 業務システムへの不正アクセス（報道ベース）
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [テレビ朝日, 業務システム, 不正アクセス]
+  cves: []
+  posts: [2026-12-12]
+- id: plume-castle-sharepoint-netscaler-2026-12
+  title: PLUME CASTLE（SharePoint ゼロデイ・NetScaler ブートキット）と Citrix NetScaler 6件の修正
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [PLUME CASTLE, UNC6851, Storm-2562, SharePoint, NetScaler, FLASHHILL, COLDSTART, GTIG, Citrix]
+  cves: [CVE-2026-56164, CVE-2026-141110, CVE-2026-141111, CVE-2026-141112, CVE-2026-141113, CVE-2026-141122, CVE-2026-141123]
+  posts: [2026-12-12]
+- id: gitlab-patch-30-vulns-2026-12
+  title: GitLab 30件の脆弱性修正
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [GitLab]
+  cves: [CVE-2026-109113, CVE-2026-137111]
+  posts: [2026-12-12]
+- id: vite-cve-2026-140097-havoc-2026-12
+  title: Vite の重大な脆弱性 CVE-2026-140097 の悪用
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [Vite, Havoc, Unit 42]
+  cves: [CVE-2026-140097]
+  posts: [2026-12-12]
+- id: intel-etherscape-2026-12
+  title: Intel Ethernet「Etherscape」（Black Hat Europe）
+  first_reported: 2026-12-12
+  last_updated: 2026-12-12
+  keywords: [Intel, Etherscape, SR-IOV, Black Hat Europe]
+  cves: [CVE-2024-23497]
+  posts: [2026-12-12]
