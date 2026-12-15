@@ -1241,10 +1241,10 @@
 - id: cisa-kev-mitel-danfoss-juniper-2026-11
   title: CISA KEV 追加（Mitel MiCollab・Danfoss AK-SM 800A・Xen Orchestra・Juniper Session Smart）
   first_reported: 2026-11-26
-  last_updated: 2026-11-27
-  keywords: [CISA KEV, Mitel, MiCollab, MISA-2026-0012, Danfoss, AK-SM 800A, Juniper, Session Smart Conductor]
+  last_updated: 2026-12-15
+  keywords: [CISA KEV, Mitel, MiCollab, MISA-2026-0012, Danfoss, AK-SM 800A, Juniper, Session Smart Conductor, MiVoice Business SVI, Lupovis]
   cves: [CVE-2026-133323, CVE-2026-133303, CVE-2026-133311, CVE-2026-133275, CVE-2026-133324, CVE-2023-25915, CVE-2023-25914, CVE-2025-41450, CVE-2026-133469, CVE-2026-103406, CVE-2026-129713]
-  posts: [2026-11-26, 2026-11-27]
+  posts: [2026-11-26, 2026-11-27, 2026-12-15]
 - id: fincen-intrusion-2026-11
   title: 米財務省 FinCEN への不正アクセスと一部システム停止
   first_reported: 2026-11-26
@@ -2011,10 +2011,10 @@
 - id: microsoft-patch-tuesday-2026-12
   title: Microsoft 2026年12月月例更新（1,300件超、Exchange ゼロデイは未修正）
   first_reported: 2026-12-09
-  last_updated: 2026-12-14
-  keywords: [Microsoft, Patch Tuesday, 月例更新, NemesIIS, Narrator, Entra Connect, IIS2Bleed, IIS, ASP.NET, 定例外, ARTEX, Huntress, Bitdefender, eSentire, Unit 42, Sorry ランサムウェア]
+  last_updated: 2026-12-15
+  keywords: [Microsoft, Patch Tuesday, 月例更新, NemesIIS, Narrator, Entra Connect, IIS2Bleed, IIS, ASP.NET, 定例外, ARTEX, Huntress, Bitdefender, eSentire, Unit 42, Sorry ランサムウェア, Etherscan, Reuters, SOCRadar, NASA]
   cves: [CVE-2026-135312, CVE-2026-20961, CVE-2026-142748, CVE-2026-145705, CVE-2026-105519]
-  posts: [2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14]
+  posts: [2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15]
 - id: australia-post-breach-2026-12
   title: Australia Post 顧客約500万人・従業員約33.5万人の情報流出
   first_reported: 2026-12-09
@@ -2431,10 +2431,10 @@
 - id: us-state-unemployment-attacks-2026-12
   title: 米国の州の失業保険システムへの攻撃（17州に影響と報道、AI関与は未検証）
   first_reported: 2026-12-12
-  last_updated: 2026-12-12
-  keywords: [失業保険, 米労働省, Department of Labor, CGI, カンザス, メリーランド, ウィスコンシン, テキサス]
+  last_updated: 2026-12-15
+  keywords: [失業保険, 米労働省, Department of Labor, CGI, カンザス, メリーランド, ウィスコンシン, テキサス, 社会保障局, SSA]
   cves: []
-  posts: [2026-12-12]
+  posts: [2026-12-12, 2026-12-15]
 - id: github-internal-repos-customer-data-2026-12
   title: GitHub 5月の侵害で内部リポジトリ約4,300件に企業顧客の情報
   first_reported: 2026-12-12
@@ -2487,10 +2487,10 @@
 - id: vite-cve-2026-140097-havoc-2026-12
   title: Vite の重大な脆弱性 CVE-2026-140097 の悪用
   first_reported: 2026-12-12
-  last_updated: 2026-12-12
-  keywords: [Vite, Havoc, Unit 42]
+  last_updated: 2026-12-15
+  keywords: [Vite, Havoc, Unit 42, Lupovis, VulnCheck, Claude Code, Codex, Gemini CLI]
   cves: [CVE-2026-140097]
-  posts: [2026-12-12]
+  posts: [2026-12-12, 2026-12-15]
 - id: intel-etherscape-2026-12
   title: Intel Ethernet「Etherscape」（Black Hat Europe）
   first_reported: 2026-12-12
@@ -2564,10 +2564,10 @@
 - id: apexx-airlines-breach-2026-12
   title: 決済事業者 APEXX の侵害（Ryanair 約50万人、Jet2 約7.5万人、Virgin Atlantic 約100人）
   first_reported: 2026-12-14
-  last_updated: 2026-12-14
-  keywords: [APEXX, Apexx Global, Ryanair, Jet2, Virgin Atlantic, 決済事業者]
+  last_updated: 2026-12-15
+  keywords: [APEXX, Apexx Global, Ryanair, Jet2, Virgin Atlantic, 決済事業者, LOT, Wizz Air]
   cves: []
-  posts: [2026-12-14]
+  posts: [2026-12-14, 2026-12-15]
 - id: cainz-member-system-2026-12
   title: カインズ 会員情報システムへの不正アクセス（第二報：会員番号約38.8万件ほか）
   first_reported: 2026-12-14
@@ -2603,3 +2603,136 @@
   keywords: [StormBamboo, Volexity, Sliver, ネパール, チベット]
   cves: []
   posts: [2026-12-14]
+- id: gmo-onamae-conoha-wing-2026-12
+  title: GMOインターネット お名前.com レンタルサーバー・ConoHa WING の不正アクセスの可能性と全サーバー停止
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [GMOインターネット, お名前.com, レンタルサーバー, ConoHa WING]
+  cves: []
+  posts: [2026-12-15]
+- id: yodobashi-external-link-system-2026-12
+  title: ヨドバシカメラ 外部サービス連携システムへの不正アクセス（メールアドレス約1,043万件）
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [ヨドバシカメラ, ヨドバシ, メールアドレス]
+  cves: []
+  posts: [2026-12-15]
+- id: recruit-jalan-2026-12
+  title: リクルート じゃらんnet 関連システムへの不審なアクセスとサービス停止
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [リクルート, じゃらん, じゃらんnet]
+  cves: []
+  posts: [2026-12-15]
+- id: justsystem-justmyshop-2026-12
+  title: ジャストシステム Just MyShop 会員情報最大1,485,216件が閲覧可能な状態に
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [ジャストシステム, Just MyShop, JustMyShop]
+  cves: []
+  posts: [2026-12-15]
+- id: kakuyasu-netshop-2026-12
+  title: ひとまいる カクヤスネットショッピング 顧客情報1,291,116アカウントの漏えい
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [ひとまいる, カクヤス, カクヤスネットショッピング]
+  cves: []
+  posts: [2026-12-15]
+- id: nissen-online-2026-12
+  title: ニッセン ニッセンオンラインへの不正アクセス（カード番号の一部・認証トークンの一部）
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [ニッセン, ニッセンオンライン]
+  cves: []
+  posts: [2026-12-15]
+- id: mailbird-installer-malware-2026-12
+  title: Mailbird Windows版 公式インストーラ・アプリ内アップデートへのマルウェア混入（4.38.2）
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [Mailbird, Mailbird Next, 4.38.2]
+  cves: []
+  posts: [2026-12-15]
+- id: zotero-mcp-pypi-2026-12
+  title: PyPI zotero-mcp-server 0.18.1 と GHCR イメージの乗っ取り
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [zotero-mcp-server, PyPI, GHCR, StepSecurity, Socket, SafeDep]
+  cves: []
+  posts: [2026-12-15]
+- id: jbcc-qanat-universe-2026-12
+  title: JBCC Qanat Universe クラウド環境への不正アクセス（API接続情報58社分）
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [JBCC, Qanat Universe, API]
+  cves: []
+  posts: [2026-12-15]
+- id: pfn-pfcp-preloca-2026-12
+  title: Preferred Networks PFCP・プリロカへの不正アクセス（第2報）
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [Preferred Networks, PFN, PFCP, プリロカ]
+  cves: []
+  posts: [2026-12-15]
+- id: akira-operation-dystopia-2026-12
+  title: 国際共同作戦による Akira ランサムウェア基盤の摘発
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [Akira, ランサムウェア, Europol, 国際共同作戦]
+  cves: []
+  posts: [2026-12-15]
+- id: uk-fsb-center16-energy-2026-12
+  title: 英国による英エネルギー部門攻撃のロシア FSB Center 16 への帰属と制裁
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [英国, FSB, Center 16, エネルギー部門, 制裁]
+  cves: []
+  posts: [2026-12-15]
+- id: sonpo-boshunin-system-2026-12
+  title: 日本損害保険協会 募集人・資格情報システムへの不正ログイン（最大20,879件）
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [日本損害保険協会, 損保協会, 募集人]
+  cves: []
+  posts: [2026-12-15]
+- id: ozmall-starts-2026-12
+  title: スターツ出版 オズモール 会員メールアドレスの漏えいとサービス一時停止
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [スターツ出版, オズモール, OZmall]
+  cves: []
+  posts: [2026-12-15]
+- id: ntv-business-system-2026-12
+  title: 日本テレビ放送網 一部業務システム利用者52人分の情報漏えい
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [日本テレビ, 日本テレビ放送網]
+  cves: []
+  posts: [2026-12-15]
+- id: libero-shataku-navi-2026-12
+  title: リベロ 社宅ラクっと NAVI 電話番号・メールアドレスの漏えい
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [リベロ, 社宅ラクっと NAVI]
+  cves: []
+  posts: [2026-12-15]
+- id: cybozu-remote-service-kessai-navi-jvn-2026-12
+  title: JVN サイボウズ リモートサービス・決済ナビ EC-CUBE 決済モジュールの脆弱性
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [JVN, サイボウズ, リモートサービス, 決済ナビ, EC-CUBE]
+  cves: [CVE-2026-138572, CVE-2026-133573, CVE-2026-142370]
+  posts: [2026-12-15]
+- id: m365-softseal-spoofing-2026-12
+  title: Microsoft 365／Defender for Office 365 のなりすまし欠陥（Guardio SoftSeal）
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [Microsoft 365, Defender for Office 365, Guardio, SoftSeal, ADV260002]
+  cves: []
+  posts: [2026-12-15]
+- id: lot-wizzair-breaches-2026-12
+  title: LOT ポーランド航空・Wizz Air の顧客データ漏えい（APEXX とは別件）
+  first_reported: 2026-12-15
+  last_updated: 2026-12-15
+  keywords: [LOT, LOT ポーランド航空, Wizz Air, PGL]
+  cves: []
+  posts: [2026-12-15]
