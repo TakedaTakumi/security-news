@@ -639,10 +639,10 @@
 - id: sap-patchday-2026-11
   title: SAP 11月更新 CVSS 10.0 の脆弱性4件（ICM2SHELL・PROXYGATE）
   first_reported: 2026-11-11
-  last_updated: 2026-11-11
-  keywords: [SAP, NetWeaver, Web Dispatcher, SAP Gateway, ICM2SHELL, PROXYGATE]
+  last_updated: 2026-12-17
+  keywords: [SAP, NetWeaver, Web Dispatcher, SAP Gateway, ICM2SHELL, PROXYGATE, Onapsis, CISA KEV]
   cves: [CVE-2026-76964, CVE-2026-89126, CVE-2026-120017, CVE-2026-89103]
-  posts: [2026-11-11]
+  posts: [2026-11-11, 2026-12-17]
 - id: zoom-workplace-windows-2026-11
   title: Zoom Workplace for Windows の Critical 脆弱性
   first_reported: 2026-11-11
@@ -1178,10 +1178,10 @@
 - id: vmware-vcenter-vmdir-auth-bypass-2026-11-24
   title: VMware vCenter の別の認証回避（CVE-2026-123903、VMSA-2026-0011）
   first_reported: 2026-11-25
-  last_updated: 2026-12-16
-  keywords: [VMware, vCenter, Broadcom, vmdir, VMSA-2026-0011, CISA KEV]
+  last_updated: 2026-12-17
+  keywords: [VMware, vCenter, Broadcom, vmdir, VMSA-2026-0011, CISA KEV, Hive Pro]
   cves: [CVE-2026-123903, CVE-2026-123904, CVE-2026-123910, CVE-2026-123911]
-  posts: [2026-11-25, 2026-11-27, 2026-12-16]
+  posts: [2026-11-25, 2026-11-27, 2026-12-16, 2026-12-17]
 - id: kepco-data-breach-2026-11
   title: 韓国電力公社（KEPCO）の約152万人分の情報流出
   first_reported: 2026-11-25
@@ -2606,10 +2606,10 @@
 - id: gmo-onamae-conoha-wing-2026-12
   title: GMOインターネット お名前.com レンタルサーバー・ConoHa WING の不正アクセスの可能性と全サーバー停止
   first_reported: 2026-12-15
-  last_updated: 2026-12-15
+  last_updated: 2026-12-17
   keywords: [GMOインターネット, お名前.com, レンタルサーバー, ConoHa WING]
   cves: []
-  posts: [2026-12-15]
+  posts: [2026-12-15, 2026-12-17]
 - id: yodobashi-external-link-system-2026-12
   title: ヨドバシカメラ 外部サービス連携システムへの不正アクセス（メールアドレス約1,043万件）
   first_reported: 2026-12-15
@@ -2774,10 +2774,10 @@
 - id: onlyoffice-workspace-kev-2026-12
   title: ONLYOFFICE Workspace の脆弱性 CISA KEV 追加
   first_reported: 2026-12-16
-  last_updated: 2026-12-16
-  keywords: [ONLYOFFICE, Workspace, CISA KEV]
+  last_updated: 2026-12-17
+  keywords: [ONLYOFFICE, Workspace, CISA KEV, Mono, ViewState]
   cves: [CVE-2026-142119]
-  posts: [2026-12-16]
+  posts: [2026-12-16, 2026-12-17]
 - id: golfdo-online-shop-2026-12
   title: ゴルフ・ドゥ オンラインショップ お問い合わせ機能の脆弱性悪用（29,750人、一次未確認）
   first_reported: 2026-12-16
@@ -2792,3 +2792,80 @@
   keywords: [MetLife, SEC, 団体保険]
   cves: []
   posts: [2026-12-16]
+- id: cisco-asa-ftd-vpn-rce-kev-2026-12
+  title: Cisco ASA/FTD の VPN Webサーバーの CVSS 10.0 脆弱性（悪用確認・CISA KEV）
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [Cisco, ASA, FTD, Secure Firewall, VPN, CISA KEV]
+  cves: [CVE-2026-131524, CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529]
+  posts: [2026-12-17]
+- id: redis-dev-systems-breach-2026-12
+  title: Redis 開発環境への侵入と署名鍵の交換
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [Redis, GitHub Actions, APT署名鍵, packages.redis.io, memtier_benchmark]
+  cves: []
+  posts: [2026-12-17]
+- id: pizzahut-payment-api-2026-10
+  title: ピザハット・ジャパン 決済APIへの不正アクセス（漏えい対象約407万件）
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [ピザハット, ピザハット・ジャパン, 決済API, オンライン注文]
+  cves: []
+  posts: [2026-12-17]
+- id: crossplus-ec-2026-12
+  title: クロスプラス ECサイトへの不正アクセス（最大89,040名）
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [クロスプラス, CROSS PLUS, ECサイト, マイページ, パスワード再発行]
+  cves: []
+  posts: [2026-12-17]
+- id: sado-kisen-2026-12
+  title: 佐渡汽船 サーバーへの不正アクセス（第2報で対象拡大）
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [佐渡汽船, 乗船券予約, 会員サイト]
+  cves: []
+  posts: [2026-12-17]
+- id: julia-ci-secrets-breach-2026-12
+  title: Julia 言語の CI 秘密情報の窃取（2026年2回目）
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [Julia, JuliaLang, CI, turbopuffer, PyPI, AWS]
+  cves: []
+  posts: [2026-12-17]
+- id: linux-ktls-dirty-wrap-2026-12
+  title: Linux カーネル kTLS の権限昇格「Dirty Wrap」
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [Linux, kTLS, Dirty Wrap, カーネル]
+  cves: [CVE-2026-145930]
+  posts: [2026-12-17]
+- id: oracle24shell-cspu-2026-12
+  title: Oracle Database XML DB の「Oracle24Shell」と12月 CSPU
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [Oracle, Oracle Database, XML DB, Oracle24Shell, Xint, CSPU]
+  cves: [CVE-2026-127507]
+  posts: [2026-12-17]
+- id: gitlab-exiftool-rce-2026-12
+  title: GitLab の ExifTool の重大な脆弱性
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [GitLab, ExifTool, Image::ExifTool]
+  cves: [CVE-2026-151084]
+  posts: [2026-12-17]
+- id: hinemos-auth-missing-2026-12
+  title: Hinemos の認証不備（JVN#11272932）
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [Hinemos, JVN11272932]
+  cves: [CVE-2026-142765]
+  posts: [2026-12-17]
+- id: cisa-kev-22-2026-12-16
+  title: CISA KEV に22件追加（2026年12月16日）
+  first_reported: 2026-12-17
+  last_updated: 2026-12-17
+  keywords: [CISA KEV, FortiWeb, F5, Veeam, Next.js, Grafana, Liferay, Windows]
+  cves: [CVE-2026-142383, CVE-2026-41225, CVE-2026-58072, CVE-2026-58073, CVE-2026-145705, CVE-2025-29927, CVE-2025-4123]
+  posts: [2026-12-17]
