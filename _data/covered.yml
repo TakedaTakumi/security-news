@@ -128,10 +128,10 @@
 - id: times-car-2026-10
   title: タイムズカー 不正アクセス（本人確認書類画像約146万件）
   first_reported: 2026-10-28
-  last_updated: 2026-10-28
-  keywords: [パーク24, タイムズモビリティ, タイムズカー, タイムズクラブ]
+  last_updated: 2026-12-18
+  keywords: [パーク24, タイムズモビリティ, タイムズカー, タイムズクラブ, 個人情報保護委員会, 行政指導]
   cves: []
-  posts: [2026-10-28]
+  posts: [2026-10-28, 2026-12-18]
 - id: studio-design-2026-10
   title: Studio クラウド環境への不正アクセス（復号用鍵も読み出し）
   first_reported: 2026-10-28
@@ -2011,10 +2011,10 @@
 - id: microsoft-patch-tuesday-2026-12
   title: Microsoft 2026年12月月例更新（1,300件超、Exchange ゼロデイは未修正）
   first_reported: 2026-12-09
-  last_updated: 2026-12-16
-  keywords: [Microsoft, Patch Tuesday, 月例更新, NemesIIS, Narrator, Entra Connect, IIS2Bleed, IIS, ASP.NET, 定例外, ARTEX, Huntress, Bitdefender, eSentire, Unit 42, Sorry ランサムウェア, Etherscan, Reuters, SOCRadar, NASA, アイネット, NemesIIS Autohunt, JPCERT/CC, at260039, nmsadm]
+  last_updated: 2026-12-18
+  keywords: [Microsoft, Patch Tuesday, 月例更新, NemesIIS, Narrator, Entra Connect, IIS2Bleed, IIS, ASP.NET, 定例外, ARTEX, Huntress, Bitdefender, eSentire, Unit 42, Sorry ランサムウェア, Etherscan, Reuters, SOCRadar, NASA, アイネット, NemesIIS Autohunt, JPCERT/CC, at260039, nmsadm, 司法省, Infrawatch, Gambit]
   cves: [CVE-2026-135312, CVE-2026-20961, CVE-2026-142748, CVE-2026-145705, CVE-2026-105519]
-  posts: [2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16]
+  posts: [2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-18]
 - id: australia-post-breach-2026-12
   title: Australia Post 顧客約500万人・従業員約33.5万人の情報流出
   first_reported: 2026-12-09
@@ -2298,10 +2298,10 @@
 - id: fortinet-fortimanager-auth-bypass-2026-12
   title: Fortinet FortiManager・FortiAnalyzer の認証回避（悪用確認・CISA KEV追加）
   first_reported: 2026-12-11
-  last_updated: 2026-12-11
-  keywords: [Fortinet, FortiManager, FortiAnalyzer, FortiWeb, FortiAuthenticator, FG-IR-26-290]
+  last_updated: 2026-12-18
+  keywords: [Fortinet, FortiManager, FortiAnalyzer, FortiWeb, FortiAuthenticator, FG-IR-26-290, Lava Security]
   cves: [CVE-2026-147577, CVE-2026-149137, CVE-2026-142383, CVE-2026-149138]
-  posts: [2026-12-11]
+  posts: [2026-12-11, 2026-12-18]
 - id: montbell-website-breach-2026-12
   title: モンベル ウェブサイトへの不正アクセス（のべ約439万件）
   first_reported: 2026-12-11
@@ -2592,10 +2592,10 @@
 - id: secomtrust-passport-serial-2026-12
   title: セコムパスポート for Web（OV・SR3.0）証明書のシリアル番号生成の不備と12月19日の失効
   first_reported: 2026-12-14
-  last_updated: 2026-12-16
+  last_updated: 2026-12-18
   keywords: [セコムトラストシステムズ, セコムパスポート for Web, SR3.0, SSL/TLS証明書, NII, UPKI, JPRS, デジタル庁, Mozilla]
   cves: []
-  posts: [2026-12-14, 2026-12-16]
+  posts: [2026-12-14, 2026-12-16, 2026-12-18]
 - id: stormbamboo-nepal-flood-sliver-2026-12
   title: StormBamboo のネパール・チベット洪水を口実にしたフィッシング（Sliver、200以上の標的）
   first_reported: 2026-12-14
@@ -2795,10 +2795,10 @@
 - id: cisco-asa-ftd-vpn-rce-kev-2026-12
   title: Cisco ASA/FTD の VPN Webサーバーの CVSS 10.0 脆弱性（悪用確認・CISA KEV）
   first_reported: 2026-12-17
-  last_updated: 2026-12-17
-  keywords: [Cisco, ASA, FTD, Secure Firewall, VPN, CISA KEV]
+  last_updated: 2026-12-18
+  keywords: [Cisco, ASA, FTD, Secure Firewall, VPN, CISA KEV, JPCERT/CC, at260040]
   cves: [CVE-2026-131524, CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529]
-  posts: [2026-12-17]
+  posts: [2026-12-17, 2026-12-18]
 - id: redis-dev-systems-breach-2026-12
   title: Redis 開発環境への侵入と署名鍵の交換
   first_reported: 2026-12-17
@@ -2869,3 +2869,108 @@
   keywords: [CISA KEV, FortiWeb, F5, Veeam, Next.js, Grafana, Liferay, Windows]
   cves: [CVE-2026-142383, CVE-2026-41225, CVE-2026-58072, CVE-2026-58073, CVE-2026-145705, CVE-2025-29927, CVE-2025-4123]
   posts: [2026-12-17]
+- id: barracuda-esg-cmdi-kev-2026-12
+  title: Barracuda Email Security Gateway のコマンドインジェクション（悪用確認・CISA KEV）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [Barracuda, Email Security Gateway, ESG, BNSF-40690, CISA KEV]
+  cves: [CVE-2026-151754]
+  posts: [2026-12-18]
+- id: drupal-jsonapi-sa-core-2026-020
+  title: Drupal コア JSON:API のアクセス制御不備（SA-CORE-2026-020、悪用確認・CISA KEV）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [Drupal, JSON:API, SA-CORE-2026-020, CISA KEV]
+  cves: [CVE-2026-154269]
+  posts: [2026-12-18]
+- id: goldwin-online-store-2026-12
+  title: ゴールドウイン 公式オンラインストアへの不正アクセス（最大7,443,198件）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [ゴールドウイン, Goldwin, Goldwin Online Store, 公式オンラインストア]
+  cves: []
+  posts: [2026-12-18]
+- id: sbi-neobanking-system-2026-12
+  title: SBI ネオバンキングシステムへの不正アクセス（愛媛銀行・宮崎銀行のアプリ利用者情報）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [SBIネオバンキングシステム, 愛媛銀行, 宮崎銀行, バンキングアプリ]
+  cves: []
+  posts: [2026-12-18]
+- id: seibu-prince-club-2026-12
+  title: 西武ホールディングス SEIBU PRINCE CLUB 会員情報の不正参照（約286万人）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [西武ホールディングス, SEIBU PRINCE CLUB, Seibu Prince Global Rewards, PASMO, マイページ]
+  cves: []
+  posts: [2026-12-18]
+- id: sony-bank-info-inquiry-2026-12
+  title: ソニー銀行 Web サイトの顧客情報照会機能への不正アクセス（121名）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [ソニー銀行, Sony Bank, 顧客情報照会]
+  cves: []
+  posts: [2026-12-18]
+- id: php-security-release-2026-12-17
+  title: PHP 12月17日のセキュリティリリース（Critical 5件）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [PHP, mod_php, OPcache, mysqlnd, gb18030, escapeshellcmd, Shift_JIS]
+  cves: [CVE-2026-151070, CVE-2026-128988, CVE-2026-150630, CVE-2026-151113, CVE-2026-150691]
+  posts: [2026-12-18]
+- id: nodejs26-jsonparse-v8-2026-12
+  title: Node.js 26 の JSON.parse のメモリ破壊
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [Node.js, Node.js 26, V8, JSON.parse]
+  cves: [CVE-2026-143945]
+  posts: [2026-12-18]
+- id: candiru-wechat-zeroclick-2026-12
+  title: Candiru 関連の Android 版 WeChat ゼロクリック攻撃（Citizen Lab）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [WeChat, Candiru, Tencent, Citizen Lab, SQLCipher]
+  cves: [CVE-2026-51936]
+  posts: [2026-12-18]
+- id: pingam-kev-2026-12
+  title: Ping Identity PingAM の脆弱性の CISA KEV 追加
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [Ping Identity, PingAM, CISA KEV]
+  cves: [CVE-2026-133146]
+  posts: [2026-12-18]
+- id: lowes-cdn-skimmer-2026-12
+  title: Lowe's の CDN 上の JavaScript 改ざんによるカード情報スキマー
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [Lowe's, Akamai, Magecart, Report URI, スキマー]
+  cves: []
+  posts: [2026-12-18]
+- id: alberta-gov-cyber-incident-2026-12
+  title: カナダ・アルバータ州政府へのサイバー攻撃と個人情報へのアクセス
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [Alberta, アルバータ州, Azur]
+  cves: []
+  posts: [2026-12-18]
+- id: yamaha-wlx-jvn33903110-2026-12
+  title: ヤマハ 無線LANアクセスポイント WLX シリーズの脆弱性（JVN#33903110）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [ヤマハ, WLX, 無線LANアクセスポイント, JVN33903110]
+  cves: [CVE-2026-134913, CVE-2026-141259, CVE-2026-142779, CVE-2026-149754]
+  posts: [2026-12-18]
+- id: groupsession-jvn10589590-2026-12
+  title: GroupSession の脆弱性（JVN#10589590）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [GroupSession, JVN10589590]
+  cves: [CVE-2026-137157, CVE-2026-148246]
+  posts: [2026-12-18]
+- id: vmware-vmsa-2026-0012
+  title: VMware ESX・Workstation・Fusion の脆弱性（VMSA-2026-0012）
+  first_reported: 2026-12-18
+  last_updated: 2026-12-18
+  keywords: [VMware, Broadcom, ESX, Workstation, Fusion, VMSA-2026-0012]
+  cves: [CVE-2026-149556, CVE-2026-149557, CVE-2026-149558, CVE-2026-149568]
+  posts: [2026-12-18]
