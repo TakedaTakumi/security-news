@@ -1241,10 +1241,10 @@
 - id: cisa-kev-mitel-danfoss-juniper-2026-11
   title: CISA KEV 追加（Mitel MiCollab・Danfoss AK-SM 800A・Xen Orchestra・Juniper Session Smart）
   first_reported: 2026-11-26
-  last_updated: 2026-12-15
+  last_updated: 2026-12-19
   keywords: [CISA KEV, Mitel, MiCollab, MISA-2026-0012, Danfoss, AK-SM 800A, Juniper, Session Smart Conductor, MiVoice Business SVI, Lupovis]
-  cves: [CVE-2026-133323, CVE-2026-133303, CVE-2026-133311, CVE-2026-133275, CVE-2026-133324, CVE-2023-25915, CVE-2023-25914, CVE-2025-41450, CVE-2026-133469, CVE-2026-103406, CVE-2026-129713]
-  posts: [2026-11-26, 2026-11-27, 2026-12-15]
+  cves: [CVE-2026-133323, CVE-2026-133303, CVE-2026-133311, CVE-2026-133275, CVE-2026-133324, CVE-2023-25915, CVE-2023-25914, CVE-2025-41450, CVE-2026-133469, CVE-2026-103406, CVE-2026-129713, CVE-2026-146888, CVE-2026-146879, CVE-2026-146868, CVE-2026-146859, CVE-2026-146857, CVE-2026-155117, CVE-2026-155111, CVE-2026-155112]
+  posts: [2026-11-26, 2026-11-27, 2026-12-15, 2026-12-19]
 - id: fincen-intrusion-2026-11
   title: 米財務省 FinCEN への不正アクセスと一部システム停止
   first_reported: 2026-11-26
@@ -1276,10 +1276,10 @@
 - id: 1password-github-2026-11
   title: 1Password 従業員のGitHubアカウント侵害と一部顧客のアカウント情報流出
   first_reported: 2026-11-27
-  last_updated: 2026-11-27
+  last_updated: 2026-12-19
   keywords: [1Password, GitHub, CI/CD]
   cves: []
-  posts: [2026-11-27]
+  posts: [2026-11-27, 2026-12-19]
 - id: mitsui-shopping-park-app-2026-11
   title: 三井ショッピングパークアプリ 会員情報約311万9千人分の漏えい
   first_reported: 2026-11-27
@@ -1661,10 +1661,10 @@
 - id: acronis-backup-plugin-kev-2026-12
   title: Acronis Backup プラグイン（cPanel/Plesk）認可不備の悪用
   first_reported: 2026-12-04
-  last_updated: 2026-12-04
+  last_updated: 2026-12-19
   keywords: [Acronis, cPanel, WHM, Plesk, CISA KEV]
-  cves: [CVE-2026-87887]
-  posts: [2026-12-04]
+  cves: [CVE-2026-87887, CVE-2026-152070, CVE-2026-152079]
+  posts: [2026-12-04, 2026-12-19]
 - id: teamcity-agent-spoofing-2026-12
   title: JetBrains TeamCity On-Premises ビルドエージェントなりすまし脆弱性
   first_reported: 2026-12-04
@@ -2974,3 +2974,80 @@
   keywords: [VMware, Broadcom, ESX, Workstation, Fusion, VMSA-2026-0012]
   cves: [CVE-2026-149556, CVE-2026-149557, CVE-2026-149558, CVE-2026-149568]
   posts: [2026-12-18]
+- id: servicenow-sandbox-escape-2026-12
+  title: ServiceNow AI Platform のサンドボックス回避による認証なしコード実行（KB3241765）
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [ServiceNow, AI Platform, KB3241765]
+  cves: [CVE-2026-138442, CVE-2026-133518, CVE-2026-129922]
+  posts: [2026-12-19]
+- id: forgood-borderless-2026-12
+  title: For Good（ボーダレス・ジャパン）クラウドファンディングへの不正アクセス（約6万人）
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [For Good, フォーグッド, ボーダレス・ジャパン, クラウドファンディング]
+  cves: []
+  posts: [2026-12-19]
+- id: familymart-print-service-2026-12
+  title: ファミリーマートの印刷サービス（スマホアプリ連携）への不正アクセス（最大36万5,303件）
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [ファミリーマート, ファミマ, ネットワークプリント, 印刷番号]
+  cves: []
+  posts: [2026-12-19]
+- id: mynapoint-council-2026-12
+  title: マイナポイント事業の旧事務局（協議会）のシステムへの不正アクセス（5万7,795件）
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [マイナポイント, マイナンバーカード普及事業, 事務局, 総務省, キャッシュレス推進協議会]
+  cves: []
+  posts: [2026-12-19]
+- id: jreast-jreid-2026-12
+  title: JR東日本「JRE ID」への不正アクセス（1万3,336人分）
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [JR東日本, JRE ID, えきねっと, マルチエキューブ]
+  cves: []
+  posts: [2026-12-19]
+- id: sonicwall-sma1000-authbypass-2026-12
+  title: SonicWall SMA 1000 の認証回避の脆弱性（SNWLID-2026-0024）
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [SonicWall, SMA 1000, SNWLID-2026-0024]
+  cves: [CVE-2026-152654]
+  posts: [2026-12-19]
+- id: jmty-identity-check-saved-search-2026-12
+  title: ジモティー 本人確認機能と検索条件保存機能の悪用による情報漏えい
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [ジモティー, 本人確認機能, 新着通知, 検索条件保存]
+  cves: []
+  posts: [2026-12-19]
+- id: m3-overseas-subsidiary-2026-12
+  title: エムスリーの海外連結子会社における不正アクセスと個人情報漏えい
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [エムスリー, m3, 連結子会社]
+  cves: []
+  posts: [2026-12-19]
+- id: litellm-proxy-ghsa-2026-12
+  title: LiteLLM Proxy の重大な脆弱性5件（GitHubアドバイザリ）
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [LiteLLM, BerriAI, AIゲートウェイ]
+  cves: []
+  posts: [2026-12-19]
+- id: mitsubishi-gxworks3-jvnvu91053774-2026-12
+  title: 三菱電機 GX Works3 のブロックパスワード回避の脆弱性（JVNVU#91053774）
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [三菱電機, GX Works3, ブロックパスワード, JVNVU#91053774]
+  cves: [CVE-2026-128787]
+  posts: [2026-12-19]
+- id: apache-traffic-server-2026-12
+  title: Apache Traffic Server の39件の脆弱性修正
+  first_reported: 2026-12-19
+  last_updated: 2026-12-19
+  keywords: [Apache Traffic Server, ATS]
+  cves: [CVE-2026-150577, CVE-2026-150543]
+  posts: [2026-12-19]
