@@ -205,10 +205,10 @@
 - id: linux-tcp-uaf-2026-10
   title: Linux カーネル TCP の use-after-free 脆弱性
   first_reported: 2026-10-30
-  last_updated: 2026-10-30
-  keywords: [Linux, TCP, MPTCP, Ubuntu, RHEL]
+  last_updated: 2026-12-20
+  keywords: [Linux, TCP, MPTCP, Ubuntu, RHEL, Project Zero, Jann Horn, RSS, IP フラグメント]
   cves: [CVE-2026-98432]
-  posts: [2026-10-30]
+  posts: [2026-10-30, 2026-12-20]
 - id: polymarket-debugbear-2026-10
   title: Polymarket 第三者スクリプト改ざんによる暗号資産流出
   first_reported: 2026-10-30
@@ -2592,10 +2592,10 @@
 - id: secomtrust-passport-serial-2026-12
   title: セコムパスポート for Web（OV・SR3.0）証明書のシリアル番号生成の不備と12月19日の失効
   first_reported: 2026-12-14
-  last_updated: 2026-12-18
+  last_updated: 2026-12-20
   keywords: [セコムトラストシステムズ, セコムパスポート for Web, SR3.0, SSL/TLS証明書, NII, UPKI, JPRS, デジタル庁, Mozilla]
   cves: []
-  posts: [2026-12-14, 2026-12-16, 2026-12-18]
+  posts: [2026-12-14, 2026-12-16, 2026-12-18, 2026-12-20]
 - id: stormbamboo-nepal-flood-sliver-2026-12
   title: StormBamboo のネパール・チベット洪水を口実にしたフィッシング（Sliver、200以上の標的）
   first_reported: 2026-12-14
@@ -2996,12 +2996,12 @@
   cves: []
   posts: [2026-12-19]
 - id: mynapoint-council-2026-12
-  title: マイナポイント事業の旧事務局（協議会）のシステムへの不正アクセス（5万7,795件）
+  title: マイナポイント事業の旧事務局（協議会）のシステムへの不正アクセス（問い合わせ記録5万7,795件ほか、5区分で計6万5,139件）
   first_reported: 2026-12-19
-  last_updated: 2026-12-19
-  keywords: [マイナポイント, マイナンバーカード普及事業, 事務局, 総務省, キャッシュレス推進協議会]
+  last_updated: 2026-12-20
+  keywords: [マイナポイント, マイナンバーカード普及事業, 事務局, 総務省, キャッシュレス推進協議会, 事業ポータル]
   cves: []
-  posts: [2026-12-19]
+  posts: [2026-12-19, 2026-12-20]
 - id: jreast-jreid-2026-12
   title: JR東日本「JRE ID」への不正アクセス（1万3,336人分）
   first_reported: 2026-12-19
@@ -3051,3 +3051,66 @@
   keywords: [Apache Traffic Server, ATS]
   cves: [CVE-2026-150577, CVE-2026-150543]
   posts: [2026-12-19]
+- id: nojima-analytics-system-2026-12
+  title: ノジマ 社内データ分析用システムへの不正アクセス（ノジマモバイル会員 最大約1,848万件・従業員398名）
+  first_reported: 2026-12-20
+  last_updated: 2026-12-20
+  keywords: [ノジマ, ノジマモバイル, 社内データ分析用システム]
+  cves: []
+  posts: [2026-12-20]
+- id: konami-style-2026-12
+  title: コナミスタイル 不正アクセス（登録情報 最大約224万件・配送情報 延べ最大約600万件）
+  first_reported: 2026-12-20
+  last_updated: 2026-12-20
+  keywords: [コナミ, コナミデジタルエンタテインメント, コナミスタイル, KONAMI STYLE]
+  cves: []
+  posts: [2026-12-20]
+- id: majica-ppifs-2026-12
+  title: majica（パン・パシフィック・インターナショナルフィナンシャルサービス）不正アクセス（問い合わせ記録 748,515件）
+  first_reported: 2026-12-20
+  last_updated: 2026-12-20
+  keywords: [majica, パン・パシフィック・インターナショナル, PPIH, ドン・キホーテ, 電子マネー]
+  cves: []
+  posts: [2026-12-20]
+- id: vmware-vmsa-2026-0013-k8s-ssrf-2026-12
+  title: VMware 製品の Kubernetes 由来の SSRF（VMSA-2026-0013、パッチ未提供・回避策のみ）
+  first_reported: 2026-12-20
+  last_updated: 2026-12-20
+  keywords: [VMware, Broadcom, VMSA-2026-0013, Kubernetes, vSphere Supervisor, VCF, Data Services Manager, Telco Cloud Platform]
+  cves: [CVE-2026-126533]
+  posts: [2026-12-20]
+- id: mercari-internal-api-2026-12
+  title: メルカリ 社内システムの API が外部から取得可能な状態（管理メモ 7,216名分）
+  first_reported: 2026-12-20
+  last_updated: 2026-12-20
+  keywords: [メルカリ, メルペイ, メルコイン, 管理メモ, お客さま識別番号]
+  cves: []
+  posts: [2026-12-20]
+- id: chubu-powergrid-osaki-ransomware-2026-12
+  title: 中部電力パワーグリッド 委託先（大崎電気工業）のランサムウェア被害による顧客情報 86,565件の漏えいのおそれ
+  first_reported: 2026-12-20
+  last_updated: 2026-12-20
+  keywords: [中部電力パワーグリッド, 中部精機, 大崎電気工業, ランサムウェア]
+  cves: []
+  posts: [2026-12-20]
+- id: impress-member-server-2026-12
+  title: インプレスグループ 会員管理サーバーへの不正アクセス（CLUB Impress・CLUB YAMAKEI・リットーミュージック）
+  first_reported: 2026-12-20
+  last_updated: 2026-12-20
+  keywords: [インプレスホールディングス, インプレス, CLUB Impress, 山と溪谷社, CLUB YAMAKEI, リットーミュージック]
+  cves: []
+  posts: [2026-12-20]
+- id: fake-meta-muse-ios-apps-2026-12
+  title: 偽の Meta Muse アプリ（App Store）による Facebook アカウントのセッション窃取
+  first_reported: 2026-12-20
+  last_updated: 2026-12-20
+  keywords: [Meta Muse, 偽アプリ, App Store, Facebook, Hussein Saleh, フィッシング]
+  cves: []
+  posts: [2026-12-20]
+- id: booking-idv-provider-2026-12
+  title: Booking.com 本人確認の委託事業者での事案（身分証情報が見られた可能性、報道ベース）
+  first_reported: 2026-12-20
+  last_updated: 2026-12-20
+  keywords: [Booking.com, 本人確認, 身分証, 委託事業者, Help Net Security]
+  cves: []
+  posts: [2026-12-20]
