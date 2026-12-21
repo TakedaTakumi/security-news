@@ -3114,3 +3114,10 @@
   keywords: [Booking.com, 本人確認, 身分証, 委託事業者, Help Net Security]
   cves: []
   posts: [2026-12-20]
+- id: advancedmd-security-outage-2026-12
+  title: 米国の医療クラウド AdvancedMD「セキュリティ上の懸念」による全システム停止
+  first_reported: 2026-12-21
+  last_updated: 2026-12-21
+  keywords: [AdvancedMD, 医療ソフト, 電子カルテ, EHR, Redox, 全面停止]
+  cves: []
+  posts: [2026-12-21]
