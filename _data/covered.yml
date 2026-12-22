@@ -2067,10 +2067,10 @@
 - id: nestle-extortion-claim-2026-12
   title: Nestlé へのサイバー攻撃と恐喝グループのデータ窃取主張（未確認）
   first_reported: 2026-12-09
-  last_updated: 2026-12-11
-  keywords: [Nestlé, Nestle, ネスレ, Emperador, The Cabal]
+  last_updated: 2026-12-22
+  keywords: [Nestlé, Nestle, ネスレ, Emperador, The Cabal, HIBP]
   cves: []
-  posts: [2026-12-09, 2026-12-11]
+  posts: [2026-12-09, 2026-12-11, 2026-12-22]
 - id: agco-ptx-cyberattack-2026-12
   title: AGCO の PTx 部門への不正アクセスと製造停止（SEC 8-K）
   first_reported: 2026-12-09
@@ -2312,10 +2312,10 @@
 - id: nhn-techorus-cygames-2026-12
   title: NHN テコラス管理サーバーへの不正アクセスと Cygames 5タイトルへの影響
   first_reported: 2026-12-11
-  last_updated: 2026-12-11
+  last_updated: 2026-12-22
   keywords: [NHN テコラス, NHN Techorus, Cygames, ウマ娘, グランブルーファンタジー, プリンセスコネクト, 神撃のバハムート, シンデレラガールズ, MMDS]
   cves: []
-  posts: [2026-12-11]
+  posts: [2026-12-11, 2026-12-22]
 - id: panos-saml-signature-kev-2026-12
   title: PAN-OS SAML 署名検証の不備（悪用の試み・CISA KEV追加）
   first_reported: 2026-12-11
@@ -2508,17 +2508,17 @@
 - id: tdr-eventos-bravesoft-2026-12
   title: 東京ディズニーリゾート 外部サービス「eventos」への不正アクセス
   first_reported: 2026-12-13
-  last_updated: 2026-12-14
+  last_updated: 2026-12-22
   keywords: [東京ディズニーリゾート, オリエンタルランド, eventos, bravesoft, エバーリッジ, ミリアルリゾートホテルズ, 舞浜リゾートライン]
   cves: []
-  posts: [2026-12-13, 2026-12-14]
+  posts: [2026-12-13, 2026-12-14, 2026-12-22]
 - id: ntt-west-certificate-service-2026-12
-  title: NTT西日本「証明書発行サービス」への不正アクセスの可能性
+  title: NTT西日本「証明書発行サービス」への不正アクセス（9大学 約12万人分の証明書が漏えい）
   first_reported: 2026-12-13
-  last_updated: 2026-12-13
-  keywords: [NTT西日本, 証明書発行サービス, 北星学園大学, 近畿大学, 大阪経済大学]
+  last_updated: 2026-12-22
+  keywords: [NTT西日本, 証明書発行サービス, 北星学園大学, 近畿大学, 大阪経済大学, 関西大学]
   cves: []
-  posts: [2026-12-13]
+  posts: [2026-12-13, 2026-12-22]
 - id: manaable-nurse-training-2026-12
   title: 研修管理システム「manaable」への不正アクセス（看護職員研修の登録者情報）
   first_reported: 2026-12-13
@@ -2891,12 +2891,12 @@
   cves: []
   posts: [2026-12-18]
 - id: sbi-neobanking-system-2026-12
-  title: SBI ネオバンキングシステムへの不正アクセス（愛媛銀行・宮崎銀行のアプリ利用者情報）
+  title: SBI ネオバンキングシステムへの不正アクセス（提供先13行のアプリ停止、Volt MX の脆弱性）
   first_reported: 2026-12-18
-  last_updated: 2026-12-18
-  keywords: [SBIネオバンキングシステム, 愛媛銀行, 宮崎銀行, バンキングアプリ]
+  last_updated: 2026-12-22
+  keywords: [SBIネオバンキングシステム, 愛媛銀行, 宮崎銀行, バンキングアプリ, Volt MX, 南都銀行, 山口銀行, もみじ銀行, 北九州銀行]
   cves: []
-  posts: [2026-12-18]
+  posts: [2026-12-18, 2026-12-22]
 - id: seibu-prince-club-2026-12
   title: 西武ホールディングス SEIBU PRINCE CLUB 会員情報の不正参照（約286万人）
   first_reported: 2026-12-18
@@ -2949,10 +2949,10 @@
 - id: alberta-gov-cyber-incident-2026-12
   title: カナダ・アルバータ州政府へのサイバー攻撃と個人情報へのアクセス
   first_reported: 2026-12-18
-  last_updated: 2026-12-18
+  last_updated: 2026-12-22
   keywords: [Alberta, アルバータ州, Azur]
   cves: []
-  posts: [2026-12-18]
+  posts: [2026-12-18, 2026-12-22]
 - id: yamaha-wlx-jvn33903110-2026-12
   title: ヤマハ 無線LANアクセスポイント WLX シリーズの脆弱性（JVN#33903110）
   first_reported: 2026-12-18
@@ -3003,12 +3003,12 @@
   cves: []
   posts: [2026-12-19, 2026-12-20]
 - id: jreast-jreid-2026-12
-  title: JR東日本「JRE ID」への不正アクセス（1万3,336人分）
+  title: JR東日本「JRE ID」（1万3,336人分）・「JRE MALL」（会員最大15万268人）への不正アクセス
   first_reported: 2026-12-19
-  last_updated: 2026-12-19
-  keywords: [JR東日本, JRE ID, えきねっと, マルチエキューブ]
+  last_updated: 2026-12-22
+  keywords: [JR東日本, JRE ID, えきねっと, マルチエキューブ, JRE MALL]
   cves: []
-  posts: [2026-12-19]
+  posts: [2026-12-19, 2026-12-22]
 - id: sonicwall-sma1000-authbypass-2026-12
   title: SonicWall SMA 1000 の認証回避の脆弱性（SNWLID-2026-0024）
   first_reported: 2026-12-19
@@ -3096,10 +3096,10 @@
 - id: impress-member-server-2026-12
   title: インプレスグループ 会員管理サーバーへの不正アクセス（CLUB Impress・CLUB YAMAKEI・リットーミュージック）
   first_reported: 2026-12-20
-  last_updated: 2026-12-20
-  keywords: [インプレスホールディングス, インプレス, CLUB Impress, 山と溪谷社, CLUB YAMAKEI, リットーミュージック]
+  last_updated: 2026-12-22
+  keywords: [インプレスホールディングス, インプレス, CLUB Impress, 山と溪谷社, CLUB YAMAKEI, リットーミュージック, GANREF]
   cves: []
-  posts: [2026-12-20]
+  posts: [2026-12-20, 2026-12-22]
 - id: fake-meta-muse-ios-apps-2026-12
   title: 偽の Meta Muse アプリ（App Store）による Facebook アカウントのセッション窃取
   first_reported: 2026-12-20
@@ -3117,7 +3117,168 @@
 - id: advancedmd-security-outage-2026-12
   title: 米国の医療クラウド AdvancedMD「セキュリティ上の懸念」による全システム停止
   first_reported: 2026-12-21
-  last_updated: 2026-12-21
+  last_updated: 2026-12-22
   keywords: [AdvancedMD, 医療ソフト, 電子カルテ, EHR, Redox, 全面停止]
   cves: []
-  posts: [2026-12-21]
+  posts: [2026-12-21, 2026-12-22]
+- id: sompo-japan-i-entry-2026-12
+  title: 損保ジャパン 委託先アンケートシステム「i-entry」への不正アクセス（最大約2,757万件）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [損保ジャパン, 損害保険ジャパン, スカラコミュニケーションズ, i-entry, i-ask]
+  cves: []
+  posts: [2026-12-22]
+- id: smtb-lifeguide-2026-12
+  title: 三井住友信託銀行「ライフガイド」への不正アクセス（DC 約360万件・積立貯蓄 約17万件）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [三井住友信託銀行, 三井住友信託ライフガイド, 確定拠出年金]
+  cves: []
+  posts: [2026-12-22]
+- id: apple-os-27-3-1-2026-12
+  title: Apple iOS 27.3.1 など、標的型攻撃に悪用された可能性のある欠陥を修正
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Apple, iOS 27.3.1, macOS, MobileBackup, WebKit, boringssl]
+  cves: [CVE-2026-145459, CVE-2026-114015, CVE-2026-145443]
+  posts: [2026-12-22]
+- id: ivanti-cloud-itsm-incident-2026-12
+  title: Ivanti クラウド版 ITSM の全面停止と連携用認証情報の悪用
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Ivanti, ITSM, IT Asset Management, Nomios, Microsoft 365]
+  cves: []
+  posts: [2026-12-22]
+- id: fancl-online-2026-12
+  title: ファンケルオンラインへの不正アクセス（670,712名）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [ファンケル, ファンケルオンライン, FANCL]
+  cves: []
+  posts: [2026-12-22]
+- id: smbc-app-fraud-ios-2026-12
+  title: 三井住友銀行アプリ 不正出金の報道と iOS 18 未満のサポート終了
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [三井住友銀行, 三井住友銀行アプリ, SMBC, SMBCセーフティパス, iOS 16]
+  cves: []
+  posts: [2026-12-22]
+- id: notta-cyberattack-2026-12
+  title: AI 文字起こし「Notta」サイバー攻撃検知による全サービス停止
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Notta, 文字起こし]
+  cves: []
+  posts: [2026-12-22]
+- id: hachijuni-nagano-shotodoke-2026-12
+  title: 八十二長野銀行 委託先「諸届 Web 受付システム」への不正アクセス（約4万5千件）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [八十二長野銀行, 諸届Web受付システム]
+  cves: []
+  posts: [2026-12-22]
+- id: daiwa-fundwrap-online-2026-12
+  title: 大和証券「ダイワファンドラップオンライン」への不正アクセス（243口座）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [大和証券, ダイワファンドラップオンライン]
+  cves: []
+  posts: [2026-12-22]
+- id: openwrt-uhttpd-2026-12
+  title: OpenWrt uhttpd の認証なしコード実行（25.12.7 で修正）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [OpenWrt, uhttpd, LuCI]
+  cves: []
+  posts: [2026-12-22]
+- id: keycloak-broker-takeover-2026-12
+  title: Keycloak のアカウント乗っ取りの脆弱性（悪用の疑いの報道）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Keycloak, Red Hat, RH-SSO]
+  cves: [CVE-2026-127227]
+  posts: [2026-12-22]
+- id: quantum-catdv-zeroday-2026-12
+  title: Quantum CatDV Server のゼロデイ悪用
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Quantum, CatDV]
+  cves: [CVE-2026-156441]
+  posts: [2026-12-22]
+- id: skills-sh-malicious-skills-2026-12
+  title: skills.sh の偽 AI エージェント用スキルによる情報窃取マルウェア配布
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [skills.sh, JFrog, AIエージェント, スキル]
+  cves: []
+  posts: [2026-12-22]
+- id: fork-pr-ci-secret-theft-2026-12
+  title: 不正なプルリクエストによる OSS の CI・プレビュー環境の秘密情報窃取
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Gemini CLI, Supabase, tRPC, Chakra UI, Genesis, SafeDep, プルリクエスト]
+  cves: []
+  posts: [2026-12-22]
+- id: quest-diagnostics-2026-12
+  title: Quest Diagnostics 不正アクセス（約245万人）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Quest Diagnostics, Quanum]
+  cves: []
+  posts: [2026-12-22]
+- id: guitar-center-2026-12
+  title: Guitar Center 情報漏えい（4,372,397人）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Guitar Center]
+  cves: []
+  posts: [2026-12-22]
+- id: eurostar-vendor-app-2026-12
+  title: Eurostar 委託先アプリ経由の顧客情報漏えいの可能性
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Eurostar, ユーロスター]
+  cves: []
+  posts: [2026-12-22]
+- id: thread-service-desk-2026-12
+  title: AI サービスデスク Thread の不正な活動の検知と停止
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Thread, getthread, MSP]
+  cves: []
+  posts: [2026-12-22]
+- id: scylla-cloud-2026-12
+  title: Scylla Cloud への侵入（11社に通知）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [ScyllaDB, Scylla Cloud]
+  cves: []
+  posts: [2026-12-22]
+- id: orlando-health-2026-12
+  title: 米病院グループ Orlando Health のサイバー事象
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [Orlando Health]
+  cves: []
+  posts: [2026-12-22]
+- id: shinyhunters-indictment-2026-12
+  title: 米司法省 ShinyHunters・BreachForums 関係者2人の起訴状公開
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [ShinyHunters, BreachForums, 米司法省]
+  cves: []
+  posts: [2026-12-22]
+- id: modsecurity-3-0-19-2026-12
+  title: ModSecurity v3.0.19・v2.9.17 の脆弱性修正
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [ModSecurity, OWASP, WAF]
+  cves: []
+  posts: [2026-12-22]
+- id: mackerel-agent-jvnvu96673373-2026-12
+  title: mackerel-agent のアクセス制限不備（JVNVU#96673373）
+  first_reported: 2026-12-22
+  last_updated: 2026-12-22
+  keywords: [mackerel-agent, はてな, Mackerel, JVNVU96673373]
+  cves: [CVE-2026-154848]
+  posts: [2026-12-22]
