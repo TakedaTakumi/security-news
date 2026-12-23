@@ -1591,10 +1591,10 @@
 - id: whatsapp-old-ios-exploit-kits-2026-12
   title: WhatsApp が旧 iOS 利用者に更新を強制（Coruna / DarkSword 攻撃キット）
   first_reported: 2026-12-03
-  last_updated: 2026-12-03
+  last_updated: 2026-12-23
   keywords: [WhatsApp, Telegram, iOS, Coruna, DarkSword]
   cves: []
-  posts: [2026-12-03]
+  posts: [2026-12-03, 2026-12-23]
 - id: react2keys-campaign-2026-11
   title: React2Keys キャンペーン（React2Shell 悪用による認証情報窃取）
   first_reported: 2026-12-03
@@ -2340,10 +2340,10 @@
 - id: uk-labour-party-cyber-incident-2026-12
   title: 英国労働党のサイバーインシデントとデジタルツール停止
   first_reported: 2026-12-11
-  last_updated: 2026-12-11
+  last_updated: 2026-12-23
   keywords: [Labour Party, 英国労働党, Contact Creator, Labour One, NCSC, ICO]
   cves: []
-  posts: [2026-12-11]
+  posts: [2026-12-11, 2026-12-23]
 - id: chaos-ransomware-takedown-2026-12
   title: ドイツ当局によるランサムウェア Chaos（BlackSuit・Royal 後継とみられる）のインフラ解体
   first_reported: 2026-12-11
@@ -2569,12 +2569,12 @@
   cves: []
   posts: [2026-12-14, 2026-12-15]
 - id: cainz-member-system-2026-12
-  title: カインズ 会員情報システムへの不正アクセス（第二報：会員番号約38.8万件ほか）
+  title: カインズ 会員情報システムへの不正アクセス（第三報：会員最大175万8,036件ほか）
   first_reported: 2026-12-14
-  last_updated: 2026-12-14
+  last_updated: 2026-12-23
   keywords: [カインズ, CAINZ, カインズ会員]
   cves: []
-  posts: [2026-12-14]
+  posts: [2026-12-14, 2026-12-23]
 - id: ana-amc-services-suspension-2026-12
   title: ANA マイレージクラブ会員向けサービスの不正アクセス試行と予防的な一時停止（公式ページ未確認）
   first_reported: 2026-12-14
@@ -2592,10 +2592,10 @@
 - id: secomtrust-passport-serial-2026-12
   title: セコムパスポート for Web（OV・SR3.0）証明書のシリアル番号生成の不備と12月19日の失効
   first_reported: 2026-12-14
-  last_updated: 2026-12-20
-  keywords: [セコムトラストシステムズ, セコムパスポート for Web, SR3.0, SSL/TLS証明書, NII, UPKI, JPRS, デジタル庁, Mozilla]
+  last_updated: 2026-12-23
+  keywords: [セコムトラストシステムズ, セコムパスポート for Web, SR3.0, SSL/TLS証明書, NII, UPKI, JPRS, デジタル庁, Mozilla, e-Tax]
   cves: []
-  posts: [2026-12-14, 2026-12-16, 2026-12-18, 2026-12-20]
+  posts: [2026-12-14, 2026-12-16, 2026-12-18, 2026-12-20, 2026-12-23]
 - id: stormbamboo-nepal-flood-sliver-2026-12
   title: StormBamboo のネパール・チベット洪水を口実にしたフィッシング（Sliver、200以上の標的）
   first_reported: 2026-12-14
@@ -2977,10 +2977,10 @@
 - id: servicenow-sandbox-escape-2026-12
   title: ServiceNow AI Platform のサンドボックス回避による認証なしコード実行（KB3241765）
   first_reported: 2026-12-19
-  last_updated: 2026-12-19
+  last_updated: 2026-12-23
   keywords: [ServiceNow, AI Platform, KB3241765]
   cves: [CVE-2026-138442, CVE-2026-133518, CVE-2026-129922]
-  posts: [2026-12-19]
+  posts: [2026-12-19, 2026-12-23]
 - id: forgood-borderless-2026-12
   title: For Good（ボーダレス・ジャパン）クラウドファンディングへの不正アクセス（約6万人）
   first_reported: 2026-12-19
@@ -3117,10 +3117,10 @@
 - id: advancedmd-security-outage-2026-12
   title: 米国の医療クラウド AdvancedMD「セキュリティ上の懸念」による全システム停止
   first_reported: 2026-12-21
-  last_updated: 2026-12-22
+  last_updated: 2026-12-23
   keywords: [AdvancedMD, 医療ソフト, 電子カルテ, EHR, Redox, 全面停止]
   cves: []
-  posts: [2026-12-21, 2026-12-22]
+  posts: [2026-12-21, 2026-12-22, 2026-12-23]
 - id: sompo-japan-i-entry-2026-12
   title: 損保ジャパン 委託先アンケートシステム「i-entry」への不正アクセス（最大約2,757万件）
   first_reported: 2026-12-22
@@ -3138,17 +3138,17 @@
 - id: apple-os-27-3-1-2026-12
   title: Apple iOS 27.3.1 など、標的型攻撃に悪用された可能性のある欠陥を修正
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
+  last_updated: 2026-12-23
   keywords: [Apple, iOS 27.3.1, macOS, MobileBackup, WebKit, boringssl]
   cves: [CVE-2026-145459, CVE-2026-114015, CVE-2026-145443]
-  posts: [2026-12-22]
+  posts: [2026-12-22, 2026-12-23]
 - id: ivanti-cloud-itsm-incident-2026-12
   title: Ivanti クラウド版 ITSM の全面停止と連携用認証情報の悪用
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
-  keywords: [Ivanti, ITSM, IT Asset Management, Nomios, Microsoft 365]
+  last_updated: 2026-12-23
+  keywords: [Ivanti, ITSM, IT Asset Management, Nomios, Microsoft 365, Storm-3429]
   cves: []
-  posts: [2026-12-22]
+  posts: [2026-12-22, 2026-12-23]
 - id: fancl-online-2026-12
   title: ファンケルオンラインへの不正アクセス（670,712名）
   first_reported: 2026-12-22
@@ -3159,17 +3159,17 @@
 - id: smbc-app-fraud-ios-2026-12
   title: 三井住友銀行アプリ 不正出金の報道と iOS 18 未満のサポート終了
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
-  keywords: [三井住友銀行, 三井住友銀行アプリ, SMBC, SMBCセーフティパス, iOS 16]
+  last_updated: 2026-12-23
+  keywords: [三井住友銀行, 三井住友銀行アプリ, SMBC, SMBCセーフティパス, iOS 16, 三菱UFJ銀行, 全国銀行協会]
   cves: []
-  posts: [2026-12-22]
+  posts: [2026-12-22, 2026-12-23]
 - id: notta-cyberattack-2026-12
   title: AI 文字起こし「Notta」サイバー攻撃検知による全サービス停止
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
+  last_updated: 2026-12-23
   keywords: [Notta, 文字起こし]
   cves: []
-  posts: [2026-12-22]
+  posts: [2026-12-22, 2026-12-23]
 - id: hachijuni-nagano-shotodoke-2026-12
   title: 八十二長野銀行 委託先「諸届 Web 受付システム」への不正アクセス（約4万5千件）
   first_reported: 2026-12-22
@@ -3187,10 +3187,10 @@
 - id: openwrt-uhttpd-2026-12
   title: OpenWrt uhttpd の認証なしコード実行（25.12.7 で修正）
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
+  last_updated: 2026-12-23
   keywords: [OpenWrt, uhttpd, LuCI]
   cves: []
-  posts: [2026-12-22]
+  posts: [2026-12-22, 2026-12-23]
 - id: keycloak-broker-takeover-2026-12
   title: Keycloak のアカウント乗っ取りの脆弱性（悪用の疑いの報道）
   first_reported: 2026-12-22
@@ -3229,10 +3229,10 @@
 - id: guitar-center-2026-12
   title: Guitar Center 情報漏えい（4,372,397人）
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
+  last_updated: 2026-12-23
   keywords: [Guitar Center]
   cves: []
-  posts: [2026-12-22]
+  posts: [2026-12-22, 2026-12-23]
 - id: eurostar-vendor-app-2026-12
   title: Eurostar 委託先アプリ経由の顧客情報漏えいの可能性
   first_reported: 2026-12-22
@@ -3243,10 +3243,10 @@
 - id: thread-service-desk-2026-12
   title: AI サービスデスク Thread の不正な活動の検知と停止
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
+  last_updated: 2026-12-23
   keywords: [Thread, getthread, MSP]
   cves: []
-  posts: [2026-12-22]
+  posts: [2026-12-22, 2026-12-23]
 - id: scylla-cloud-2026-12
   title: Scylla Cloud への侵入（11社に通知）
   first_reported: 2026-12-22
@@ -3257,10 +3257,10 @@
 - id: orlando-health-2026-12
   title: 米病院グループ Orlando Health のサイバー事象
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
+  last_updated: 2026-12-23
   keywords: [Orlando Health]
   cves: []
-  posts: [2026-12-22]
+  posts: [2026-12-22, 2026-12-23]
 - id: shinyhunters-indictment-2026-12
   title: 米司法省 ShinyHunters・BreachForums 関係者2人の起訴状公開
   first_reported: 2026-12-22
@@ -3282,3 +3282,178 @@
   keywords: [mackerel-agent, はてな, Mackerel, JVNVU96673373]
   cves: [CVE-2026-154848]
   posts: [2026-12-22]
+- id: mynaportal-unauthorized-access-2026-12
+  title: マイナポータル関連2システム（自治体への電子申請・法人設立ワンストップ）への不正アクセスと停止
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [マイナポータル, デジタル庁, 法人設立ワンストップサービス, ぴったりサービス]
+  cves: []
+  posts: [2026-12-23]
+- id: movabletype-data-api-2026-12
+  title: Movable Type の脆弱性4件（9.3.3 などで修正、Data API の情報漏えいは攻撃を観測）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [Movable Type, シックス・アパート, Data API, JVN87281170]
+  cves: [CVE-2026-139968, CVE-2026-144980, CVE-2026-150519, CVE-2026-154040]
+  posts: [2026-12-23]
+- id: united-arrows-online-2026-12
+  title: ユナイテッドアローズ オンラインストアの管理・分析システムへの不正アクセス（約542万人）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [ユナイテッドアローズ, UNITED ARROWS]
+  cves: []
+  posts: [2026-12-23]
+- id: reality-app-2026-12
+  title: 配信アプリ REALITY への不正アクセス（ユーザーID 最大7,000,788件）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [REALITY, 配信アプリ]
+  cves: []
+  posts: [2026-12-23]
+- id: casio-yotpo-2026-12
+  title: カシオ計算機 委託先 Yotpo への不正アクセス（1,350,867件）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [カシオ, CASIO, Yotpo]
+  cves: []
+  posts: [2026-12-23]
+- id: cocos-takeout-2026-12
+  title: ココスのテイクアウトへの不正アクセス（1,149,405件）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [ココス, ココスジャパン, テイクアウト]
+  cves: []
+  posts: [2026-12-23]
+- id: starbucks-dyf-2026-12
+  title: スターバックス「Discover Your Favorite」への不正アクセス（延べ約93万件）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [スターバックス, Starbucks, Discover Your Favorite, DYF]
+  cves: []
+  posts: [2026-12-23]
+- id: tohan-ehon-2026-12
+  title: トーハン「全国書店ネットワーク e-hon」会員約300万人の情報流出の可能性
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [トーハン, e-hon, 全国書店ネットワーク]
+  cves: []
+  posts: [2026-12-23]
+- id: nhk-one-account-2026-12
+  title: NHK ONE アカウントのパスワード不正再設定（流出1,871件）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [NHK, NHK ONE]
+  cves: []
+  posts: [2026-12-23]
+- id: hatena-blog-2026-12
+  title: はてなブログの脆弱性悪用（第二報：最大18,893人）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [はてな, はてなブログ]
+  cves: []
+  posts: [2026-12-23]
+- id: mos-across-solutions-2026-12
+  title: 企業間受発注システム「MOS」への不正アクセスと緊急メンテナンス
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [MOS, アクロスソリューションズ, システムサポート]
+  cves: []
+  posts: [2026-12-23]
+- id: kohnan-ebase-2026-12
+  title: コーナン商事 外部システム eBASE への不正アクセス（取引先1,690件）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [コーナン商事, eBASE]
+  cves: []
+  posts: [2026-12-23]
+- id: clickdimensions-app-secrets-2026-12
+  title: Click（旧 ClickDimensions）の全サービス停止とアプリシークレットの悪用
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [Click, ClickDimensions, Huntress]
+  cves: []
+  posts: [2026-12-23]
+- id: pymilvus-pypi-2026-12
+  title: PyMilvus 3.0.6 への認証情報窃取コードの混入
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [PyMilvus, Milvus, PyPI]
+  cves: []
+  posts: [2026-12-23]
+- id: open-interpreter-ci-2026-12
+  title: Open Interpreter の CI からの秘密情報窃取
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [Open Interpreter, SafeDep]
+  cves: []
+  posts: [2026-12-23]
+- id: w3c-nu-html-checker-2026-12
+  title: W3C への侵入（Nu HTML Checker の脆弱性）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [W3C, Nu HTML Checker, GHSA-h42g-x9f9-rgvr]
+  cves: []
+  posts: [2026-12-23]
+- id: webmin-pam-authbypass-2026-12
+  title: Webmin の PAM 認証回避
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [Webmin, MiniServ, PAM]
+  cves: [CVE-2026-156569]
+  posts: [2026-12-23]
+- id: samba-december-second-2026-12
+  title: Samba の15件の脆弱性修正（4.25.4 など）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [Samba, AD DC, svcctl]
+  cves: [CVE-2026-135113, CVE-2026-142149, CVE-2026-125632]
+  posts: [2026-12-23]
+- id: hitachi-replication-manager-2026-12
+  title: Hitachi Replication Manager の複数の脆弱性（HITACHI-SEC-2026-1151）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [日立, Hitachi Replication Manager]
+  cves: [CVE-2026-140449, CVE-2026-140450, CVE-2026-140451, CVE-2026-140452, CVE-2026-140453, CVE-2026-140454, CVE-2026-140455, CVE-2026-140456, CVE-2026-140457]
+  posts: [2026-12-23]
+- id: openssl-advisory-20261222
+  title: OpenSSL アドバイザリ（12月22日、Low 3件）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [OpenSSL]
+  cves: [CVE-2026-95690, CVE-2026-121481, CVE-2026-120664]
+  posts: [2026-12-23]
+- id: yodeck-cloud-2026-12
+  title: 電子看板サービス Yodeck への侵入と不正コードの配信
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [Yodeck, デジタルサイネージ]
+  cves: []
+  posts: [2026-12-23]
+- id: yazio-2026-12
+  title: 食事記録アプリ YAZIO の情報漏えい（約2,650万人と報道）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [YAZIO]
+  cves: []
+  posts: [2026-12-23]
+- id: abbott-exact-sciences-2026-12
+  title: Abbott がん診断事業（旧 Exact Sciences）への不正アクセス（約1,446万人と報道）
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [Abbott, Exact Sciences, ShinyHunters]
+  cves: []
+  posts: [2026-12-23]
+- id: csg-outage-2026-12
+  title: 米 CSG（請求・決済処理）のサイバー事案による停止
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [CSG, CSG Forte]
+  cves: []
+  posts: [2026-12-23]
+- id: usps-cyberattack-2026-12
+  title: 米郵政公社（USPS）への攻撃
+  first_reported: 2026-12-23
+  last_updated: 2026-12-23
+  keywords: [USPS, 米郵政公社, The Cabal]
+  cves: []
+  posts: [2026-12-23]
