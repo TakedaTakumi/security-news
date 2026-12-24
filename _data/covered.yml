@@ -1549,10 +1549,10 @@
 - id: movabletype-wizard-rce-2026-12
   title: Movable Type インストールウィザードの OS コマンドインジェクション
   first_reported: 2026-12-02
-  last_updated: 2026-12-11
+  last_updated: 2026-12-24
   keywords: [Movable Type, Six Apart, mt-wizard.cgi, PowerCMS, JVN47533099]
   cves: [CVE-2026-125615]
-  posts: [2026-12-02, 2026-12-11]
+  posts: [2026-12-02, 2026-12-11, 2026-12-24]
 - id: wp-rocket-rce-2026-11
   title: WordPress「WP Rocket」の認証不要 RCE
   first_reported: 2026-12-02
@@ -2431,10 +2431,10 @@
 - id: us-state-unemployment-attacks-2026-12
   title: 米国の州の失業保険システムへの攻撃（17州に影響と報道、AI関与は未検証）
   first_reported: 2026-12-12
-  last_updated: 2026-12-15
+  last_updated: 2026-12-24
   keywords: [失業保険, 米労働省, Department of Labor, CGI, カンザス, メリーランド, ウィスコンシン, テキサス, 社会保障局, SSA]
   cves: []
-  posts: [2026-12-12, 2026-12-15]
+  posts: [2026-12-12, 2026-12-15, 2026-12-24]
 - id: github-internal-repos-customer-data-2026-12
   title: GitHub 5月の侵害で内部リポジトリ約4,300件に企業顧客の情報
   first_reported: 2026-12-12
@@ -2802,10 +2802,10 @@
 - id: redis-dev-systems-breach-2026-12
   title: Redis 開発環境への侵入と署名鍵の交換
   first_reported: 2026-12-17
-  last_updated: 2026-12-17
+  last_updated: 2026-12-24
   keywords: [Redis, GitHub Actions, APT署名鍵, packages.redis.io, memtier_benchmark]
   cves: []
-  posts: [2026-12-17]
+  posts: [2026-12-17, 2026-12-24]
 - id: pizzahut-payment-api-2026-10
   title: ピザハット・ジャパン 決済APIへの不正アクセス（漏えい対象約407万件）
   first_reported: 2026-12-17
@@ -3005,10 +3005,10 @@
 - id: jreast-jreid-2026-12
   title: JR東日本「JRE ID」（1万3,336人分）・「JRE MALL」（会員最大15万268人）への不正アクセス
   first_reported: 2026-12-19
-  last_updated: 2026-12-22
+  last_updated: 2026-12-24
   keywords: [JR東日本, JRE ID, えきねっと, マルチエキューブ, JRE MALL]
   cves: []
-  posts: [2026-12-19, 2026-12-22]
+  posts: [2026-12-19, 2026-12-22, 2026-12-24]
 - id: sonicwall-sma1000-authbypass-2026-12
   title: SonicWall SMA 1000 の認証回避の脆弱性（SNWLID-2026-0024）
   first_reported: 2026-12-19
@@ -3096,10 +3096,10 @@
 - id: impress-member-server-2026-12
   title: インプレスグループ 会員管理サーバーへの不正アクセス（CLUB Impress・CLUB YAMAKEI・リットーミュージック）
   first_reported: 2026-12-20
-  last_updated: 2026-12-22
-  keywords: [インプレスホールディングス, インプレス, CLUB Impress, 山と溪谷社, CLUB YAMAKEI, リットーミュージック, GANREF]
+  last_updated: 2026-12-24
+  keywords: [インプレスホールディングス, インプレス, CLUB Impress, 山と溪谷社, CLUB YAMAKEI, リットーミュージック, GANREF, Watch+, インプレスID]
   cves: []
-  posts: [2026-12-20, 2026-12-22]
+  posts: [2026-12-20, 2026-12-22, 2026-12-24]
 - id: fake-meta-muse-ios-apps-2026-12
   title: 偽の Meta Muse アプリ（App Store）による Facebook アカウントのセッション窃取
   first_reported: 2026-12-20
@@ -3117,10 +3117,10 @@
 - id: advancedmd-security-outage-2026-12
   title: 米国の医療クラウド AdvancedMD「セキュリティ上の懸念」による全システム停止
   first_reported: 2026-12-21
-  last_updated: 2026-12-23
+  last_updated: 2026-12-24
   keywords: [AdvancedMD, 医療ソフト, 電子カルテ, EHR, Redox, 全面停止]
   cves: []
-  posts: [2026-12-21, 2026-12-22, 2026-12-23]
+  posts: [2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24]
 - id: sompo-japan-i-entry-2026-12
   title: 損保ジャパン 委託先アンケートシステム「i-entry」への不正アクセス（最大約2,757万件）
   first_reported: 2026-12-22
@@ -3145,10 +3145,10 @@
 - id: ivanti-cloud-itsm-incident-2026-12
   title: Ivanti クラウド版 ITSM の全面停止と連携用認証情報の悪用
   first_reported: 2026-12-22
-  last_updated: 2026-12-23
+  last_updated: 2026-12-24
   keywords: [Ivanti, ITSM, IT Asset Management, Nomios, Microsoft 365, Storm-3429]
   cves: []
-  posts: [2026-12-22, 2026-12-23]
+  posts: [2026-12-22, 2026-12-23, 2026-12-24]
 - id: fancl-online-2026-12
   title: ファンケルオンラインへの不正アクセス（670,712名）
   first_reported: 2026-12-22
@@ -3159,10 +3159,10 @@
 - id: smbc-app-fraud-ios-2026-12
   title: 三井住友銀行アプリ 不正出金の報道と iOS 18 未満のサポート終了
   first_reported: 2026-12-22
-  last_updated: 2026-12-23
-  keywords: [三井住友銀行, 三井住友銀行アプリ, SMBC, SMBCセーフティパス, iOS 16, 三菱UFJ銀行, 全国銀行協会]
+  last_updated: 2026-12-24
+  keywords: [三井住友銀行, 三井住友銀行アプリ, SMBC, SMBCセーフティパス, iOS 16, 三菱UFJ銀行, 全国銀行協会, みずほ銀行, りそな, ドコモSMTBネット銀行, DarkSword, Coruna]
   cves: []
-  posts: [2026-12-22, 2026-12-23]
+  posts: [2026-12-22, 2026-12-23, 2026-12-24]
 - id: notta-cyberattack-2026-12
   title: AI 文字起こし「Notta」サイバー攻撃検知による全サービス停止
   first_reported: 2026-12-22
@@ -3201,10 +3201,10 @@
 - id: quantum-catdv-zeroday-2026-12
   title: Quantum CatDV Server のゼロデイ悪用
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
+  last_updated: 2026-12-24
   keywords: [Quantum, CatDV]
-  cves: [CVE-2026-156441]
-  posts: [2026-12-22]
+  cves: [CVE-2026-156441, CVE-2026-156442]
+  posts: [2026-12-22, 2026-12-24]
 - id: skills-sh-malicious-skills-2026-12
   title: skills.sh の偽 AI エージェント用スキルによる情報窃取マルウェア配布
   first_reported: 2026-12-22
@@ -3250,10 +3250,10 @@
 - id: scylla-cloud-2026-12
   title: Scylla Cloud への侵入（11社に通知）
   first_reported: 2026-12-22
-  last_updated: 2026-12-22
+  last_updated: 2026-12-24
   keywords: [ScyllaDB, Scylla Cloud]
   cves: []
-  posts: [2026-12-22]
+  posts: [2026-12-22, 2026-12-24]
 - id: orlando-health-2026-12
   title: 米病院グループ Orlando Health のサイバー事象
   first_reported: 2026-12-22
@@ -3292,10 +3292,10 @@
 - id: movabletype-data-api-2026-12
   title: Movable Type の脆弱性4件（9.3.3 などで修正、Data API の情報漏えいは攻撃を観測）
   first_reported: 2026-12-23
-  last_updated: 2026-12-23
+  last_updated: 2026-12-24
   keywords: [Movable Type, シックス・アパート, Data API, JVN87281170]
   cves: [CVE-2026-139968, CVE-2026-144980, CVE-2026-150519, CVE-2026-154040]
-  posts: [2026-12-23]
+  posts: [2026-12-23, 2026-12-24]
 - id: united-arrows-online-2026-12
   title: ユナイテッドアローズ オンラインストアの管理・分析システムへの不正アクセス（約542万人）
   first_reported: 2026-12-23
@@ -3313,10 +3313,10 @@
 - id: casio-yotpo-2026-12
   title: カシオ計算機 委託先 Yotpo への不正アクセス（1,350,867件）
   first_reported: 2026-12-23
-  last_updated: 2026-12-23
-  keywords: [カシオ, CASIO, Yotpo]
+  last_updated: 2026-12-24
+  keywords: [カシオ, CASIO, Yotpo, 土屋鞄製造所]
   cves: []
-  posts: [2026-12-23]
+  posts: [2026-12-23, 2026-12-24]
 - id: cocos-takeout-2026-12
   title: ココスのテイクアウトへの不正アクセス（1,149,405件）
   first_reported: 2026-12-23
@@ -3355,10 +3355,10 @@
 - id: mos-across-solutions-2026-12
   title: 企業間受発注システム「MOS」への不正アクセスと緊急メンテナンス
   first_reported: 2026-12-23
-  last_updated: 2026-12-23
+  last_updated: 2026-12-24
   keywords: [MOS, アクロスソリューションズ, システムサポート]
   cves: []
-  posts: [2026-12-23]
+  posts: [2026-12-23, 2026-12-24]
 - id: kohnan-ebase-2026-12
   title: コーナン商事 外部システム eBASE への不正アクセス（取引先1,690件）
   first_reported: 2026-12-23
@@ -3369,17 +3369,17 @@
 - id: clickdimensions-app-secrets-2026-12
   title: Click（旧 ClickDimensions）の全サービス停止とアプリシークレットの悪用
   first_reported: 2026-12-23
-  last_updated: 2026-12-23
+  last_updated: 2026-12-24
   keywords: [Click, ClickDimensions, Huntress]
   cves: []
-  posts: [2026-12-23]
+  posts: [2026-12-23, 2026-12-24]
 - id: pymilvus-pypi-2026-12
   title: PyMilvus 3.0.6 への認証情報窃取コードの混入
   first_reported: 2026-12-23
-  last_updated: 2026-12-23
+  last_updated: 2026-12-24
   keywords: [PyMilvus, Milvus, PyPI]
   cves: []
-  posts: [2026-12-23]
+  posts: [2026-12-23, 2026-12-24]
 - id: open-interpreter-ci-2026-12
   title: Open Interpreter の CI からの秘密情報窃取
   first_reported: 2026-12-23
@@ -3457,3 +3457,220 @@
   keywords: [USPS, 米郵政公社, The Cabal]
   cves: []
   posts: [2026-12-23]
+- id: kfc-japan-data-analytics-2026-12
+  title: 日本KFC 外部データ分析サービスへの不正アクセス（最大約1,745万人分）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [日本KFC, ケンタッキー, KFCカード]
+  cves: []
+  posts: [2026-12-24]
+- id: dospara-thirdwave-2026-12
+  title: ドスパラ（サードウェーブ）への不正アクセス（7,275,328人分）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [ドスパラ, サードウェーブ]
+  cves: []
+  posts: [2026-12-24]
+- id: tohoku-denki-hoan-2026-12
+  title: 東北電気保安協会への不正アクセス（最大約605万件）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [東北電気保安協会, 東北電力ネットワーク, 漏電調査]
+  cves: []
+  posts: [2026-12-24]
+- id: gmo-onamae-sd-plan-2026-12
+  title: お名前.com レンタルサーバー SDプラン・お名前メールへの不正アクセス（12月21・22日）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [GMOインターネット, お名前.com, SDプラン, お名前メール]
+  cves: []
+  posts: [2026-12-24]
+- id: janpara-vendor-devenv-2026-12
+  title: じゃんぱら 委託先の開発環境経由の不正アクセス（780,673件）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [じゃんぱら]
+  cves: []
+  posts: [2026-12-24]
+- id: daimaru-matsuzakaya-id-2026-12
+  title: 大丸松坂屋ID・コネスリーニュへの不正アクセス（最大448,675件ほか）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [大丸松坂屋, 大丸松坂屋ID, コネスリーニュ, DEPACO]
+  cves: []
+  posts: [2026-12-24]
+- id: bandainamco-mirishita-2026-12
+  title: 「ミリシタ」開発環境への不正アクセス（最大約50万件）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [バンダイナムコエンターテインメント, ミリシタ, アイドルマスター]
+  cves: []
+  posts: [2026-12-24]
+- id: suntory-shipping-system-2026-12
+  title: サントリー 出荷管理システム等への不正アクセス（従業員・家族など13万人超のおそれ）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [サントリー, ダイナック, 出荷管理システム]
+  cves: []
+  posts: [2026-12-24]
+- id: tokyo-gas-miletos-stream-2026-12
+  title: 東京ガス 委託先 Miletos「Stream」への不正アクセス（約4.5万件）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [東京ガス, Miletos, Stream]
+  cves: []
+  posts: [2026-12-24]
+- id: jaccs-i-entry-2026-12
+  title: ジャックス 委託先「i-entry」への不正アクセス（32,622件）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [ジャックス, スカラコミュニケーションズ, i-entry]
+  cves: []
+  posts: [2026-12-24]
+- id: sej-chatplus-2026-12
+  title: セブン-イレブン・ジャパンなど ChatPlus 経由の漏えいのおそれ（25,006件）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [セブン-イレブン, セブンネットショッピング, セブンチケット, チャットプラス, ChatPlus]
+  cves: []
+  posts: [2026-12-24]
+- id: cover-fireworks-ai-2026-12
+  title: カバー（ホロライブ）Notion AI 委託先 Fireworks AI 経由の漏えい（784件）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [カバー, ホロライブ, Notion AI, Fireworks AI]
+  cves: []
+  posts: [2026-12-24]
+- id: fujifilm-bi-cloud-auth-2026-12
+  title: 富士フイルムビジネスイノベーション クラウド認証基盤への不正アクセス
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [富士フイルムビジネスイノベーション, FUJIFILM IWpro, DocuWorks, Working Folder]
+  cves: []
+  posts: [2026-12-24]
+- id: eccube3-authbypass-2026-12
+  title: EC-CUBE 3系の認証回避
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [EC-CUBE, イーシーキューブ, JVN03446866]
+  cves: [CVE-2026-154041]
+  posts: [2026-12-24]
+- id: trellix-hx-zeroday-2026-12
+  title: Trellix HX の3件の脆弱性（修正前の悪用を報道）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [Trellix, HX Console]
+  cves: [CVE-2026-13403, CVE-2026-107105, CVE-2026-107101]
+  posts: [2026-12-24]
+- id: mongodb-ops-manager-reset-2026-12
+  title: MongoDB Ops Manager の認証不要のパスワード再設定
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [MongoDB, Ops Manager]
+  cves: [CVE-2026-155101]
+  posts: [2026-12-24]
+- id: ibm-verify-access-2026-12
+  title: IBM Verify Identity Access / Security Verify Access の脆弱性
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [IBM, Verify Identity Access, Security Verify Access]
+  cves: [CVE-2026-125351, CVE-2026-17205]
+  posts: [2026-12-24]
+- id: grafana-sql-expressions-2026-12
+  title: Grafana の SQL Expressions の脆弱性
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [Grafana, sqlExpressions]
+  cves: [CVE-2026-142621]
+  posts: [2026-12-24]
+- id: proxmox-ve-sdn-2026-12
+  title: Proxmox VE の SDN コマンドインジェクション
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [Proxmox, Proxmox VE, SDN]
+  cves: [CVE-2026-158251]
+  posts: [2026-12-24]
+- id: milvus-admin-port-2026-12
+  title: Milvus の管理ポートの認証欠如
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [Milvus]
+  cves: [CVE-2026-158813]
+  posts: [2026-12-24]
+- id: nvidia-dynamo-2026-12
+  title: NVIDIA Dynamo の13件の脆弱性
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [NVIDIA, Dynamo]
+  cves: [CVE-2026-67467, CVE-2026-47474]
+  posts: [2026-12-24]
+- id: quickfetch-skimmer-2026-12
+  title: Web スキマー「QuickFetch」（DigiCert・Barnes & Noble などのサイト）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [QuickFetch, Sansec, DigiCert, Barnes & Noble, Fandango]
+  cves: []
+  posts: [2026-12-24]
+- id: fidelity-international-uk-2026-12
+  title: 英 Fidelity International 個人投資家の情報流出
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [Fidelity International, フィデリティ]
+  cves: []
+  posts: [2026-12-24]
+- id: cegid-bank-connector-2026-12
+  title: 仏 Cegid の銀行接続基盤の停止
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [Cegid, Qonto]
+  cves: []
+  posts: [2026-12-24]
+- id: download-sites-malware-2026-12
+  title: ゲーム・ソフト配布5サイトの改ざんとマルウェア配布
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [Censys, Vimm's Lair, MyRealGames, Ziperto, Windows10Download, ETS2World]
+  cves: []
+  posts: [2026-12-24]
+- id: jmsb-vendor-2026-12
+  title: 日本専門医機構の委託先へのサイバー攻撃（医師の個人情報）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [日本専門医機構]
+  cves: []
+  posts: [2026-12-24]
+- id: jfa-media-channel-2026-12
+  title: 日本サッカー協会 メディアチャンネルなどへの不正アクセス
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [日本サッカー協会, JFA]
+  cves: []
+  posts: [2026-12-24]
+- id: omaha-ransomware-2026-12
+  title: 米オマハ市への攻撃と住民データの窃取
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [オマハ, Omaha, ネブラスカ, INC]
+  cves: []
+  posts: [2026-12-24]
+- id: dnssec-resolver-spoofing-2026-12
+  title: BIND・Unbound など DNSSEC 検証の脆弱性（7月修正、12月に研究公開）
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [BIND, Unbound, PowerDNS Recursor, Knot Resolver, DNSSEC]
+  cves: [CVE-2026-11721, CVE-2026-44690, CVE-2026-52688]
+  posts: [2026-12-24]
+- id: ninja-forms-jvn15964389-2026-12
+  title: WordPress プラグイン Ninja Forms の脆弱性2件
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [Ninja Forms, WordPress, JVN15964389]
+  cves: [CVE-2026-154833, CVE-2026-154834]
+  posts: [2026-12-24]
+- id: linux-kernel-548-cves-2026-12
+  title: Linux カーネル 1日で548件の CVE
+  first_reported: 2026-12-24
+  last_updated: 2026-12-24
+  keywords: [Linux Kernel, TUN, TAP, iSCSI]
+  cves: [CVE-2026-146388, CVE-2026-146391, CVE-2026-157425, CVE-2026-157519]
+  posts: [2026-12-24]
