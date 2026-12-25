@@ -2,10 +2,10 @@
 - id: gmo-onamae-desktop-cloud-2026-10
   title: お名前.com デスクトップクラウド不正アクセス（情報持ち出し・FX不正取引・脅迫）
   first_reported: 2026-10-26
-  last_updated: 2026-10-30
+  last_updated: 2026-12-25
   keywords: [GMOインターネット, お名前.com, デスクトップクラウド, FX, MT4, MT5, アヴァトレード]
   cves: []
-  posts: [2026-10-26, 2026-10-28, 2026-10-30]
+  posts: [2026-10-26, 2026-10-28, 2026-10-30, 2026-12-25]
 - id: php2shell-2026-10
   title: PHP2Shell（PHP本体の重大脆弱性）
   first_reported: 2026-10-26
@@ -366,10 +366,10 @@
 - id: artex-ai-workos-chainstack-2026-11
   title: AI 型攻撃ツール ARTEX AI による WorkOS・Chainstack 侵害
   first_reported: 2026-11-04
-  last_updated: 2026-12-06
-  keywords: [ARTEX AI, WorkOS, Chainstack, Vapor Panda, FBI, CISA, PSA261205, Cairn, PentAGI, HexStrike]
+  last_updated: 2026-12-25
+  keywords: [ARTEX AI, WorkOS, Chainstack, Vapor Panda, FBI, CISA, PSA261205, Cairn, PentAGI, HexStrike, SOCRadar, Microsoft]
   cves: []
-  posts: [2026-11-04, 2026-11-07, 2026-11-27, 2026-12-06]
+  posts: [2026-11-04, 2026-11-07, 2026-11-27, 2026-12-06, 2026-12-25]
 - id: barracuda-root-flaws-2026-11
   title: Barracuda 製品の root 権限取得につながる脆弱性
   first_reported: 2026-11-04
@@ -560,12 +560,12 @@
   cves: []
   posts: [2026-11-08]
 - id: iris-ohyama-plaza-2026-11
-  title: アイリスオーヤマ アイリスプラザ 外部クラウド不正アクセス（最大約770万人）
+  title: アイリスオーヤマ アイリスプラザ 外部クラウド不正アクセス（最大約875万人に拡大）
   first_reported: 2026-11-09
-  last_updated: 2026-11-09
-  keywords: [アイリスオーヤマ, アイリスプラザ, 外部クラウド]
+  last_updated: 2026-12-25
+  keywords: [アイリスオーヤマ, アイリスプラザ, 外部クラウド, ユニディ]
   cves: []
-  posts: [2026-11-09]
+  posts: [2026-11-09, 2026-12-25]
 - id: claude-dispatch-extension-2026-11
   title: Claude Desktop Dispatch のブラウザ拡張機能経由の遠隔操作リスク
   first_reported: 2026-11-09
@@ -3290,12 +3290,12 @@
   cves: []
   posts: [2026-12-23]
 - id: movabletype-data-api-2026-12
-  title: Movable Type の脆弱性4件（9.3.3 などで修正、Data API の情報漏えいは攻撃を観測）
+  title: Movable Type の脆弱性4件（9.3.3 などで修正、情報漏えいとコード実行の2件で悪用を確認）
   first_reported: 2026-12-23
-  last_updated: 2026-12-24
+  last_updated: 2026-12-25
   keywords: [Movable Type, シックス・アパート, Data API, JVN87281170]
   cves: [CVE-2026-139968, CVE-2026-144980, CVE-2026-150519, CVE-2026-154040]
-  posts: [2026-12-23, 2026-12-24]
+  posts: [2026-12-23, 2026-12-24, 2026-12-25]
 - id: united-arrows-online-2026-12
   title: ユナイテッドアローズ オンラインストアの管理・分析システムへの不正アクセス（約542万人）
   first_reported: 2026-12-23
@@ -3565,10 +3565,10 @@
 - id: mongodb-ops-manager-reset-2026-12
   title: MongoDB Ops Manager の認証不要のパスワード再設定
   first_reported: 2026-12-24
-  last_updated: 2026-12-24
+  last_updated: 2026-12-25
   keywords: [MongoDB, Ops Manager]
-  cves: [CVE-2026-155101]
-  posts: [2026-12-24]
+  cves: [CVE-2026-155101, CVE-2026-159120]
+  posts: [2026-12-24, 2026-12-25]
 - id: ibm-verify-access-2026-12
   title: IBM Verify Identity Access / Security Verify Access の脆弱性
   first_reported: 2026-12-24
@@ -3674,3 +3674,143 @@
   keywords: [Linux Kernel, TUN, TAP, iSCSI]
   cves: [CVE-2026-146388, CVE-2026-146391, CVE-2026-157425, CVE-2026-157519]
   posts: [2026-12-24]
+- id: keirin-jka-2026-12
+  title: 競輪の車両情報システムへの不正アクセスと全レースの中止・順延
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [競輪, JKA, KEIRIN.JP, CTC, 車両情報システム, 2022VIS]
+  cves: []
+  posts: [2026-12-25]
+- id: papercut-ngmf-zeroday-2026-12
+  title: PaperCut NG/MF 修正前の欠陥を狙う攻撃（26.0.8・25.0.15 は12月29日公開予定）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [PaperCut, PaperCut NG, PaperCut MF]
+  cves: []
+  posts: [2026-12-25]
+- id: livepocket-mmds-2026-12
+  title: LivePocket 委託先 NHN テコラス MMDS への不正アクセス（10,399,360件）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [LivePocket, ライブポケット, NHN テコラス, MMDS]
+  cves: []
+  posts: [2026-12-25]
+- id: windows-smb-gmac-2026-12
+  title: SMB の AES-GMAC 署名の欠陥（Windows は未修正、ADV260003）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [Microsoft, Windows, SMB, AES-GMAC, ADV260003, Samba]
+  cves: [CVE-2026-126983]
+  posts: [2026-12-25]
+- id: mindfree-form-2026-12
+  title: マインドフリー 応募フォームサービスへの不正アクセス（166,831件）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [マインドフリー, GEPPY]
+  cves: []
+  posts: [2026-12-25]
+- id: popalpha-campaign-2026-12
+  title: アルファ キャンペーンシステムへの不正アクセス（247件・23,548名ほか）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [アルファ, popalpha, 白鶴]
+  cves: []
+  posts: [2026-12-25]
+- id: feiler-comsbi-2026-12
+  title: フェイラージャパン LINE 抽選サービスの漏えい（764,429名）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [フェイラー, ソニックムーブ, COMSBI]
+  cves: []
+  posts: [2026-12-25]
+- id: livecall-spinshell-2026-12
+  title: LiveCall（スピンシェル）への不正アクセス（京都信用金庫・大同生命）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [LiveCall, スピンシェル, 京都信用金庫, 大同生命]
+  cves: []
+  posts: [2026-12-25]
+- id: ncac-training-site-2026-12
+  title: 国民生活センター 教育研修事業総合サイトへの不正アクセス（最大7,238名）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [国民生活センター, ODKソリューションズ]
+  cves: []
+  posts: [2026-12-25]
+- id: panjo-point-2026-12
+  title: パンジョポイント 委託先経由の不正アクセス（約8万4千名）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [パンジョ, 日本リテイルシステム]
+  cves: []
+  posts: [2026-12-25]
+- id: shachihata-online-2026-12
+  title: シヤチハタ 公式オンラインショップの個人情報流出の可能性
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [シヤチハタ]
+  cves: []
+  posts: [2026-12-25]
+- id: forgejo-pr-target-2026-12
+  title: Forgejo のワークフロー経由の秘密情報漏えい（悪用確認）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [Forgejo, Codeberg, Actions]
+  cves: [CVE-2026-159194]
+  posts: [2026-12-25]
+- id: adobe-aem-2026-12
+  title: Adobe Experience Manager・AEM Forms の重大な脆弱性（APSB26-199・240）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [Adobe, AEM, Experience Manager]
+  cves: [CVE-2026-121278, CVE-2026-119015, CVE-2026-119016]
+  posts: [2026-12-25]
+- id: wp-file-upload-plugins-2026-12
+  title: WordPress ファイルアップロード系プラグインの大量攻撃（Censys）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [WordPress, Censys, Ninja Forms File Uploads, Contact Form 7, Podlove, Locate and Filter]
+  cves: [CVE-2026-0740, CVE-2026-5718, CVE-2026-13001]
+  posts: [2026-12-25]
+- id: nhg-health-crm-2026-12
+  title: シンガポール NHG Health 顧客管理システムへの不正アクセス（約110万人）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [NHG Health, Synapxe, シンガポール]
+  cves: []
+  posts: [2026-12-25]
+- id: partyline-skimmer-2026-12
+  title: 決済ページ300超のカードスキマー「PartyLine」
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [PartyLine, Guardio, スキマー]
+  cves: []
+  posts: [2026-12-25]
+- id: vagaro-2026-12
+  title: 米予約サービス Vagaro の情報漏えい（16,880,667人）
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [Vagaro]
+  cves: []
+  posts: [2026-12-25]
+- id: promptlayer-2026-12
+  title: PromptLayer の API キー窃取と会社の閉鎖
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [PromptLayer]
+  cves: []
+  posts: [2026-12-25]
+- id: walletconnect-2026-12
+  title: WalletConnect 内部システムへの不正アクセス
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [WalletConnect, Reown]
+  cves: []
+  posts: [2026-12-25]
+- id: pyxcp-pypi-2026-12
+  title: PyPI「pyxcp」0.31.1・0.31.2 への不正コードの混入
+  first_reported: 2026-12-25
+  last_updated: 2026-12-25
+  keywords: [pyxcp, PyPI, Socket]
+  cves: []
+  posts: [2026-12-25]
