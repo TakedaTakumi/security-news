@@ -3138,10 +3138,10 @@
 - id: apple-os-27-3-1-2026-12
   title: Apple iOS 27.3.1 など、標的型攻撃に悪用された可能性のある欠陥を修正
   first_reported: 2026-12-22
-  last_updated: 2026-12-23
+  last_updated: 2026-12-26
   keywords: [Apple, iOS 27.3.1, macOS, MobileBackup, WebKit, boringssl]
   cves: [CVE-2026-145459, CVE-2026-114015, CVE-2026-145443]
-  posts: [2026-12-22, 2026-12-23]
+  posts: [2026-12-22, 2026-12-23, 2026-12-26]
 - id: ivanti-cloud-itsm-incident-2026-12
   title: Ivanti クラウド版 ITSM の全面停止と連携用認証情報の悪用
   first_reported: 2026-12-22
@@ -3257,10 +3257,10 @@
 - id: orlando-health-2026-12
   title: 米病院グループ Orlando Health のサイバー事象
   first_reported: 2026-12-22
-  last_updated: 2026-12-23
+  last_updated: 2026-12-26
   keywords: [Orlando Health]
   cves: []
-  posts: [2026-12-22, 2026-12-23]
+  posts: [2026-12-22, 2026-12-23, 2026-12-26]
 - id: shinyhunters-indictment-2026-12
   title: 米司法省 ShinyHunters・BreachForums 関係者2人の起訴状公開
   first_reported: 2026-12-22
@@ -3283,12 +3283,12 @@
   cves: [CVE-2026-154848]
   posts: [2026-12-22]
 - id: mynaportal-unauthorized-access-2026-12
-  title: マイナポータル関連2システム（自治体への電子申請・法人設立ワンストップ）への不正アクセスと停止
+  title: マイナポータル関連2システムへの不正アクセスと停止（約30万人分の漏えいの可能性）
   first_reported: 2026-12-23
-  last_updated: 2026-12-23
+  last_updated: 2026-12-26
   keywords: [マイナポータル, デジタル庁, 法人設立ワンストップサービス, ぴったりサービス]
   cves: []
-  posts: [2026-12-23]
+  posts: [2026-12-23, 2026-12-26]
 - id: movabletype-data-api-2026-12
   title: Movable Type の脆弱性4件（9.3.3 などで修正、情報漏えいとコード実行の2件で悪用を確認）
   first_reported: 2026-12-23
@@ -3677,10 +3677,10 @@
 - id: keirin-jka-2026-12
   title: 競輪の車両情報システムへの不正アクセスと全レースの中止・順延
   first_reported: 2026-12-25
-  last_updated: 2026-12-25
+  last_updated: 2026-12-26
   keywords: [競輪, JKA, KEIRIN.JP, CTC, 車両情報システム, 2022VIS]
   cves: []
-  posts: [2026-12-25]
+  posts: [2026-12-25, 2026-12-26]
 - id: papercut-ngmf-zeroday-2026-12
   title: PaperCut NG/MF 修正前の欠陥を狙う攻撃（26.0.8・25.0.15 は12月29日公開予定）
   first_reported: 2026-12-25
@@ -3814,3 +3814,192 @@
   keywords: [pyxcp, PyPI, Socket]
   cves: []
   posts: [2026-12-25]
+- id: 2ndstreet-online-2026-12
+  title: セカンドストリート通販への不正アクセス（カード情報など54,059件）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [セカンドストリート, 2nd STREET, ゲオ, ゲオホールディングス, セカンドリテイリング]
+  cves: []
+  posts: [2026-12-26]
+- id: fujicco-online-2026-12
+  title: フジッコ通販への不正アクセス（2,434,597件）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [フジッコ, フジッコウェルネス]
+  cves: []
+  posts: [2026-12-26]
+- id: usael-triphoo-2026-12
+  title: 旅行手配システム TRIPHOO（USAEL）への不正アクセス（予約 約170万件ほか）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [USAEL, TRIPHOO]
+  cves: []
+  posts: [2026-12-26]
+- id: ana-travelers-overseas-2026-12
+  title: ANAトラベラーズ海外ツアーの予約情報の漏えい（約24,800人）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [ANA X, ANAトラベラーズ, 海外ツアー]
+  cves: []
+  posts: [2026-12-26]
+- id: ikea-japan-yotpo-2026-12
+  title: イケア・ジャパン 委託先経由の漏えいの可能性（約288万人分）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [イケア, IKEA, IKEA Family, Yotpo]
+  cves: []
+  posts: [2026-12-26]
+- id: zurich-life-japan-2026-12
+  title: チューリッヒ生命への不正アクセス（最大150万件）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [チューリッヒ生命, Z-Life, Z-Navi]
+  cves: []
+  posts: [2026-12-26]
+- id: jp-bank-remittance-2026-12
+  title: ゆうちょの国際送金への不正アクセス（送金人 約4万5千人分の可能性）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [ゆうちょ銀行, ゆうちょの国際送金]
+  cves: []
+  posts: [2026-12-26]
+- id: sumitomo-life-vitality-coin-2026-12
+  title: 住友生命 Vitality コインの不正交換（約9,000人分）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [住友生命, Vitality, Vitalityコイン]
+  cves: []
+  posts: [2026-12-26]
+- id: benesse-digital-services-2026-12
+  title: ベネッセ 不正アクセスの検知と全デジタルサービスの停止
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [ベネッセ, Benesse, 進研ゼミ]
+  cves: []
+  posts: [2026-12-26]
+- id: adalflow-pypi-2026-12
+  title: PyPI「adalflow」1.1.5〜1.1.13 への不正コードの混入
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [adalflow, adalflow-runtime, adalflow-common, PyPI, StepSecurity]
+  cves: []
+  posts: [2026-12-26]
+- id: eclipse-adoptium-ci-2026-12
+  title: Eclipse Adoptium（Temurin）の CI 侵害と秘密情報の漏えい
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [Eclipse Adoptium, Temurin, Java]
+  cves: []
+  posts: [2026-12-26]
+- id: adminer-preauth-rce-2026-12
+  title: Adminer の認証前コード実行（6.3.4 で修正、GHSA-ppcf-545x-q33p）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [Adminer, GHSA-ppcf-545x-q33p]
+  cves: []
+  posts: [2026-12-26]
+- id: tokyo-gas-facility-mit-2026-12
+  title: 東京ガスファシリティサービス 委託先のランサムウェア被害（約65万5,000件の可能性）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [東京ガスファシリティサービス, 東京ガスネットワーク, MITシステム研究所]
+  cves: []
+  posts: [2026-12-26]
+- id: jga-players-2026-12
+  title: 日本ゴルフ協会への不正アクセス（選手 約12,400人）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [日本ゴルフ協会, JGA]
+  cves: []
+  posts: [2026-12-26]
+- id: sakoju-info-system-2026-12
+  title: サービス付き高齢者向け住宅情報提供システムからの漏えい（62,202名分）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [サービス付き高齢者向け住宅, サ高住, 国土交通省]
+  cves: []
+  posts: [2026-12-26]
+- id: mlit-staff-mail-2026-12
+  title: 国土交通省 職員メールの第三者による閲覧
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [国土交通省, 国交省]
+  cves: []
+  posts: [2026-12-26]
+- id: bleague-application-system-2026-12
+  title: Bリーグ 申請関連業務システムからの流出（93社1,169名分）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [Bリーグ, B.LEAGUE]
+  cves: []
+  posts: [2026-12-26]
+- id: sharp-cocoro-store-sagawa-2026-12
+  title: シャープ COCORO STORE 佐川急便経由の流出のおそれ（最大17,269件）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [シャープ, COCORO STORE, 佐川急便]
+  cves: []
+  posts: [2026-12-26]
+- id: jpki-android-jvn42431444-2026-12
+  title: JPKI利用者ソフト（Android）の脆弱性（JVN#42431444）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [JPKI利用者ソフト, J-LIS, マイナンバーカード]
+  cves: [CVE-2026-157056]
+  posts: [2026-12-26]
+- id: rakuten-pay-ios-restriction-2026-12
+  title: 楽天ペイ iOS での一部機能の停止
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [楽天ペイ, 楽天キャッシュ]
+  cves: []
+  posts: [2026-12-26]
+- id: debian-anacron-backdoor-2026-12
+  title: Debian の anacron に仕込まれたバックドア
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [anacron, Debian, Ubuntu]
+  cves: [CVE-2026-159651]
+  posts: [2026-12-26]
+- id: proxmox-spiceterm-2026-12
+  title: Proxmox VE の spiceterm・vncterm の脆弱性
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [Proxmox VE, spiceterm, vncterm]
+  cves: [CVE-2026-157312]
+  posts: [2026-12-26]
+- id: wolfssl-client-auth-2026-12
+  title: wolfSSL のクライアント証明書認証の回避（5.9.6 で修正）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [wolfSSL, 相互TLS]
+  cves: []
+  posts: [2026-12-26]
+- id: nexi-card-data-2026-12
+  title: 伊決済大手 Nexi への不正アクセス（約42,000件の取引）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [Nexi]
+  cves: []
+  posts: [2026-12-26]
+- id: coinbase-deposit-bug-2026-12
+  title: Coinbase 入金処理の不具合による自社資金の流出
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [Coinbase]
+  cves: []
+  posts: [2026-12-26]
+- id: ccijp-press-card-2026-12
+  title: 仏記者証委員会 CCIJP からの個人情報の窃取（156,839アカウント）
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [CCIJP, 記者証]
+  cves: []
+  posts: [2026-12-26]
+- id: rajasthan-gov-sites-2026-12
+  title: インド・ラジャスタン州 政府サイト100超の停止
+  first_reported: 2026-12-26
+  last_updated: 2026-12-26
+  keywords: [ラジャスタン州, Rajasthan]
+  cves: []
+  posts: [2026-12-26]
