@@ -184,10 +184,10 @@
 - id: binance-hack-probe-2026-10
   title: Binance 最大約58億ドル規模の流出の可能性（調査中）
   first_reported: 2026-10-30
-  last_updated: 2026-11-13
+  last_updated: 2026-12-27
   keywords: [Binance, Tether, Circle, Arkham, TraderTraitor, DevOps, FaceStealer]
   cves: []
-  posts: [2026-10-30, 2026-10-31, 2026-11-02, 2026-11-04, 2026-11-13]
+  posts: [2026-10-30, 2026-10-31, 2026-11-02, 2026-11-04, 2026-11-13, 2026-12-27]
 - id: jal-amadeus-2026-10
   title: JAL 旅客情報流出（Amadeus 不正アクセス・約9.2万人）
   first_reported: 2026-10-30
@@ -3068,10 +3068,10 @@
 - id: majica-ppifs-2026-12
   title: majica（パン・パシフィック・インターナショナルフィナンシャルサービス）不正アクセス（問い合わせ記録 748,515件）
   first_reported: 2026-12-20
-  last_updated: 2026-12-20
+  last_updated: 2026-12-27
   keywords: [majica, パン・パシフィック・インターナショナル, PPIH, ドン・キホーテ, 電子マネー]
   cves: []
-  posts: [2026-12-20]
+  posts: [2026-12-20, 2026-12-27]
 - id: vmware-vmsa-2026-0013-k8s-ssrf-2026-12
   title: VMware 製品の Kubernetes 由来の SSRF（VMSA-2026-0013、パッチ未提供・回避策のみ）
   first_reported: 2026-12-20
@@ -3355,10 +3355,10 @@
 - id: mos-across-solutions-2026-12
   title: 企業間受発注システム「MOS」への不正アクセスと緊急メンテナンス
   first_reported: 2026-12-23
-  last_updated: 2026-12-24
+  last_updated: 2026-12-27
   keywords: [MOS, アクロスソリューションズ, システムサポート]
   cves: []
-  posts: [2026-12-23, 2026-12-24]
+  posts: [2026-12-23, 2026-12-24, 2026-12-27]
 - id: kohnan-ebase-2026-12
   title: コーナン商事 外部システム eBASE への不正アクセス（取引先1,690件）
   first_reported: 2026-12-23
@@ -3446,10 +3446,10 @@
 - id: csg-outage-2026-12
   title: 米 CSG（請求・決済処理）のサイバー事案による停止
   first_reported: 2026-12-23
-  last_updated: 2026-12-23
+  last_updated: 2026-12-27
   keywords: [CSG, CSG Forte]
   cves: []
-  posts: [2026-12-23]
+  posts: [2026-12-23, 2026-12-27]
 - id: usps-cyberattack-2026-12
   title: 米郵政公社（USPS）への攻撃
   first_reported: 2026-12-23
@@ -3544,10 +3544,10 @@
 - id: fujifilm-bi-cloud-auth-2026-12
   title: 富士フイルムビジネスイノベーション クラウド認証基盤への不正アクセス
   first_reported: 2026-12-24
-  last_updated: 2026-12-24
-  keywords: [富士フイルムビジネスイノベーション, FUJIFILM IWpro, DocuWorks, Working Folder]
+  last_updated: 2026-12-27
+  keywords: [富士フイルムビジネスイノベーション, FUJIFILM IWpro, DocuWorks, Working Folder, ApeosPlus Cards R]
   cves: []
-  posts: [2026-12-24]
+  posts: [2026-12-24, 2026-12-27]
 - id: eccube3-authbypass-2026-12
   title: EC-CUBE 3系の認証回避
   first_reported: 2026-12-24
@@ -3607,10 +3607,10 @@
 - id: quickfetch-skimmer-2026-12
   title: Web スキマー「QuickFetch」（DigiCert・Barnes & Noble などのサイト）
   first_reported: 2026-12-24
-  last_updated: 2026-12-24
-  keywords: [QuickFetch, Sansec, DigiCert, Barnes & Noble, Fandango]
+  last_updated: 2026-12-27
+  keywords: [QuickFetch, Sansec, DigiCert, Barnes & Noble, Fandango, Supré, Electrolux]
   cves: []
-  posts: [2026-12-24]
+  posts: [2026-12-24, 2026-12-27]
 - id: fidelity-international-uk-2026-12
   title: 英 Fidelity International 個人投資家の情報流出
   first_reported: 2026-12-24
@@ -3698,10 +3698,10 @@
 - id: windows-smb-gmac-2026-12
   title: SMB の AES-GMAC 署名の欠陥（Windows は未修正、ADV260003）
   first_reported: 2026-12-25
-  last_updated: 2026-12-25
+  last_updated: 2026-12-27
   keywords: [Microsoft, Windows, SMB, AES-GMAC, ADV260003, Samba]
   cves: [CVE-2026-126983]
-  posts: [2026-12-25]
+  posts: [2026-12-25, 2026-12-27]
 - id: mindfree-form-2026-12
   title: マインドフリー 応募フォームサービスへの不正アクセス（166,831件）
   first_reported: 2026-12-25
@@ -3845,10 +3845,10 @@
 - id: ikea-japan-yotpo-2026-12
   title: イケア・ジャパン 委託先経由の漏えいの可能性（約288万人分）
   first_reported: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-27
   keywords: [イケア, IKEA, IKEA Family, Yotpo]
   cves: []
-  posts: [2026-12-26]
+  posts: [2026-12-26, 2026-12-27]
 - id: zurich-life-japan-2026-12
   title: チューリッヒ生命への不正アクセス（最大150万件）
   first_reported: 2026-12-26
@@ -3873,10 +3873,10 @@
 - id: benesse-digital-services-2026-12
   title: ベネッセ 不正アクセスの検知と全デジタルサービスの停止
   first_reported: 2026-12-26
-  last_updated: 2026-12-26
-  keywords: [ベネッセ, Benesse, 進研ゼミ]
+  last_updated: 2026-12-27
+  keywords: [ベネッセ, Benesse, 進研ゼミ, Classi]
   cves: []
-  posts: [2026-12-26]
+  posts: [2026-12-26, 2026-12-27]
 - id: adalflow-pypi-2026-12
   title: PyPI「adalflow」1.1.5〜1.1.13 への不正コードの混入
   first_reported: 2026-12-26
@@ -3887,17 +3887,17 @@
 - id: eclipse-adoptium-ci-2026-12
   title: Eclipse Adoptium（Temurin）の CI 侵害と秘密情報の漏えい
   first_reported: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-27
   keywords: [Eclipse Adoptium, Temurin, Java]
   cves: []
-  posts: [2026-12-26]
+  posts: [2026-12-26, 2026-12-27]
 - id: adminer-preauth-rce-2026-12
   title: Adminer の認証前コード実行（6.3.4 で修正、GHSA-ppcf-545x-q33p）
   first_reported: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-27
   keywords: [Adminer, GHSA-ppcf-545x-q33p]
   cves: []
-  posts: [2026-12-26]
+  posts: [2026-12-26, 2026-12-27]
 - id: tokyo-gas-facility-mit-2026-12
   title: 東京ガスファシリティサービス 委託先のランサムウェア被害（約65万5,000件の可能性）
   first_reported: 2026-12-26
@@ -3957,10 +3957,10 @@
 - id: debian-anacron-backdoor-2026-12
   title: Debian の anacron に仕込まれたバックドア
   first_reported: 2026-12-26
-  last_updated: 2026-12-26
-  keywords: [anacron, Debian, Ubuntu]
+  last_updated: 2026-12-27
+  keywords: [anacron, Debian, Ubuntu, Kali Linux]
   cves: [CVE-2026-159651]
-  posts: [2026-12-26]
+  posts: [2026-12-26, 2026-12-27]
 - id: proxmox-spiceterm-2026-12
   title: Proxmox VE の spiceterm・vncterm の脆弱性
   first_reported: 2026-12-26
@@ -4003,3 +4003,143 @@
   keywords: [ラジャスタン州, Rajasthan]
   cves: []
   posts: [2026-12-26]
+- id: sagawa-shippers-2026-12
+  title: 佐川急便への不正アクセスに伴う委託元の公表（Zoff・カインズ・TOKAI）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [佐川急便, Zoff, カインズ, TOKAIホールディングス]
+  cves: []
+  posts: [2026-12-27]
+- id: estore-shopserve-2026-12
+  title: Eストアー「ショップサーブ」不正アクセスによる停止
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [Eストアー, ショップサーブ]
+  cves: []
+  posts: [2026-12-27]
+- id: itreview-2026-12
+  title: ITreview（アイティクラウド）への不正アクセス（最大379,510件）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [ITreview, アイティクラウド]
+  cves: []
+  posts: [2026-12-27]
+- id: worldfit-2026-12
+  title: ワールドフィット（BEYOND・b-monster など）の問い合わせ情報 約37万2,000件の漏えいの可能性
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [ワールドフィット, BEYOND, b-monster, Pilates KASANE, NYX Pilates CLUB]
+  cves: []
+  posts: [2026-12-27]
+- id: himeji-point-2026-12
+  title: 姫路市「ひめじポイント」の漏えい（5,684件）と不正交換
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [姫路市, ひめじポイント]
+  cves: []
+  posts: [2026-12-27]
+- id: yoro-library-2026-12
+  title: 岐阜県養老町 図書館システムからの漏えい（17,319件）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [養老町, リブネット, 図書館]
+  cves: []
+  posts: [2026-12-27]
+- id: niigata-univ-academic-express-2026-12
+  title: 新潟大学 英語学習システムの漏えいのおそれ（25,027件）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [新潟大学, スーパー英語, Academic Express 3, エル・インターフェース]
+  cves: []
+  posts: [2026-12-27]
+- id: tisi-dialog-play-2026-12
+  title: AI チャットボット「Dialog Play」への不正アクセス（約1,500件）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [TISI, Dialog Play]
+  cves: []
+  posts: [2026-12-27]
+- id: grant-thornton-taiyo-2026-12
+  title: 太陽有限責任監査法人 外部クラウドへの不正アクセス（6社の情報）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [太陽有限責任監査法人, 太陽グラントソントン]
+  cves: []
+  posts: [2026-12-27]
+- id: korea-customs-traveler-2026-12
+  title: 韓国関税庁 旅行者申告サイトへの不正アクセス（約86万人と推定）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [韓国関税庁, Korea Customs Service]
+  cves: []
+  posts: [2026-12-27]
+- id: apache-mina-sshd-2026-12
+  title: Apache MINA SSHD の脆弱性6件（2.21.0・3.0.0-M8 で修正）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [Apache MINA SSHD]
+  cves: [CVE-2026-113878, CVE-2026-145781, CVE-2026-133125, CVE-2026-147699, CVE-2026-120321, CVE-2026-124322]
+  posts: [2026-12-27]
+- id: pointclickcare-2026-12
+  title: 米 PointClickCare のセキュリティ事案による介護記録の停止
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [PointClickCare]
+  cves: []
+  posts: [2026-12-27]
+- id: bitget-wallet-fake-pypi-2026-12
+  title: Bitget Wallet の公式ツールを装う不正な PyPI パッケージ
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [Bitget Wallet, bitget-wallet-skill, bitget-wallet-cli, bitget-wallet-mcp, PyPI]
+  cves: []
+  posts: [2026-12-27]
+- id: sifi-exploit-2026-12
+  title: Sifi の契約の悪用による資金流出（約23.5万ドル）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [Sifi]
+  cves: []
+  posts: [2026-12-27]
+- id: lazarus-blindingcan-2026-12
+  title: Lazarus の新しい BLINDINGCAN（日本の端末で確認）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [Lazarus, BLINDINGCAN, Gen Digital]
+  cves: []
+  posts: [2026-12-27]
+- id: cyber-strategy-hq-2026-12
+  title: 政府 サイバーセキュリティ戦略本部の点検指示（12月25日）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [サイバーセキュリティ戦略本部, 能動的サイバー防御]
+  cves: []
+  posts: [2026-12-27]
+- id: ok-corporation-site-2026-12
+  title: スーパー「オーケー」公式サイトへの不正アクセスと閉鎖
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [オーケー]
+  cves: []
+  posts: [2026-12-27]
+- id: sleipnir-mobile-jvnvu92356658-2026-12
+  title: Sleipnir Mobile（iPhone・iPad）の表示偽装（JVNVU#92356658）
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [Sleipnir Mobile]
+  cves: [CVE-2026-158846]
+  posts: [2026-12-27]
+- id: perl-email-mime-2026-12
+  title: Perl の Email::MIME・MIME::Lite の脆弱性
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: ["Email::MIME", "MIME::Lite", Perl]
+  cves: [CVE-2026-118506, CVE-2026-118507, CVE-2026-118508, CVE-2026-118509]
+  posts: [2026-12-27]
+- id: darrois-villey-2026-12
+  title: 仏法律事務所 Darrois Villey のサイバー事案
+  first_reported: 2026-12-27
+  last_updated: 2026-12-27
+  keywords: [Darrois Villey Maillot Brochier]
+  cves: []
+  posts: [2026-12-27]
