@@ -1773,10 +1773,10 @@
 - id: akuru-asuka-chant-2026-12
   title: アクル 不正ログイン対策サービスへの不正アクセスと導入企業への波及
   first_reported: 2026-12-05
-  last_updated: 2026-12-05
-  keywords: [アクル, ASUKA, Chant, AOKI, ORIHICA, フジドリームエアラインズ, FDA, ダイアモンドヘッド]
+  last_updated: 2026-12-28
+  keywords: [ビタブリッドジャパン, Vitabrid, アクル, ASUKA, Chant, AOKI, ORIHICA, フジドリームエアラインズ, FDA, ダイアモンドヘッド]
   cves: []
-  posts: [2026-12-05]
+  posts: [2026-12-05, 2026-12-28]
 - id: zimbra-rapid7-loginas-2026-12
   title: Zimbra の未修正脆弱性（loginAs 権限の残存）
   first_reported: 2026-12-05
@@ -3285,10 +3285,10 @@
 - id: mynaportal-unauthorized-access-2026-12
   title: マイナポータル関連2システムへの不正アクセスと停止（約30万人分の漏えいの可能性）
   first_reported: 2026-12-23
-  last_updated: 2026-12-26
+  last_updated: 2026-12-28
   keywords: [マイナポータル, デジタル庁, 法人設立ワンストップサービス, ぴったりサービス]
   cves: []
-  posts: [2026-12-23, 2026-12-26]
+  posts: [2026-12-23, 2026-12-26, 2026-12-28]
 - id: movabletype-data-api-2026-12
   title: Movable Type の脆弱性4件（9.3.3 などで修正、情報漏えいとコード実行の2件で悪用を確認）
   first_reported: 2026-12-23
@@ -3677,10 +3677,10 @@
 - id: keirin-jka-2026-12
   title: 競輪の車両情報システムへの不正アクセスと全レースの中止・順延
   first_reported: 2026-12-25
-  last_updated: 2026-12-26
+  last_updated: 2026-12-28
   keywords: [競輪, JKA, KEIRIN.JP, CTC, 車両情報システム, 2022VIS]
   cves: []
-  posts: [2026-12-25, 2026-12-26]
+  posts: [2026-12-25, 2026-12-26, 2026-12-28]
 - id: papercut-ngmf-zeroday-2026-12
   title: PaperCut NG/MF 修正前の欠陥を狙う攻撃（26.0.8・25.0.15 は12月29日公開予定）
   first_reported: 2026-12-25
@@ -3894,10 +3894,10 @@
 - id: adminer-preauth-rce-2026-12
   title: Adminer の認証前コード実行（6.3.4 で修正、GHSA-ppcf-545x-q33p）
   first_reported: 2026-12-26
-  last_updated: 2026-12-27
+  last_updated: 2026-12-28
   keywords: [Adminer, GHSA-ppcf-545x-q33p]
   cves: []
-  posts: [2026-12-26, 2026-12-27]
+  posts: [2026-12-26, 2026-12-27, 2026-12-28]
 - id: tokyo-gas-facility-mit-2026-12
   title: 東京ガスファシリティサービス 委託先のランサムウェア被害（約65万5,000件の可能性）
   first_reported: 2026-12-26
@@ -3985,10 +3985,10 @@
 - id: coinbase-deposit-bug-2026-12
   title: Coinbase 入金処理の不具合による自社資金の流出
   first_reported: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-28
   keywords: [Coinbase]
   cves: []
-  posts: [2026-12-26]
+  posts: [2026-12-26, 2026-12-28]
 - id: ccijp-press-card-2026-12
   title: 仏記者証委員会 CCIJP からの個人情報の窃取（156,839アカウント）
   first_reported: 2026-12-26
@@ -3999,10 +3999,10 @@
 - id: rajasthan-gov-sites-2026-12
   title: インド・ラジャスタン州 政府サイト100超の停止
   first_reported: 2026-12-26
-  last_updated: 2026-12-26
+  last_updated: 2026-12-28
   keywords: [ラジャスタン州, Rajasthan]
   cves: []
-  posts: [2026-12-26]
+  posts: [2026-12-26, 2026-12-28]
 - id: sagawa-shippers-2026-12
   title: 佐川急便への不正アクセスに伴う委託元の公表（Zoff・カインズ・TOKAI）
   first_reported: 2026-12-27
@@ -4013,10 +4013,10 @@
 - id: estore-shopserve-2026-12
   title: Eストアー「ショップサーブ」不正アクセスによる停止
   first_reported: 2026-12-27
-  last_updated: 2026-12-27
+  last_updated: 2026-12-28
   keywords: [Eストアー, ショップサーブ]
   cves: []
-  posts: [2026-12-27]
+  posts: [2026-12-27, 2026-12-28]
 - id: itreview-2026-12
   title: ITreview（アイティクラウド）への不正アクセス（最大379,510件）
   first_reported: 2026-12-27
@@ -4083,10 +4083,10 @@
 - id: pointclickcare-2026-12
   title: 米 PointClickCare のセキュリティ事案による介護記録の停止
   first_reported: 2026-12-27
-  last_updated: 2026-12-27
+  last_updated: 2026-12-28
   keywords: [PointClickCare]
   cves: []
-  posts: [2026-12-27]
+  posts: [2026-12-27, 2026-12-28]
 - id: bitget-wallet-fake-pypi-2026-12
   title: Bitget Wallet の公式ツールを装う不正な PyPI パッケージ
   first_reported: 2026-12-27
@@ -4143,3 +4143,136 @@
   keywords: [Darrois Villey Maillot Brochier]
   cves: []
   posts: [2026-12-27]
+- id: hamagakuen-mypage-2026-12
+  title: 浜学園「マイページ」からの漏えい（最大約27万人分）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [浜学園]
+  cves: []
+  posts: [2026-12-28]
+- id: saison-uc-monitoring-2026-12
+  title: クレディセゾン 監視用システムへの不正アクセス（ユーシーカード15件を含む）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [クレディセゾン, セゾンカード, ユーシーカード, UCカード, Netアンサー]
+  cves: []
+  posts: [2026-12-28]
+- id: nhk-gakuen-2026-12
+  title: NHK学園高等学校 レポート管理システムへの不正アクセス（生徒4,244人・約30万件の可能性）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [NHK学園]
+  cves: []
+  posts: [2026-12-28]
+- id: rakutsu-jrs-2026-12
+  title: 鉄道情報システム「らく通」不正アクセスによる停止
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [らく通, 鉄道情報システム, JRシステム]
+  cves: []
+  posts: [2026-12-28]
+- id: yearend-preventive-shutdown-2026-12
+  title: 年末年始の予防的なサービス停止の拡大
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [予防的停止, 計画停止, QUOカード, 東北電力, 九州電力]
+  cves: []
+  posts: [2026-12-28]
+- id: xmlseclibs-hmac-2026-12
+  title: PHP 部品 xmlseclibs の署名検証の回避（3.2.1・5.0.3 で修正）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [xmlseclibs, GHSA-mwcm-wf7h-hmgq]
+  cves: [CVE-2026-160417]
+  posts: [2026-12-28]
+- id: vim-2026-12
+  title: Vim の脆弱性6件（9.2.1611 までに修正）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [Vim]
+  cves: [CVE-2026-160589, CVE-2026-160590, CVE-2026-160591, CVE-2026-160592, CVE-2026-160593, CVE-2026-160641]
+  posts: [2026-12-28]
+- id: emacs-dsa-6733-2026-12
+  title: GNU Emacs の脆弱性4件（DSA-6733-1）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [Emacs, DSA-6733-1]
+  cves: [CVE-2026-96442, CVE-2026-149590, CVE-2026-155801, CVE-2026-155802]
+  posts: [2026-12-28]
+- id: open-mercato-ci-2026-12
+  title: Open Mercato の CI 秘密情報の露出（32件）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [Open Mercato, cezar-cli, cezar-run, loredesk]
+  cves: []
+  posts: [2026-12-28]
+- id: vodafone-uk-2026-12
+  title: 英 Vodafone 顧客情報への不正アクセス（25,000人未満）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [Vodafone]
+  cves: []
+  posts: [2026-12-28]
+- id: rogers-2026-12
+  title: カナダ Rogers 顧客対応システムへの不正アクセス
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [Rogers]
+  cves: []
+  posts: [2026-12-28]
+- id: toss-nightfall-2026-12
+  title: 韓国 Toss 外部セキュリティ会社経由の流出（4,507人）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [Toss, Nightfall]
+  cves: []
+  posts: [2026-12-28]
+- id: yonsei-university-2026-12
+  title: 韓国 延世大学への不正アクセス（12月24日）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [延世大学, Yonsei]
+  cves: []
+  posts: [2026-12-28]
+- id: orion-korea-2026-12
+  title: 韓国 オリオン 取引先向けサイトからの流出（2,440件）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [オリオン, Orion]
+  cves: []
+  posts: [2026-12-28]
+- id: samsung-supplier-2026-12
+  title: サムスン電子 協力会社経由の流出（1,600件超）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [サムスン電子, Samsung]
+  cves: []
+  posts: [2026-12-28]
+- id: china-payment-ai-attacks-2026-12
+  title: 中国の決済会社50社超への AI を使った攻撃（財新の報道）
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [Kingdee, Yonyou, 財新, Caixin]
+  cves: []
+  posts: [2026-12-28]
+- id: noda-hospital-2026-12
+  title: 野田総合病院 遠隔読影システムの端末の障害
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [野田総合病院]
+  cves: []
+  posts: [2026-12-28]
+- id: musashino-junior-college-2026-12
+  title: 武蔵野短期大学への不正アクセス
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [武蔵野短期大学, 武蔵野学院大学]
+  cves: []
+  posts: [2026-12-28]
+- id: fwb-belgium-2026-12
+  title: ベルギー フランス語共同体政府のサイバー事案
+  first_reported: 2026-12-28
+  last_updated: 2026-12-28
+  keywords: [Fédération Wallonie-Bruxelles, ETNIC]
+  cves: []
+  posts: [2026-12-28]
