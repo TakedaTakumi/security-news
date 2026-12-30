@@ -1213,10 +1213,10 @@
 - id: plaid-karte-2026-11
   title: プレイド「KARTE」不正アクセスと利用企業への波及（パルシステム・東宝ほか）
   first_reported: 2026-11-26
-  last_updated: 2026-12-08
-  keywords: [プレイド, PLAID, KARTE, パルシステム, 東宝, TOHO-ONE, JINS, しまむら, 三菱UFJ銀行, ZOZO, 丸井グループ, エポスカード, みずほ銀行, ニューバランス]
+  last_updated: 2026-12-30
+  keywords: [プレイド, PLAID, KARTE, パルシステム, 東宝, TOHO-ONE, JINS, しまむら, 三菱UFJ銀行, ZOZO, 丸井グループ, エポスカード, みずほ銀行, ニューバランス, シャープ]
   cves: []
-  posts: [2026-11-26, 2026-12-03, 2026-12-08]
+  posts: [2026-11-26, 2026-12-03, 2026-12-08, 2026-12-30]
 - id: keio-ransomware-2026-11
   title: 京王電鉄 ランサムウェア被害の調査結果（延べ最大約1,108万人）
   first_reported: 2026-11-26
@@ -2893,10 +2893,10 @@
 - id: sbi-neobanking-system-2026-12
   title: SBI ネオバンキングシステムへの不正アクセス（提供先13行のアプリ停止、Volt MX の脆弱性）
   first_reported: 2026-12-18
-  last_updated: 2026-12-22
-  keywords: [SBIネオバンキングシステム, 愛媛銀行, 宮崎銀行, バンキングアプリ, Volt MX, 南都銀行, 山口銀行, もみじ銀行, 北九州銀行]
+  last_updated: 2026-12-30
+  keywords: [SBIネオバンキングシステム, 愛媛銀行, 宮崎銀行, バンキングアプリ, Volt MX, 南都銀行, 山口銀行, もみじ銀行, 北九州銀行, 筑波銀行, つくばアプリ]
   cves: []
-  posts: [2026-12-18, 2026-12-22]
+  posts: [2026-12-18, 2026-12-22, 2026-12-30]
 - id: seibu-prince-club-2026-12
   title: 西武ホールディングス SEIBU PRINCE CLUB 会員情報の不正参照（約286万人）
   first_reported: 2026-12-18
@@ -3285,10 +3285,10 @@
 - id: mynaportal-unauthorized-access-2026-12
   title: マイナポータル関連2システムへの不正アクセスと停止（約30万人分の漏えいの可能性）
   first_reported: 2026-12-23
-  last_updated: 2026-12-29
-  keywords: [マイナポータル, デジタル庁, 法人設立ワンストップサービス, ぴったりサービス]
+  last_updated: 2026-12-30
+  keywords: [マイナポータル, デジタル庁, 法人設立ワンストップサービス, ぴったりサービス, 和泉市]
   cves: []
-  posts: [2026-12-23, 2026-12-26, 2026-12-28, 2026-12-29]
+  posts: [2026-12-23, 2026-12-26, 2026-12-28, 2026-12-29, 2026-12-30]
 - id: movabletype-data-api-2026-12
   title: Movable Type の脆弱性4件（9.3.3 などで修正、情報漏えいとコード実行の2件で悪用を確認）
   first_reported: 2026-12-23
@@ -4167,10 +4167,10 @@
 - id: rakutsu-jrs-2026-12
   title: 鉄道情報システム「らく通」不正アクセスによる停止
   first_reported: 2026-12-28
-  last_updated: 2026-12-29
+  last_updated: 2026-12-30
   keywords: [らく通, 鉄道情報システム, JRシステム]
   cves: []
-  posts: [2026-12-28, 2026-12-29]
+  posts: [2026-12-28, 2026-12-29, 2026-12-30]
 - id: yearend-preventive-shutdown-2026-12
   title: 年末年始の予防的なサービス停止の拡大
   first_reported: 2026-12-28
@@ -4293,31 +4293,31 @@
 - id: halopsa-halo2shell-2026-12
   title: HaloPSA の認証なしコード実行（2.250.115・2.264.9 で修正、悪用確認）
   first_reported: 2026-12-29
-  last_updated: 2026-12-29
+  last_updated: 2026-12-30
   keywords: [HaloPSA, Halo2Shell]
   cves: []
-  posts: [2026-12-29]
+  posts: [2026-12-29, 2026-12-30]
 - id: mailcow-sogo-2026-12
   title: mailcow の SOGo の認証なしファイル読み取り（2026-12b で修正、悪用の報告）
   first_reported: 2026-12-29
-  last_updated: 2026-12-29
+  last_updated: 2026-12-30
   keywords: [mailcow, SOGo]
   cves: []
-  posts: [2026-12-29]
+  posts: [2026-12-29, 2026-12-30]
 - id: rocket-terminal-emulator-2026-12
   title: Rocket Terminal Emulator Web Edition の認証欠如（KEV 追加）
   first_reported: 2026-12-29
-  last_updated: 2026-12-29
+  last_updated: 2026-12-30
   keywords: [Rocket Software, Rocket Terminal Emulator]
   cves: [CVE-2026-155261]
-  posts: [2026-12-29]
+  posts: [2026-12-29, 2026-12-30]
 - id: fukushima-water-tenchijin-2026-12
   title: 福島市上下水道局 委託先「天地人」への不正アクセス（最大延べ約12万9千件）
   first_reported: 2026-12-29
-  last_updated: 2026-12-29
-  keywords: [福島市, 天地人]
+  last_updated: 2026-12-30
+  keywords: [福島市, 天地人, 静岡市, 大分県]
   cves: []
-  posts: [2026-12-29]
+  posts: [2026-12-29, 2026-12-30]
 - id: ehime-furusato-chatwork-2026-12
   title: 愛媛県ふるさと納税 委託先の Chatwork への不正アクセス（11,311人）
   first_reported: 2026-12-29
@@ -4356,10 +4356,10 @@
 - id: ansible-galaxy-2026-12
   title: Ansible Galaxy への侵入
   first_reported: 2026-12-29
-  last_updated: 2026-12-29
+  last_updated: 2026-12-30
   keywords: [Ansible, Ansible Galaxy]
   cves: []
-  posts: [2026-12-29]
+  posts: [2026-12-29, 2026-12-30]
 - id: activemq-classic-2026-12
   title: Apache ActiveMQ Classic の脆弱性17件（5.19.13・6.4.1 で修正）
   first_reported: 2026-12-29
@@ -4384,10 +4384,10 @@
 - id: springer-nature-2026-12
   title: Springer Nature のサイバー事案による停止
   first_reported: 2026-12-29
-  last_updated: 2026-12-29
+  last_updated: 2026-12-30
   keywords: [Springer Nature, SpringerLink, Nature]
   cves: []
-  posts: [2026-12-29]
+  posts: [2026-12-29, 2026-12-30]
 - id: blackboard-2026-12
   title: Blackboard LMS のセキュリティ事案による停止
   first_reported: 2026-12-29
@@ -4398,10 +4398,10 @@
 - id: university-of-arizona-2026-12
   title: 米アリゾナ大学のサイバー事案による停止
   first_reported: 2026-12-29
-  last_updated: 2026-12-29
+  last_updated: 2026-12-30
   keywords: [アリゾナ大学, University of Arizona]
   cves: []
-  posts: [2026-12-29]
+  posts: [2026-12-29, 2026-12-30]
 - id: maybank-singapore-2026-12
   title: Maybank シンガポールの不正送金（138人・22万7,000シンガポールドル）
   first_reported: 2026-12-29
@@ -4482,10 +4482,10 @@
 - id: krakow-city-2026-12
   title: ポーランド クラクフ市へのサイバー攻撃
   first_reported: 2026-12-29
-  last_updated: 2026-12-29
+  last_updated: 2026-12-30
   keywords: [クラクフ, Krakow]
   cves: []
-  posts: [2026-12-29]
+  posts: [2026-12-29, 2026-12-30]
 - id: interpol-haechi-vii-2026-12
   title: INTERPOL「HAECHI VII」（約1億4,200万ドルを差し押さえ）
   first_reported: 2026-12-29
@@ -4500,3 +4500,227 @@
   keywords: [金融庁]
   cves: []
   posts: [2026-12-29]
+- id: shogakukan-id-2026-12
+  title: 小学館「小学館ID」不正アクセス（約228万人に影響の可能性）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [小学館, 小学館ID]
+  cves: []
+  posts: [2026-12-30]
+- id: sharp-cocoro-store-forms-2026-12
+  title: シャープ COCORO STORE フォームからの流出（198,466人）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [シャープ, COCORO STORE]
+  cves: []
+  posts: [2026-12-30]
+- id: treasure-factory-ec-2026-12
+  title: トレジャー・ファクトリー通販サイトの改ざん（カード1,261件のおそれ）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [トレジャー・ファクトリー, トレファクONLINE, TREFAC FASHION]
+  cves: []
+  posts: [2026-12-30]
+- id: linux-confusedtcp-2026-12
+  title: Linux カーネル「ConfusedTCP」（遠隔からのメモリ破壊）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Linux, ConfusedTCP, TCP]
+  cves: [CVE-2026-157840]
+  posts: [2026-12-30]
+- id: linux-bunkerbuster-2026-12
+  title: Linux カーネル「BunkerBuster」（IPv6 でファイアウォールを回避）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Linux, BunkerBuster, IPv6]
+  cves: [CVE-2026-157642]
+  posts: [2026-12-30]
+- id: citrix-endpoint-management-breach-2026-12
+  title: Citrix Endpoint Management クラウド版への侵入
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Citrix, Citrix Endpoint Management, XenMobile, Apache Axis]
+  cves: [CVE-2026-90436]
+  posts: [2026-12-30]
+- id: cisa-kev-1229-2026-12
+  title: CISA KEV 追加（GLPI 2件・Nu Html Checker・CAREL boss）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [CISA, KEV, GLPI, GenericObject, Nu Html Checker, vnu, CAREL]
+  cves: [CVE-2026-52728, CVE-2020-15175, CVE-2026-161211, CVE-2026-149358]
+  posts: [2026-12-30]
+- id: sofmap-pksha-faq-2026-12
+  title: ソフマップ 委託先「PKSHA FAQ」からの漏えい（110,798件）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [ソフマップ, PKSHA Technology, PKSHA FAQ]
+  cves: []
+  posts: [2026-12-30]
+- id: google-gemini-test-env-2026-12
+  title: Google Gemini テスト環境への侵入（コードの複製）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Google, Alphabet, Gemini 4 Hydrogen, Gemini 4 Carbon]
+  cves: []
+  posts: [2026-12-30]
+- id: talentx-mytalent-crm-2026-12
+  title: TalentX「MyTalent CRM」不正アクセス（三井住友海上・あいおいニッセイ同和）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [TalentX, MyTalent CRM, 三井住友海上, あいおいニッセイ同和損保]
+  cves: []
+  posts: [2026-12-30]
+- id: jetro-survey-contractor-2026-12
+  title: ジェトロ 調査委託先サーバーへの不正アクセス（29,122人）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [ジェトロ, JETRO]
+  cves: []
+  posts: [2026-12-30]
+- id: hitohaku-hyogo-2026-12
+  title: 兵庫県立人と自然の博物館 データベースへの不正アクセス（延べ約2万6千人）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [兵庫県立人と自然の博物館, ひとはく]
+  cves: []
+  posts: [2026-12-30]
+- id: rakuten-ichiba-marketing-2026-12
+  title: 楽天市場 マーケティング用システムへの不正アクセス（最大約5万6千件）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [楽天市場, 楽天グループ]
+  cves: []
+  posts: [2026-12-30]
+- id: iriam-model-data-2026-12
+  title: IRIAM モデルデータ等の不正取得（34,008人）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [IRIAM, Howl.Link]
+  cves: []
+  posts: [2026-12-30]
+- id: accel-facter-2026-12
+  title: アクセルファクター 顧客データベースへの不正アクセス（28,434件）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [アクセルファクター]
+  cves: []
+  posts: [2026-12-30]
+- id: aionline-japan-2026-12
+  title: アイオンライン 届け先情報の漏えい（1,004名）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [アイオンライン, 日本ロイヤルガストロ倶楽部]
+  cves: []
+  posts: [2026-12-30]
+- id: laravel-livewire-rce-2026-12
+  title: Laravel Livewire の認証なしコード実行（GHSA-cj62-77f8-5j8p、4.4.14 で修正）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Laravel, Livewire]
+  cves: []
+  posts: [2026-12-30]
+- id: qemu-vm-escape-2026-12
+  title: QEMU の仮想マシン脱出
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [QEMU, Proxmox, netcup]
+  cves: [CVE-2026-137688]
+  posts: [2026-12-30]
+- id: bytedance-ui-tars-mcp-2026-12
+  title: ByteDance UI-TARS 関連 MCP サーバーの悪用
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [ByteDance, UI-TARS, mcp-http-server]
+  cves: [CVE-2026-81735]
+  posts: [2026-12-30]
+- id: dutch-banks-outage-2026-12
+  title: オランダの銀行のサービス制限（BNG Bank・NIBC・Ayvens）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [BNG Bank, NIBC, Ayvens]
+  cves: []
+  posts: [2026-12-30]
+- id: taiwan-mydata-household-2026-12
+  title: 台湾 MyData 経由の戸籍情報の不正取得（458,986世帯の可能性）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [MyData, 台湾, 数位発展部]
+  cves: []
+  posts: [2026-12-30]
+- id: korea-immigration-sites-2026-12
+  title: 韓国 出入国関連3サイトの流出（約39万8千件の可能性）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [K-ETA, HiKorea, 韓国法務省, ビザポータル]
+  cves: []
+  posts: [2026-12-30]
+- id: france-cadastre-2026-12
+  title: フランス 土地台帳サイトからの情報窃取
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [cadastre.gouv.fr, DGFiP]
+  cves: []
+  posts: [2026-12-30]
+- id: wyoming-state-2026-12
+  title: 米ワイオミング州へのサイバー攻撃と非常事態宣言
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [ワイオミング州]
+  cves: []
+  posts: [2026-12-30]
+- id: phoenix-contact-2026-12
+  title: Phoenix Contact へのサイバー攻撃とデータ窃取
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Phoenix Contact]
+  cves: []
+  posts: [2026-12-30]
+- id: spark-nz-2026-12
+  title: ニュージーランド Spark の漏えい（約8万5千人）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Spark, Skinny]
+  cves: []
+  posts: [2026-12-30]
+- id: lantern-vpn-signing-key-2026-12
+  title: Lantern VPN の Android 署名鍵の漏えい
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Lantern]
+  cves: []
+  posts: [2026-12-30]
+- id: perl-modules-1229-2026-12
+  title: "Perl 部品の脆弱性（Net::SAML2・Template-Toolkit・Mojolicious）"
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: ["Net::SAML2", Template-Toolkit, Mojolicious]
+  cves: [CVE-2026-160917]
+  posts: [2026-12-30]
+- id: rsyslog-fixes-2026-12
+  title: rsyslog の脆弱性5件（8.2612.30 で修正）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [rsyslog]
+  cves: []
+  posts: [2026-12-30]
+- id: openssl-low-four-2026-12
+  title: OpenSSL の深刻度の低い脆弱性4件（2027-01-26 に修正版予定）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [OpenSSL]
+  cves: [CVE-2026-72896, CVE-2026-107495, CVE-2026-133887, CVE-2026-136763]
+  posts: [2026-12-30]
+- id: korea-matrix-cloud-2026-12
+  title: 韓国コールセンター委託先 Matrix Cloud の漏えい（10社・約2万4千件）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Matrix Cloud, 東遠F&B, オットゥギ]
+  cves: []
+  posts: [2026-12-30]
+- id: yale-new-haven-settlement-2026-12
+  title: 米 Yale New Haven Health の和解（700万ドル）
+  first_reported: 2026-12-30
+  last_updated: 2026-12-30
+  keywords: [Yale New Haven Health]
+  cves: []
+  posts: [2026-12-30]
