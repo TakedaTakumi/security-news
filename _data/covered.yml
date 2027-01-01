@@ -2284,10 +2284,10 @@
 - id: glibc-output-charset-2026-12
   title: glibc の権限昇格（OUTPUT_CHARSET、2000年から存在）
   first_reported: 2026-12-10
-  last_updated: 2026-12-10
-  keywords: [glibc, OUTPUT_CHARSET, Ubuntu, Debian]
+  last_updated: 2027-01-01
+  keywords: [glibc, OUTPUT_CHARSET, Ubuntu, Debian, glib*hit]
   cves: [CVE-2026-136270]
-  posts: [2026-12-10]
+  posts: [2026-12-10, 2027-01-01]
 - id: gvisor-escape-chain-2026-12
   title: gVisor のコンテナ脱出4連鎖
   first_reported: 2026-12-10
@@ -3250,10 +3250,10 @@
 - id: scylla-cloud-2026-12
   title: Scylla Cloud への侵入（11社に通知）
   first_reported: 2026-12-22
-  last_updated: 2026-12-24
-  keywords: [ScyllaDB, Scylla Cloud]
+  last_updated: 2027-01-01
+  keywords: [ScyllaDB, Scylla Cloud, Crypto.com]
   cves: []
-  posts: [2026-12-22, 2026-12-24]
+  posts: [2026-12-22, 2026-12-24, 2027-01-01]
 - id: orlando-health-2026-12
   title: 米病院グループ Orlando Health のサイバー事象
   first_reported: 2026-12-22
@@ -3684,10 +3684,10 @@
 - id: papercut-ngmf-zeroday-2026-12
   title: PaperCut NG/MF の欠陥7件と標的型攻撃（26.0.8・25.0.15 で修正）
   first_reported: 2026-12-25
-  last_updated: 2026-12-31
+  last_updated: 2027-01-01
   keywords: [PaperCut, PaperCut NG, PaperCut MF]
   cves: [CVE-2026-160619, CVE-2026-160620, CVE-2026-160621, CVE-2026-160616, CVE-2026-160617, CVE-2026-150054, CVE-2026-160618, CVE-2026-94182]
-  posts: [2026-12-25, 2026-12-29, 2026-12-31]
+  posts: [2026-12-25, 2026-12-29, 2026-12-31, 2027-01-01]
 - id: livepocket-mmds-2026-12
   title: LivePocket 委託先 NHN テコラス MMDS への不正アクセス（10,399,360件）
   first_reported: 2026-12-25
@@ -4013,10 +4013,10 @@
 - id: estore-shopserve-2026-12
   title: Eストアー「ショップサーブ」不正アクセスによる停止
   first_reported: 2026-12-27
-  last_updated: 2026-12-31
+  last_updated: 2027-01-01
   keywords: [Eストアー, ショップサーブ]
   cves: []
-  posts: [2026-12-27, 2026-12-28, 2026-12-29, 2026-12-31]
+  posts: [2026-12-27, 2026-12-28, 2026-12-29, 2026-12-31, 2027-01-01]
 - id: itreview-2026-12
   title: ITreview（アイティクラウド）への不正アクセス（最大379,510件）
   first_reported: 2026-12-27
@@ -4293,10 +4293,10 @@
 - id: halopsa-halo2shell-2026-12
   title: HaloPSA の認証なしコード実行（2.250.115・2.264.9 で修正、悪用確認）
   first_reported: 2026-12-29
-  last_updated: 2026-12-31
+  last_updated: 2027-01-01
   keywords: [HaloPSA, Halo2Shell]
   cves: [CVE-2026-160777, CVE-2026-160778]
-  posts: [2026-12-29, 2026-12-30, 2026-12-31]
+  posts: [2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01]
 - id: mailcow-sogo-2026-12
   title: mailcow の SOGo の認証なしファイル読み取り（2026-12b で修正、悪用の報告）
   first_reported: 2026-12-29
@@ -4363,10 +4363,10 @@
 - id: activemq-classic-2026-12
   title: Apache ActiveMQ Classic の脆弱性17件（5.19.13・6.4.1 で修正）
   first_reported: 2026-12-29
-  last_updated: 2026-12-29
+  last_updated: 2027-01-01
   keywords: [ActiveMQ]
   cves: [CVE-2026-149118, CVE-2026-142467, CVE-2026-147401, CVE-2026-148953, CVE-2026-148989, CVE-2026-148904, CVE-2026-149112, CVE-2026-149146, CVE-2026-153094, CVE-2026-154346, CVE-2026-155805, CVE-2026-154292, CVE-2026-151800, CVE-2026-158212, CVE-2026-151796, CVE-2026-151882, CVE-2026-154290]
-  posts: [2026-12-29]
+  posts: [2026-12-29, 2027-01-01]
 - id: cacti-nginx-authbypass-2026-12
   title: Cacti の認証回避（GHSA-qpc4-4j9q-wc9g、修正版なし）
   first_reported: 2026-12-29
@@ -4524,10 +4524,10 @@
 - id: linux-confusedtcp-2026-12
   title: Linux カーネル「ConfusedTCP」（遠隔からのメモリ破壊）
   first_reported: 2026-12-30
-  last_updated: 2026-12-31
+  last_updated: 2027-01-01
   keywords: [Linux, ConfusedTCP, TCP]
   cves: [CVE-2026-157840]
-  posts: [2026-12-30, 2026-12-31]
+  posts: [2026-12-30, 2026-12-31, 2027-01-01]
 - id: linux-bunkerbuster-2026-12
   title: Linux カーネル「BunkerBuster」（IPv6 でファイアウォールを回避）
   first_reported: 2026-12-30
@@ -4559,17 +4559,17 @@
 - id: google-gemini-test-env-2026-12
   title: Google Gemini テスト環境への侵入（コードの複製）
   first_reported: 2026-12-30
-  last_updated: 2026-12-30
-  keywords: [Google, Alphabet, Gemini 4 Hydrogen, Gemini 4 Carbon]
+  last_updated: 2027-01-01
+  keywords: [Google, Alphabet, Gemini 4 Hydrogen, Gemini 4 Carbon, Anthropic]
   cves: []
-  posts: [2026-12-30]
+  posts: [2026-12-30, 2027-01-01]
 - id: talentx-mytalent-crm-2026-12
   title: TalentX「MyTalent CRM」不正アクセス（三井住友海上・あいおいニッセイ同和・ソニーグループ・日立製作所）
   first_reported: 2026-12-30
-  last_updated: 2026-12-31
-  keywords: [TalentX, MyTalent CRM, 三井住友海上, あいおいニッセイ同和損保, ソニーグループ, 日立製作所, ホンダ, 中部電力]
+  last_updated: 2027-01-01
+  keywords: [TalentX, MyTalent CRM, 三井住友海上, あいおいニッセイ同和損保, ソニーグループ, 日立製作所, ホンダ, 中部電力, 日鉄ソリューションズ]
   cves: []
-  posts: [2026-12-30, 2026-12-31]
+  posts: [2026-12-30, 2026-12-31, 2027-01-01]
 - id: jetro-survey-contractor-2026-12
   title: ジェトロ 調査委託先サーバーへの不正アクセス（29,122人）
   first_reported: 2026-12-30
@@ -4636,10 +4636,10 @@
 - id: dutch-banks-outage-2026-12
   title: オランダの銀行のサービス制限（BNG Bank・NIBC・Ayvens）
   first_reported: 2026-12-30
-  last_updated: 2026-12-31
+  last_updated: 2027-01-01
   keywords: [BNG Bank, NIBC, Ayvens]
   cves: []
-  posts: [2026-12-30, 2026-12-31]
+  posts: [2026-12-30, 2026-12-31, 2027-01-01]
 - id: taiwan-mydata-household-2026-12
   title: 台湾 MyData 経由の戸籍情報の不正取得（458,986世帯の可能性）
   first_reported: 2026-12-30
@@ -4657,10 +4657,10 @@
 - id: france-cadastre-2026-12
   title: フランス 土地台帳サイトからの情報窃取
   first_reported: 2026-12-30
-  last_updated: 2026-12-30
+  last_updated: 2027-01-01
   keywords: [cadastre.gouv.fr, DGFiP]
   cves: []
-  posts: [2026-12-30]
+  posts: [2026-12-30, 2027-01-01]
 - id: wyoming-state-2026-12
   title: 米ワイオミング州へのサイバー攻撃と非常事態宣言
   first_reported: 2026-12-30
@@ -4832,10 +4832,10 @@
 - id: singapore-breaches-1230-2026-12
   title: "シンガポールの漏えい公表（Singapore Pools・IHH Healthcare・NTUC Health）"
   first_reported: 2026-12-31
-  last_updated: 2026-12-31
+  last_updated: 2027-01-01
   keywords: [Singapore Pools, IHH Healthcare, NTUC Health]
   cves: []
-  posts: [2026-12-31]
+  posts: [2026-12-31, 2027-01-01]
 - id: mobiliar-2026-12
   title: "スイス Mobiliar の漏えい（約70万人に拡大）"
   first_reported: 2026-12-31
@@ -4860,10 +4860,10 @@
 - id: france-national-assembly-2026-12
   title: "フランス国民議会サイトの改ざん"
   first_reported: 2026-12-31
-  last_updated: 2026-12-31
+  last_updated: 2027-01-01
   keywords: [フランス国民議会]
   cves: []
-  posts: [2026-12-31]
+  posts: [2026-12-31, 2027-01-01]
 - id: spain-dgt-2026-12
   title: "スペイン交通総局への攻撃と容疑者の逮捕"
   first_reported: 2026-12-31
@@ -4909,7 +4909,175 @@
 - id: musl-if-nameindex-2026-12
   title: "musl の if_nameindex・getifaddrs の欠陥"
   first_reported: 2026-12-31
-  last_updated: 2026-12-31
+  last_updated: 2027-01-01
   keywords: [musl, Alpine Linux]
+  cves: [CVE-2026-162325]
+  posts: [2026-12-31, 2027-01-01]
+- id: qommonsai-surfvote-2026-12
+  title: "QommonsAI・Surfvote への不正アクセス（自治体向け生成AI）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [Polimill, QommonsAI, Surfvote]
   cves: []
-  posts: [2026-12-31]
+  posts: [2027-01-01]
+- id: nttpc-webarena-suitex-2026-12
+  title: "NTTPC「WebARENA SuiteX／SuiteS」不正アクセスと全サーバー停止"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [NTTPC, WebARENA, SuiteX, SuiteS]
+  cves: []
+  posts: [2027-01-01]
+- id: knotplace-atomica-2026-12
+  title: "会員管理システム「knotPLACE」への不正アクセス（8,802件）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [ATOMica, knotPLACE, E:N BASE, さくらインターネット, Blooming Camp, YOZANイノベーションセンター]
+  cves: []
+  posts: [2027-01-01]
+- id: idemitsu-inquiry-2026-12
+  title: "出光興産 問い合わせ管理システムへの不正アクセス（最大4,190件）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [出光興産, idemitsu]
+  cves: []
+  posts: [2027-01-01]
+- id: france-titres-ants-2026-12
+  title: "フランス 身分証・免許サイト（France Titres）の漏えいと政府サイトの停止"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [France Titres, ANTS, ANTAI, Parcoursup, impots.gouv.fr]
+  cves: []
+  posts: [2027-01-01]
+- id: hk-adventist-hospital-2026-12
+  title: "香港アドベンティスト病院の漏えい（約161万人）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [香港アドベンティスト病院, Hong Kong Adventist Hospital]
+  cves: []
+  posts: [2027-01-01]
+- id: zerotier-legacy-central-2026-12
+  title: "ZeroTier への不正アクセス（Legacy Central）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [ZeroTier, Legacy Central]
+  cves: []
+  posts: [2027-01-01]
+- id: fake-wallet-mcp-pypi-2026-12
+  title: "偽の暗号資産ウォレット用 MCP サーバー15種（PyPI）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [MCP, PyPI, metamask-mcp, coinbase-mcp, trustwallet-mcp]
+  cves: []
+  posts: [2027-01-01]
+- id: ironwallet-mcp-hijack-2026-12
+  title: "IronWallet の MCP サーバー乗っ取り（npm 1.3.1・1.3.2）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [IronWallet, MCP, npm]
+  cves: []
+  posts: [2027-01-01]
+- id: zoho-employee-phish-2026-12
+  title: "Zoho 従業員アカウントの乗っ取りと顧客記録の複製"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [Zoho]
+  cves: []
+  posts: [2027-01-01]
+- id: github-actions-flaw-2026-12
+  title: "GitHub Actions の欠陥の緊急修正"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [GitHub, GitHub Actions]
+  cves: []
+  posts: [2027-01-01]
+- id: kimoto-web-meisai-2026-12
+  title: "キモト「KIMOTO WEB明細サービス」への不正ログイン（最大1,836社）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [キモト, KIMOTO WEB明細サービス]
+  cves: []
+  posts: [2027-01-01]
+- id: baylor-scott-white-2026-12
+  title: "米 Baylor Scott & White Health の漏えい（約878万人）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [Baylor Scott & White Health]
+  cves: []
+  posts: [2027-01-01]
+- id: vail-resorts-2026-12
+  title: "米 Vail Resorts の漏えい（メールアドレス約895万件）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [Vail Resorts, Epic Pass]
+  cves: []
+  posts: [2027-01-01]
+- id: virginia-state-2026-12
+  title: "米バージニア州の非常事態宣言（サイバー攻撃）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [バージニア州]
+  cves: []
+  posts: [2027-01-01]
+- id: powerschool-ny-settlement-2026-12
+  title: "米 PowerSchool のニューヨーク州への120万ドル支払い"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [PowerSchool]
+  cves: []
+  posts: [2027-01-01]
+- id: au10tix-commsec-2026-12
+  title: "本人確認会社 AU10TIX の侵害（CommSec など）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [AU10TIX, CommSec, Commonwealth Bank, Coinbase, Saxo Bank, Payoneer]
+  cves: []
+  posts: [2027-01-01]
+- id: tui-airways-2026-12
+  title: "英 TUI Airways 予約システム委託先への不正アクセス"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [TUI, TUI Airways]
+  cves: []
+  posts: [2027-01-01]
+- id: cse-italy-banks-2026-12
+  title: "イタリアの銀行共同システム CSE の予防停止"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [CSE, イタリアの銀行]
+  cves: []
+  posts: [2027-01-01]
+- id: rpg-stealer-macos-2026-12
+  title: "macOS の情報窃取マルウェア RPG Stealer"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [RPG Stealer, macOS, Jamf]
+  cves: []
+  posts: [2027-01-01]
+- id: us-crypto-algorithms-2026-12
+  title: "米 NSA・CISA などによる暗号方式3種の即時対応の要請"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [NSA, CISA, DSA, Diffie-Hellman, ペアリング暗号]
+  cves: []
+  posts: [2027-01-01]
+- id: weechat-4107-2026-12
+  title: "WeeChat の欠陥32件（4.10.7 で修正）"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [WeeChat]
+  cves: []
+  posts: [2027-01-01]
+- id: brunello-cucinelli-2026-12
+  title: "Brunello Cucinelli の情報窃取と身代金要求"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [Brunello Cucinelli]
+  cves: []
+  posts: [2027-01-01]
+- id: rfef-fenix-2026-12
+  title: "スペインサッカー連盟の選手登録システムへの攻撃"
+  first_reported: 2027-01-01
+  last_updated: 2027-01-01
+  keywords: [RFEF, スペインサッカー連盟, Fenix]
+  cves: []
+  posts: [2027-01-01]
