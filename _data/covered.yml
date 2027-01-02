@@ -2331,12 +2331,12 @@
   cves: [CVE-2026-136858]
   posts: [2026-12-11]
 - id: gmo-globalsign-wadax-wp-2026-12
-  title: GMO グローバルサインHD「WADAX あんしんWPサーバー」への不正アクセス（契約712件）
+  title: GMO グローバルサインHD「WADAX」への不正アクセス（あんしんWPサーバー・共用サーバー、計1,018契約）
   first_reported: 2026-12-11
-  last_updated: 2026-12-11
+  last_updated: 2027-01-02
   keywords: [GMOグローバルサインHD, WADAX, あんしんWPサーバー, WordPress]
   cves: []
-  posts: [2026-12-11]
+  posts: [2026-12-11, 2027-01-02]
 - id: uk-labour-party-cyber-incident-2026-12
   title: 英国労働党のサイバーインシデントとデジタルツール停止
   first_reported: 2026-12-11
@@ -4013,10 +4013,10 @@
 - id: estore-shopserve-2026-12
   title: Eストアー「ショップサーブ」不正アクセスによる停止
   first_reported: 2026-12-27
-  last_updated: 2027-01-01
+  last_updated: 2027-01-02
   keywords: [Eストアー, ショップサーブ]
   cves: []
-  posts: [2026-12-27, 2026-12-28, 2026-12-29, 2026-12-31, 2027-01-01]
+  posts: [2026-12-27, 2026-12-28, 2026-12-29, 2026-12-31, 2027-01-01, 2027-01-02]
 - id: itreview-2026-12
   title: ITreview（アイティクラウド）への不正アクセス（最大379,510件）
   first_reported: 2026-12-27
@@ -4293,10 +4293,10 @@
 - id: halopsa-halo2shell-2026-12
   title: HaloPSA の認証なしコード実行（2.250.115・2.264.9 で修正、悪用確認）
   first_reported: 2026-12-29
-  last_updated: 2027-01-01
+  last_updated: 2027-01-02
   keywords: [HaloPSA, Halo2Shell]
   cves: [CVE-2026-160777, CVE-2026-160778]
-  posts: [2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01]
+  posts: [2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01, 2027-01-02]
 - id: mailcow-sogo-2026-12
   title: mailcow の SOGo の認証なしファイル読み取り（2026-12b で修正、悪用の報告）
   first_reported: 2026-12-29
@@ -4930,10 +4930,10 @@
 - id: knotplace-atomica-2026-12
   title: "会員管理システム「knotPLACE」への不正アクセス（8,802件）"
   first_reported: 2027-01-01
-  last_updated: 2027-01-01
-  keywords: [ATOMica, knotPLACE, E:N BASE, さくらインターネット, Blooming Camp, YOZANイノベーションセンター]
+  last_updated: 2027-01-02
+  keywords: [ATOMica, knotPLACE, E:N BASE, さくらインターネット, Blooming Camp, YOZANイノベーションセンター, MOC, サザンガク]
   cves: []
-  posts: [2027-01-01]
+  posts: [2027-01-01, 2027-01-02]
 - id: idemitsu-inquiry-2026-12
   title: "出光興産 問い合わせ管理システムへの不正アクセス（最大4,190件）"
   first_reported: 2027-01-01
@@ -4944,10 +4944,10 @@
 - id: france-titres-ants-2026-12
   title: "フランス 身分証・免許サイト（France Titres）の漏えいと政府サイトの停止"
   first_reported: 2027-01-01
-  last_updated: 2027-01-01
+  last_updated: 2027-01-02
   keywords: [France Titres, ANTS, ANTAI, Parcoursup, impots.gouv.fr]
   cves: []
-  posts: [2027-01-01]
+  posts: [2027-01-01, 2027-01-02]
 - id: hk-adventist-hospital-2026-12
   title: "香港アドベンティスト病院の漏えい（約161万人）"
   first_reported: 2027-01-01
@@ -4986,10 +4986,10 @@
 - id: github-actions-flaw-2026-12
   title: "GitHub Actions の欠陥の緊急修正"
   first_reported: 2027-01-01
-  last_updated: 2027-01-01
+  last_updated: 2027-01-02
   keywords: [GitHub, GitHub Actions]
   cves: []
-  posts: [2027-01-01]
+  posts: [2027-01-01, 2027-01-02]
 - id: kimoto-web-meisai-2026-12
   title: "キモト「KIMOTO WEB明細サービス」への不正ログイン（最大1,836社）"
   first_reported: 2027-01-01
@@ -5014,10 +5014,10 @@
 - id: virginia-state-2026-12
   title: "米バージニア州の非常事態宣言（サイバー攻撃）"
   first_reported: 2027-01-01
-  last_updated: 2027-01-01
+  last_updated: 2027-01-02
   keywords: [バージニア州]
   cves: []
-  posts: [2027-01-01]
+  posts: [2027-01-01, 2027-01-02]
 - id: powerschool-ny-settlement-2026-12
   title: "米 PowerSchool のニューヨーク州への120万ドル支払い"
   first_reported: 2027-01-01
@@ -5028,10 +5028,10 @@
 - id: au10tix-commsec-2026-12
   title: "本人確認会社 AU10TIX の侵害（CommSec など）"
   first_reported: 2027-01-01
-  last_updated: 2027-01-01
-  keywords: [AU10TIX, CommSec, Commonwealth Bank, Coinbase, Saxo Bank, Payoneer]
+  last_updated: 2027-01-02
+  keywords: [AU10TIX, CommSec, Commonwealth Bank, Coinbase, Saxo Bank, Payoneer, Interactive Brokers]
   cves: []
-  posts: [2027-01-01]
+  posts: [2027-01-01, 2027-01-02]
 - id: tui-airways-2026-12
   title: "英 TUI Airways 予約システム委託先への不正アクセス"
   first_reported: 2027-01-01
@@ -5081,3 +5081,143 @@
   keywords: [RFEF, スペインサッカー連盟, Fenix]
   cves: []
   posts: [2027-01-01]
+- id: refasta-db-2026-12
+  title: "買取「リファスタ」のデータベースからの漏えい（最大92,978人）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [リファスタ, ラウンジデザイナーズ]
+  cves: []
+  posts: [2027-01-02]
+- id: smileserver-suspend-2026-12
+  title: "NTTスマートコネクト「スマイルサーバ」全サービスの予防停止"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [NTTスマートコネクト, スマイルサーバ]
+  cves: []
+  posts: [2027-01-02]
+- id: foxit-admin-console-2026-12
+  title: "Foxit Admin Console・eSign への不正アクセスと連携用認証情報の漏えい"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Foxit, Admin Console, eSign, Entra ID]
+  cves: []
+  posts: [2027-01-02]
+- id: projectdiscovery-nuclei-2027-01
+  title: "ProjectDiscovery「Nuclei」のテンプレートと GitHub Actions への悪性コード混入（v10.5.6）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [ProjectDiscovery, Nuclei, nuclei-templates, nuclei-action]
+  cves: []
+  posts: [2027-01-02]
+- id: zapier-looker-2026-12
+  title: "Zapier 社内分析ツールへの不正アクセス"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Zapier, Looker]
+  cves: []
+  posts: [2027-01-02]
+- id: translatepress-takeover-2027-01
+  title: "WordPress プラグイン TranslatePress のアカウント乗っ取りの欠陥"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [TranslatePress, WordPress]
+  cves: [CVE-2026-156503]
+  posts: [2027-01-02]
+- id: plaud-recordings-2026-12
+  title: "AI ボイスレコーダー「Plaud」の録音などへの不正アクセス"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Plaud]
+  cves: []
+  posts: [2027-01-02]
+- id: airhost-checkin-2026-12
+  title: "宿泊管理システム「AirHost」への不正アクセス（旅券番号・本人確認書類の画像など）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [AirHost, エアホスト, BARE NOTE STUDIO]
+  cves: []
+  posts: [2027-01-02]
+- id: lithuania-viisp-2026-12
+  title: "リトアニア電子政府ゲートウェイ VIISP からの漏えい（290万件）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [リトアニア, VIISP, Lithuania]
+  cves: []
+  posts: [2027-01-02]
+- id: abashiri-bus-2026-12
+  title: "網走バスのホームページ閲覧不能（外部サーバーへの不正アクセス）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [網走バス]
+  cves: []
+  posts: [2027-01-02]
+- id: datadog-partner-keys-2026-12
+  title: "Datadog パートナー向け組織の API キーの悪用"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Datadog]
+  cves: []
+  posts: [2027-01-02]
+- id: kaseya-integrations-2026-12
+  title: "Kaseya の連携先の侵害（CloudRadial・MSPbots・Rewst・Simplesat）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Kaseya, CloudRadial, MSPbots, Rewst, Simplesat]
+  cves: []
+  posts: [2027-01-02]
+- id: anthropic-sift-titles-2027-01
+  title: "Claude のチャット題名などの Sift への誤送信"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Anthropic, Claude, Sift]
+  cves: []
+  posts: [2027-01-02]
+- id: michelin-incident-2027-01
+  title: "Michelin のサイバー事案（システムの一部を隔離）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Michelin, ミシュラン]
+  cves: []
+  posts: [2027-01-02]
+- id: a2a-energia-2026-12
+  title: "イタリア A2A Energia の顧客データの窃取"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [A2A, A2A Energia]
+  cves: []
+  posts: [2027-01-02]
+- id: chemist-warehouse-2026-12
+  title: "豪 Chemist Warehouse の漏えい（約4,300人）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Chemist Warehouse]
+  cves: []
+  posts: [2027-01-02]
+- id: 7zip-2607-2026-12
+  title: "7-Zip のメモリー内容混入の欠陥（26.07 で修正）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [7-Zip]
+  cves: [CVE-2026-163903]
+  posts: [2027-01-02]
+- id: hostapd-pasn-fils-2027-01
+  title: "hostapd のサービス停止の欠陥"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [hostapd]
+  cves: [CVE-2026-163948]
+  posts: [2027-01-02]
+- id: qt-ipv6-tls-2026-12
+  title: "Qt の IPv6 接続での証明書確認の不備"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Qt]
+  cves: []
+  posts: [2027-01-02]
+- id: relay-protocol-2027-01
+  title: "暗号資産の送金サービス Relay の流出（推計約1,090万ドル、未確認）"
+  first_reported: 2027-01-02
+  last_updated: 2027-01-02
+  keywords: [Relay, Relay Protocol]
+  cves: []
+  posts: [2027-01-02]
